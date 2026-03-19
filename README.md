@@ -1,8 +1,8 @@
 # AgentOS
 
-**Seu time de especialistas com Inteligência Artificial, pronto para trabalhar com você.**
+**Um sistema operacional de agentes de IA para profissionais — extensível, personalizável e sem necessidade de programar.**
 
-O AgentOS transforma o Claude Code em uma equipe completa de especialistas em IA — de pesquisa e estratégia até gestão de projetos e produto. Sem precisar saber programar. Só conversar.
+O AgentOS transforma o Claude Code em uma plataforma completa de especialistas em IA. Vem com 8 agentes prontos para usar — e você pode instalar novos, criar especialistas sob medida para a sua realidade ou personalizar os existentes. Tudo por conversa, em português.
 
 ---
 
@@ -11,6 +11,8 @@ O AgentOS transforma o Claude Code em uma equipe completa de especialistas em IA
 Imagine ter acesso a um time de especialistas disponíveis 24 horas, prontos para te ajudar com qualquer demanda profissional. O AgentOS faz isso usando Inteligência Artificial.
 
 Você conversa normalmente — em português — e o sistema identifica qual especialista é o mais adequado para te ajudar. É como ter um assistente que conhece o especialista certo para cada situação.
+
+O diferencial é que o AgentOS é **extensível como uma loja de apps**: você começa com os especialistas prontos, instala outros do catálogo, e pode criar novos especialistas sob medida para a sua empresa ou área — sem escrever uma linha de código.
 
 **Exemplos do que você pode fazer:**
 
@@ -26,7 +28,7 @@ Você conversa normalmente — em português — e o sistema identifica qual esp
 
 ## Especialistas disponíveis
 
-Após o setup, você terá acesso a todos os especialistas abaixo:
+O AgentOS vem com 8 especialistas prontos. Você escolhe quais ativar no setup — e pode instalar, remover ou criar novos a qualquer momento.
 
 | Especialista | O que faz |
 |---|---|
