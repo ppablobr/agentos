@@ -1,0 +1,17 @@
+{
+  "id": "produto",
+  "version": "1.0.0",
+  "name": "Agente de Produto",
+  "emoji": "📦",
+  "description": "PRDs, user stories, backlog e métricas de produto",
+  "author": "agentos-official",
+  "origin": "registry",
+  "best_for": ["product managers", "analistas de produto", "donos de produto"],
+  "triggers": ["prd", "user stories", "produto", "feature", "backlog", "métricas de produto"],
+  "example_requests": [
+    "Preciso escrever o PRD dessa feature",
+    "Me ajuda a criar user stories",
+    "Como defino as métricas de sucesso desse produto?"
+  ],
+  "created_at": "2026-03-19"
+}

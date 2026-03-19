@@ -1,0 +1,17 @@
+{
+  "id": "operacional",
+  "version": "1.0.0",
+  "name": "Agente Operacional",
+  "emoji": "⚙️",
+  "description": "Processos, checklists, relatórios e rotinas",
+  "author": "agentos-official",
+  "origin": "registry",
+  "best_for": ["supervisores", "coordenadores", "analistas operacionais"],
+  "triggers": ["processo", "checklist", "relatório", "rotina", "sop", "onboarding", "operação"],
+  "example_requests": [
+    "Me ajuda a criar um processo de onboarding",
+    "Preciso de um checklist para reuniões de resultado",
+    "Como estruturo meu relatório semanal?"
+  ],
+  "created_at": "2026-03-19"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "pesquisa",
+  "version": "1.0.0",
+  "name": "Agente de Pesquisa",
+  "emoji": "🔍",
+  "description": "Levanta informações, analisa dados e sintetiza fontes",
+  "author": "agentos-official",
+  "origin": "registry",
+  "best_for": ["gestores", "analistas", "todos"],
+  "triggers": ["pesquisa", "analisa", "dados", "informações", "concorrência", "tendências"],
+  "example_requests": [
+    "Pesquisa sobre tendências de RH em 2026",
+    "Analisa esses dados para mim",
+    "O que a concorrência está fazendo?"
+  ],
+  "created_at": "2026-03-19"
+}

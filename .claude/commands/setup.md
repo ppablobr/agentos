@@ -34,7 +34,7 @@ Use a resposta para entender melhor o contexto e personalizar as sugestões de a
 
 ### Passo 4: Seleção de agentes
 
-Com base no perfil e contexto, apresente os 8 agentes disponíveis e **sugira** quais fazem mais sentido para o perfil do usuário. Seja específico na sugestão baseada no que ele disse.
+Com base no perfil e contexto, apresente os 8 agentes disponíveis (lidos de `agents/registry/`) e **sugira** quais fazem mais sentido para o perfil do usuário. Seja específico na sugestão baseada no que ele disse.
 
 > "Ótimo! Baseado no que você me contou, aqui estão os especialistas disponíveis. Já marquei os que parecem mais úteis para o seu perfil — mas você escolhe:
 >
@@ -60,8 +60,8 @@ Confirme as escolhas:
 Após confirmação, execute a instalação:
 
 1. Crie o arquivo `.agentos/profile.json` com os dados coletados
-2. Copie os templates de `agents/templates/` para `.claude/agents/` para cada agente selecionado
-3. Crie o arquivo `.agentos/profile.json` com a estrutura abaixo
+2. Para cada agente selecionado, leia `agents/registry/[id]/persona.md` e crie `.claude/agents/[id].md` com esse conteúdo
+3. Crie o arquivo `.agentos/installed.json` com a estrutura abaixo
 
 **Estrutura do profile.json:**
 ```json
@@ -71,11 +71,28 @@ Após confirmação, execute a instalação:
   "context": "[contexto de trabalho em 1-2 frases]",
   "active_agents": ["lista", "de", "agentes", "ativos"],
   "setup_date": "[data de hoje]",
-  "version": "1.0"
+  "version": "2.0"
 }
 ```
 
-Para copiar os templates, leia cada arquivo em `agents/templates/[agente].md` e crie o arquivo correspondente em `.claude/agents/[agente].md`.
+**Estrutura do installed.json:**
+```json
+{
+  "version": "2.0",
+  "installed": [
+    {
+      "id": "[id do agente]",
+      "source": "registry",
+      "installed_at": "[data de hoje]",
+      "customized": false
+    }
+  ]
+}
+```
+
+Crie uma entrada em `installed` para cada agente selecionado pelo usuário.
+
+**Importante**: O agente `criador-de-agentes` é sempre instalado automaticamente como sistema interno. Copie `agents/registry/criador-de-agentes/persona.md` para `.claude/agents/criador-de-agentes.md`, mas **não** o adicione ao `installed.json` nem ao `active_agents`.
 
 ---
 
@@ -87,6 +104,10 @@ Para copiar os templates, leia cada arquivo em `agents/templates/[agente].md` e 
 >
 > Por exemplo, você pode dizer: 'Preciso estruturar o planejamento estratégico do meu time' ou 'Me ajuda a criar um processo de onboarding'.
 >
-> Dica: se quiser personalizar algum agente para a realidade da sua empresa, use o comando `/evolve`.
+> **Comandos úteis:**
+> - `/agents` — veja seus especialistas e o que está disponível para instalar
+> - `/install [nome]` — adicione um novo especialista
+> - `/create-agent` — crie um especialista personalizado para sua realidade
+> - `/evolve` — personalize qualquer agente existente
 >
 > Com que posso te ajudar agora?"

@@ -1,0 +1,17 @@
+{
+  "id": "estrategico",
+  "version": "1.0.0",
+  "name": "Agente Estratégico",
+  "emoji": "🧭",
+  "description": "Visão de longo prazo, OKRs e planejamento estratégico",
+  "author": "agentos-official",
+  "origin": "registry",
+  "best_for": ["diretores", "gerentes sênior", "fundadores"],
+  "triggers": ["estratégia", "okrs", "planejamento estratégico", "visão", "longo prazo", "posicionamento"],
+  "example_requests": [
+    "Preciso definir a estratégia do meu time para 2026",
+    "Como estruturo nossos OKRs?",
+    "Quero analisar o mercado antes de decidir"
+  ],
+  "created_at": "2026-03-19"
+}

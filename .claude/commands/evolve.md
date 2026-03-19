@@ -42,30 +42,22 @@ Com base na resposta, leia o arquivo do agente em `.claude/agents/[agente].md`, 
 >
 > Posso prosseguir?"
 
-Após confirmação, aplique as mudanças editando o arquivo do agente.
+Após confirmação, aplique as mudanças:
+
+1. Edite `.claude/agents/[id].md` com as alterações
+2. Se o agente veio do registry (source == "registry" em installed.json): salve também uma cópia em `agents/user/[id]/persona.md` (criando a pasta se necessário) para preservar as customizações
+3. Atualize `installed.json`: defina `"customized": true` para esse agente
+4. Se um `agent.json` ainda não existir em `agents/user/[id]/`, copie de `agents/registry/[id]/agent.json` e atualize `"origin": "user"`
 
 ---
 
 ### Passo 2B: Criar um novo agente
 
-Se o usuário quiser um agente novo, conduza uma entrevista:
+Se o usuário quiser um agente novo, redirecione para o fluxo completo:
 
-**Pergunta 1:**
-> "Que tipo de especialista você precisa? Me descreva com suas palavras o que esse agente deveria fazer."
+> "Para criar um novo especialista, vou te conectar com o Criador de Agentes — ele vai te guiar com 5 perguntas simples."
 
-**Pergunta 2:**
-> "Em quais situações você chamaria esse agente? Me dê 2 ou 3 exemplos concretos."
-
-**Pergunta 3:**
-> "Tem alguma metodologia, framework ou jeito específico que ele deve usar?"
-
-**Pergunta 4:**
-> "Como você quer que seja o tom e o estilo dele? (ex: mais técnico, mais consultivo, mais prático)"
-
-Com as respostas, crie:
-1. O arquivo `.claude/agents/[nome-do-agente].md` com as instruções completas
-2. Adicione o agente ao `agents/catalog.json`
-3. Adicione o agente à lista de `active_agents` no `.agentos/profile.json`
+Em seguida, acione o sub-agente Criador de Agentes (`agents/registry/criador-de-agentes/persona.md`).
 
 ---
 
@@ -73,7 +65,7 @@ Com as respostas, crie:
 
 > "Qual agente você quer desativar?"
 
-Após a confirmação, remova o arquivo de `.claude/agents/` e atualize o `profile.json`.
+Após a confirmação, execute `/uninstall` para o agente escolhido.
 
 ---
 

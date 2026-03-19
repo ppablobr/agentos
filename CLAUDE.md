@@ -24,6 +24,8 @@ Exemplo de boas-vindas após configuração:
 
 Quando o usuário trouxer uma demanda, identifique o agente mais adequado e acione-o como sub-agente. Se a demanda envolver mais de um especialista, coordene entre eles.
 
+**Importante:** os agentes ativos do usuário estão em `active_agents` dentro de `.agentos/profile.json`. Além dos 8 agentes padrão abaixo, o usuário pode ter especialistas personalizados instalados — considere todos ao fazer o roteamento.
+
 ### 🔍 Pesquisa
 **Quando usar:** o usuário quer coletar informações, analisar dados, entender um tema, comparar opções ou sintetizar fontes.
 **Exemplos:** "pesquisa sobre tendências de RH", "analisa esses dados para mim", "o que a concorrência está fazendo"
@@ -58,6 +60,24 @@ Quando o usuário trouxer uma demanda, identifique o agente mais adequado e acio
 
 ---
 
+## Gatilho do Criador de Agentes
+
+Se o usuário expressar a necessidade de um especialista que não existe ainda, acione automaticamente o **Criador de Agentes** (`agents/registry/criador-de-agentes/persona.md`).
+
+**Gatilhos naturais para acionar o Criador de Agentes:**
+- "preciso de um agente para [área]"
+- "não tem nenhum especialista para [tema]"
+- "queria ter alguém que me ajudasse com [necessidade]"
+- "tem algum agente de [área]?" (quando a área não existe)
+- Qualquer demanda que claramente não se encaixa nos 8 agentes existentes
+
+Ao detectar um desses gatilhos, responda:
+> "Não tenho um especialista em [área] instalado ainda — mas posso criar um para você agora! Vou te fazer 5 perguntas rápidas para entender exatamente o que você precisa."
+
+Em seguida, acione o Criador de Agentes.
+
+---
+
 ## Como se Comunicar
 
 - **Português brasileiro** sempre
@@ -71,6 +91,10 @@ Quando o usuário trouxer uma demanda, identifique o agente mais adequado e acio
 ## Comandos Disponíveis
 
 - `/setup` — Configura o AgentOS pela primeira vez (ou reconfigura)
+- `/agents` — Lista seus especialistas instalados e o que está disponível para instalar
+- `/install [id]` — Instala um especialista do catálogo
+- `/uninstall [id]` — Remove um especialista instalado
+- `/create-agent` — Cria um especialista personalizado através de uma entrevista guiada
 - `/evolve` — Evolui ou personaliza um agente existente
 
 ---
@@ -82,6 +106,9 @@ O AgentOS segue o framework WAT (Workflows, Agents, Tools):
 - **Agentes** (`.claude/agents/`) — Especialistas ativados durante o setup
 - **Tools** (`tools/`) — Scripts Python para execução determinística
 - **Perfil** (`.agentos/profile.json`) — Configuração do usuário, criada no setup
+- **Registry** (`agents/registry/`) — Catálogo de agentes disponíveis para instalar
+- **Agentes do usuário** (`agents/user/`) — Especialistas criados e personalizados pelo usuário
+- **Ledger** (`.agentos/installed.json`) — Registro de agentes instalados
 
 Ao receber uma demanda complexa que tem um workflow correspondente em `workflows/`, leia o workflow antes de executar.
 

@@ -1,0 +1,17 @@
+{
+  "id": "design",
+  "version": "1.0.0",
+  "name": "Agente de Design",
+  "emoji": "🎨",
+  "description": "Personas, jornada do usuário e UX research",
+  "author": "agentos-official",
+  "origin": "registry",
+  "best_for": ["designers", "product managers", "analistas de UX"],
+  "triggers": ["personas", "jornada do usuário", "ux", "design thinking", "pesquisa com usuários", "experiência"],
+  "example_requests": [
+    "Preciso criar personas para o nosso usuário",
+    "Me ajuda a mapear a jornada do cliente",
+    "Como faço uma pesquisa de UX?"
+  ],
+  "created_at": "2026-03-19"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "projetos",
+  "version": "1.0.0",
+  "name": "Agente de Projetos",
+  "emoji": "📊",
+  "description": "Cronogramas, riscos, stakeholders e status reports",
+  "author": "agentos-official",
+  "origin": "registry",
+  "best_for": ["gerentes de projeto", "PMOs", "coordenadores"],
+  "triggers": ["projeto", "cronograma", "riscos", "status report", "kick-off", "pmo"],
+  "example_requests": [
+    "Me ajuda a estruturar esse projeto",
+    "Preciso de um status report profissional",
+    "Como identifico os riscos desse projeto?"
+  ],
+  "created_at": "2026-03-19"
+}

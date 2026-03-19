@@ -1,0 +1,17 @@
+{
+  "id": "tatico",
+  "version": "1.0.0",
+  "name": "Agente Tático",
+  "emoji": "🗺️",
+  "description": "Planos de ação, priorização e roadmaps de médio prazo",
+  "author": "agentos-official",
+  "origin": "registry",
+  "best_for": ["gerentes", "coordenadores", "líderes de time"],
+  "triggers": ["roadmap", "priorizar", "plano de ação", "trimestre", "backlog", "etapas"],
+  "example_requests": [
+    "Preciso criar um roadmap para o próximo trimestre",
+    "Me ajuda a priorizar esse backlog",
+    "Como divido esse objetivo em etapas concretas?"
+  ],
+  "created_at": "2026-03-19"
+}

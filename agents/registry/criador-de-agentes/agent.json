@@ -1,0 +1,18 @@
+{
+  "id": "criador-de-agentes",
+  "version": "1.0.0",
+  "name": "Criador de Agentes",
+  "emoji": "🧬",
+  "description": "Meta-agente que entrevista o usuário e cria novos agentes personalizados sem necessidade de conhecimento técnico",
+  "author": "agentos-official",
+  "origin": "registry",
+  "best_for": ["todos"],
+  "triggers": ["criar agente", "novo especialista", "preciso de um agente", "não tem ninguém para", "queria ter alguém que"],
+  "example_requests": [
+    "Preciso de um agente para RH",
+    "Quero criar um especialista em vendas",
+    "Não tem nenhum agente para jurídico"
+  ],
+  "always_installed": true,
+  "created_at": "2026-03-19"
+}
