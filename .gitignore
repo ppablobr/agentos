@@ -1,0 +1,21 @@
+# Segredos e credenciais
+.env
+.mcp.json
+credentials.json
+token.json
+.gcp/
+
+# Perfil do usuário (gerado no setup — não versionar)
+.agentos/
+
+# Agentes ativos do usuário (gerado no setup — cada um instala os seus)
+.claude/agents/
+
+# Arquivos temporários
+.tmp/
+__pycache__/
+*.pyc
+*.pyo
+
+# Sistema
+.DS_Store

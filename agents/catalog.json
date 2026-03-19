@@ -1,0 +1,117 @@
+{
+  "version": "1.0",
+  "agents": [
+    {
+      "id": "pesquisa",
+      "name": "Agente de Pesquisa",
+      "emoji": "🔍",
+      "description": "Levanta informações, analisa dados e sintetiza fontes",
+      "best_for": ["gestores", "analistas", "todos"],
+      "template": "agents/templates/pesquisa.md",
+      "target": ".claude/agents/pesquisa.md",
+      "example_requests": [
+        "Pesquisa sobre tendências de RH em 2026",
+        "Analisa esses dados para mim",
+        "O que a concorrência está fazendo?"
+      ]
+    },
+    {
+      "id": "requisitos",
+      "name": "Agente de Requisitos",
+      "emoji": "📋",
+      "description": "Mapeia necessidades e documenta o que precisa ser feito",
+      "best_for": ["gerentes de projeto", "analistas de negócio", "product managers"],
+      "template": "agents/templates/requisitos.md",
+      "target": ".claude/agents/requisitos.md",
+      "example_requests": [
+        "Preciso levantar os requisitos desse projeto",
+        "Me ajuda a estruturar uma entrevista com stakeholders",
+        "Documenta o que o time precisa para essa iniciativa"
+      ]
+    },
+    {
+      "id": "estrategico",
+      "name": "Agente Estratégico",
+      "emoji": "🧭",
+      "description": "Visão de longo prazo, OKRs e planejamento estratégico",
+      "best_for": ["diretores", "gerentes sênior", "fundadores"],
+      "template": "agents/templates/estrategico.md",
+      "target": ".claude/agents/estrategico.md",
+      "example_requests": [
+        "Preciso definir a estratégia do meu time para 2026",
+        "Como estruturo nossos OKRs?",
+        "Quero analisar o mercado antes de decidir"
+      ]
+    },
+    {
+      "id": "tatico",
+      "name": "Agente Tático",
+      "emoji": "🗺️",
+      "description": "Planos de ação, priorização e roadmaps de médio prazo",
+      "best_for": ["gerentes", "coordenadores", "líderes de time"],
+      "template": "agents/templates/tatico.md",
+      "target": ".claude/agents/tatico.md",
+      "example_requests": [
+        "Preciso criar um roadmap para o próximo trimestre",
+        "Me ajuda a priorizar esse backlog",
+        "Como divido esse objetivo em etapas concretas?"
+      ]
+    },
+    {
+      "id": "operacional",
+      "name": "Agente Operacional",
+      "emoji": "⚙️",
+      "description": "Processos, checklists, relatórios e rotinas",
+      "best_for": ["supervisores", "coordenadores", "analistas operacionais"],
+      "template": "agents/templates/operacional.md",
+      "target": ".claude/agents/operacional.md",
+      "example_requests": [
+        "Me ajuda a criar um processo de onboarding",
+        "Preciso de um checklist para reuniões de resultado",
+        "Como estruturo meu relatório semanal?"
+      ]
+    },
+    {
+      "id": "produto",
+      "name": "Agente de Produto",
+      "emoji": "📦",
+      "description": "PRDs, user stories, backlog e métricas de produto",
+      "best_for": ["product managers", "analistas de produto", "donos de produto"],
+      "template": "agents/templates/produto.md",
+      "target": ".claude/agents/produto.md",
+      "example_requests": [
+        "Preciso escrever o PRD dessa feature",
+        "Me ajuda a criar user stories",
+        "Como defino as métricas de sucesso desse produto?"
+      ]
+    },
+    {
+      "id": "design",
+      "name": "Agente de Design",
+      "emoji": "🎨",
+      "description": "Personas, jornada do usuário e UX research",
+      "best_for": ["designers", "product managers", "analistas de UX"],
+      "template": "agents/templates/design.md",
+      "target": ".claude/agents/design.md",
+      "example_requests": [
+        "Preciso criar personas para o nosso usuário",
+        "Me ajuda a mapear a jornada do cliente",
+        "Como faço uma pesquisa de UX?"
+      ]
+    },
+    {
+      "id": "projetos",
+      "name": "Agente de Projetos",
+      "emoji": "📊",
+      "description": "Cronogramas, riscos, stakeholders e status reports",
+      "best_for": ["gerentes de projeto", "PMOs", "coordenadores"],
+      "template": "agents/templates/projetos.md",
+      "target": ".claude/agents/projetos.md",
+      "example_requests": [
+        "Me ajuda a estruturar esse projeto",
+        "Preciso de um status report profissional",
+        "Como identifico os riscos desse projeto?"
+      ]
+    }
+  ]
+}
