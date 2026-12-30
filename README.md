@@ -1,258 +1,162 @@
 # AgentOS
 
-**Um sistema operacional de agentes de IA para profissionais — extensível, personalizável e sem necessidade de programar.**
+**Um time de especialistas em IA para profissionais que não programam.** Funciona no Claude Code, no Codex (ChatGPT), no Antigravity e Gemini CLI (Google) e no GitHub Copilot.
 
-O AgentOS transforma o Claude Code em uma plataforma completa de especialistas em IA. Vem com 8 agentes prontos para usar — e você pode instalar novos, criar especialistas sob medida para a sua realidade ou personalizar os existentes. Tudo por conversa, em português.
+Você conversa em português e o AgentOS chama o especialista certo: processos, projetos, requisitos, estratégia e outros. Se faltar algum, você cria o seu respondendo a 5 perguntas.
 
----
-
-## O que é o AgentOS?
-
-Imagine ter acesso a um time de especialistas disponíveis 24 horas, prontos para te ajudar com qualquer demanda profissional. O AgentOS faz isso usando Inteligência Artificial.
-
-Você conversa normalmente — em português — e o sistema identifica qual especialista é o mais adequado para te ajudar. É como ter um assistente que conhece o especialista certo para cada situação.
-
-O diferencial é que o AgentOS é **extensível como uma loja de apps**: você começa com os especialistas prontos, instala outros do catálogo, e pode criar novos especialistas sob medida para a sua empresa ou área — sem escrever uma linha de código.
-
-**Exemplos do que você pode fazer:**
-
-> *"Preciso criar um plano estratégico para o próximo trimestre"*
-
-> *"Me ajuda a levantar os requisitos para um novo sistema de RH"*
-
-> *"Quero estruturar o roadmap do meu produto para 2026"*
-
-> *"Cria um processo de onboarding para novos colaboradores"*
+> *"Preciso de um checklist para a conferência de carga"*
+>
+> *"Me ajuda a levantar os requisitos de um sistema de manutenção"*
+>
+> *"Cria um especialista em indicadores de produção"*
 
 ---
 
-## Especialistas disponíveis
+## Comece em 3 passos
 
-O AgentOS vem com 8 especialistas prontos. Você escolhe quais ativar no setup — e pode instalar, remover ou criar novos a qualquer momento.
+### 1. Instale uma ferramenta de IA
 
-| Especialista | O que faz |
+Escolha **uma**, de preferência a que sua empresa já contratou.
+
+| Ferramenta | Windows (PowerShell) | Mac | Conta necessária |
+|---|---|---|---|
+| [Claude Code](https://code.claude.com/docs/en/setup) | `irm https://claude.ai/install.ps1 \| iex` | `curl -fsSL https://claude.ai/install.sh \| bash` | Claude pago (Pro, Max, Team, Enterprise) ou Console. O plano gratuito não inclui |
+| [Codex](https://learn.chatgpt.com/docs/codex/cli) | `irm https://chatgpt.com/codex/install.ps1 \| iex` | `curl -fsSL https://chatgpt.com/codex/install.sh \| sh` | ChatGPT Plus, Pro, Business ou Enterprise |
+| [Antigravity CLI](https://antigravity.google/docs/install) | `irm https://antigravity.google/cli/install.ps1 \| iex` | `curl -fsSL https://antigravity.google/cli/install.sh \| bash` | Conta Google, inclusive gratuita |
+| [GitHub Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli) | `winget install GitHub.Copilot` | `brew install --cask copilot-cli` | Assinatura do GitHub Copilot. Algumas empresas podem entrar com a conta Microsoft |
+| [Gemini CLI](https://geminicli.com/docs/) | `npm install -g @google/gemini-cli` | `brew install gemini-cli` | Só para empresas com Gemini Code Assist Standard ou Enterprise. Nos demais casos, use o Antigravity |
+
+Planos mudam: confira a página oficial de cada ferramenta. Se a sua empresa usa o Microsoft 365 Copilot (o do Teams e do Word), veja [Microsoft 365 Copilot](#microsoft-365-copilot).
+
+### 2. Baixe o AgentOS
+
+**Sem Git:** [baixe o ZIP](https://github.com/ppablobr/agentos/archive/refs/heads/main.zip), extraia e abra a pasta `agentos-main`.
+
+**Com Git:**
+
+```bash
+git clone https://github.com/ppablobr/agentos.git
+```
+
+### 3. Abra a pasta e peça o setup
+
+Abra o terminal **dentro da pasta do AgentOS**. No Windows, abra a pasta no Explorador de Arquivos, clique com o botão direito e escolha "Abrir no Terminal". No Mac, digite `cd ` no Terminal, arraste a pasta para a janela e tecle Enter.
+
+Digite o comando da sua ferramenta:
+
+| Ferramenta | Comando |
 |---|---|
-| 🔍 **Pesquisa** | Levanta informações, analisa dados, sintetiza fontes |
-| 📋 **Requisitos** | Mapeia necessidades, entrevista stakeholders, documenta requisitos |
-| 🧭 **Estratégico** | Visão de longo prazo, OKRs, análise de mercado, posicionamento |
-| 🗺️ **Tático** | Planos de ação, priorização, roadmaps de médio prazo |
-| ⚙️ **Operacional** | Processos, checklists, relatórios, execução do dia a dia |
-| 📦 **Produto** | PRDs, user stories, backlog, métricas de produto |
-| 🎨 **Design** | Personas, jornada do usuário, UX research, conceitos visuais |
-| 📊 **Projetos** | Cronogramas, riscos, stakeholders, status reports |
+| Claude Code | `claude` |
+| Codex | `codex` |
+| Antigravity | `agy` |
+| GitHub Copilot | `copilot` |
+| Gemini CLI | `gemini` |
 
----
-
-## Instalação
-
-Siga os passos abaixo. Leva menos de 10 minutos.
-
-### Passo 1 — Instale o Git
-
-O Git é um programa para baixar e gerenciar código. Se você ainda não tem:
-
-- **Windows:** Baixe e instale em [git-scm.com/download/win](https://git-scm.com/download/win)
-  - Durante a instalação, clique em "Next" em todas as telas — as configurações padrão funcionam bem
-- **Mac:** Abra o Terminal e execute `git --version`. Se o Git não estiver instalado, o Mac vai te perguntar se quer instalar automaticamente
-- **Linux:** Execute `sudo apt install git` no terminal
-
-> **Como verificar se deu certo:** Abra o terminal e digite `git --version`. Se aparecer algo como `git version 2.x.x`, está funcionando.
-
----
-
-### Passo 2 — Instale o Claude Code
-
-O Claude Code é o programa que roda o AgentOS. É gratuito para começar.
-
-1. Acesse [claude.ai/code](https://claude.ai/code) e faça o download
-2. Siga as instruções de instalação para o seu sistema operacional
-3. Faça login com sua conta Anthropic (ou crie uma gratuitamente)
-
-> **Não tem conta?** Acesse [claude.ai](https://claude.ai) e clique em "Sign up" para criar uma conta gratuita.
-
----
-
-### Passo 3 — Baixe o AgentOS
-
-Abra o terminal (no Mac: `Cmd + Espaço`, digite "Terminal"; no Windows: tecle `Win`, digite "cmd") e execute:
-
-```bash
-git clone https://github.com/seu-usuario/agentos.git
-cd agentos
-```
-
-> **O que isso faz:** Cria uma pasta chamada `agentos` no seu computador com todos os arquivos necessários.
-
----
-
-### Passo 4 — Abra no Claude Code
-
-Ainda no terminal, dentro da pasta `agentos`, execute:
-
-```bash
-claude .
-```
-
-O Claude Code vai abrir. Você verá uma tela de chat.
-
----
-
-### Passo 5 — Faça o setup
-
-No chat do Claude Code, digite:
+Na primeira vez, faça login. Se ela perguntar se você confia na pasta, aceite: sem isso, as instruções do AgentOS podem não ser carregadas. Depois escreva:
 
 ```
-/setup
+Quero configurar o AgentOS
 ```
 
-O AgentOS vai iniciar uma conversa guiada e te perguntar:
-- Seu nome
-- Seu cargo ou função
-- Um pouco sobre o seu trabalho e desafios
-
-Com base nas suas respostas, ele vai sugerir quais especialistas fazem mais sentido para você. Você escolhe quais ativar — pode ser um, alguns ou todos.
-
-> **Pronto!** Após o setup, seu AgentOS está configurado e pronto para usar.
+São 3 perguntas rápidas e a escolha dos especialistas. A ferramenta pode pedir permissão para ler arquivos e gravar o seu perfil.
 
 ---
 
 ## Como usar
 
-Depois do setup, é só conversar naturalmente. Alguns exemplos:
+Converse normalmente. As frases abaixo funcionam em qualquer ferramenta:
 
-**Planejamento estratégico:**
-> "Preciso definir os OKRs do meu time para 2026"
+| Para | Diga | Atalho |
+|---|---|---|
+| Configurar ou mudar o perfil | "configurar o AgentOS" | `setup` |
+| Ver os especialistas | "ver especialistas" | `list-agents` |
+| Ativar um do catálogo | "ativar design" | `install design` |
+| Desativar | "desativar design" | `uninstall design` |
+| Criar um sob medida | "criar um especialista" | `create-agent` |
+| Personalizar | "personalizar o operacional" | `evolve` |
 
-**Gestão de projetos:**
-> "Me ajuda a criar um cronograma para o lançamento do produto em junho"
+Se preferir os atalhos, use `/setup` no Claude Code e no Copilot, e `$setup` no Codex.
 
-**Processos:**
-> "Quero criar um processo de revisão mensal de resultados para a minha equipe"
+### Especialistas de fábrica
 
-**Produto:**
-> "Preciso escrever o PRD de uma nova funcionalidade de pagamento"
-
-**Pesquisa:**
-> "Pesquisa quais são as principais tendências de gestão de pessoas em 2025"
-
-O AgentOS entende o que você precisa e conecta você ao especialista certo. Se a demanda envolver mais de um especialista, ele coordena entre eles automaticamente.
-
----
-
-## Gerenciando seus especialistas
-
-O AgentOS trata agentes como apps instaláveis. Você pode instalar, remover e criar especialistas sem nenhum conhecimento técnico.
-
-### Ver seus especialistas
-
-```
-/agents
-```
-
-Lista os especialistas ativos e os disponíveis para instalar.
-
-### Instalar um especialista
-
-```
-/install design
-```
-
-Instala um especialista do catálogo. O AgentOS mostra uma descrição e pede confirmação antes de instalar.
-
-### Remover um especialista
-
-```
-/uninstall design
-```
-
-Remove um especialista. Agentes que você criou têm sua definição preservada e podem ser reinstalados.
-
-### Criar um especialista personalizado
-
-```
-/create-agent
-```
-
-Lança o **Criador de Agentes** — um meta-especialista que te guia com 5 perguntas simples e gera um novo agente sob medida para a sua realidade. Não é preciso saber nada de tecnologia.
-
-Você também pode dizer naturalmente: *"Preciso de um agente para RH"* ou *"Não tem nenhum especialista para jurídico?"* — o AgentOS detecta a necessidade e inicia o processo automaticamente.
-
-### Personalizar um especialista existente
-
-```
-/evolve
-```
-
-Adapta o comportamento de um especialista: adiciona contexto da sua empresa, muda o tom, inclui metodologias específicas.
+| Especialista | O que faz |
+|---|---|
+| ⚙️ **Operacional** | Processos, SOPs, checklists, relatórios, rotinas |
+| 📊 **Projetos** | Cronogramas, riscos, stakeholders, status reports |
+| 📋 **Requisitos** | Entrevistas, mapeamento de necessidades, documentação |
+| 🔍 **Pesquisa** | Levantamento de informações, análise de dados, síntese de fontes |
+| 🗺️ **Tático** | Planos de ação, priorização, roadmaps |
+| 🧭 **Estratégico** | Visão de longo prazo, OKRs, análise de mercado |
+| 📦 **Produto** | PRDs, user stories, backlog, métricas |
+| 🎨 **Design** | Personas, jornada do usuário, pesquisa de UX |
 
 ---
 
-## Integração com GitHub (opcional)
+## Usar em equipe ou em um hackathon
 
-Se você usa o GitHub para gerenciar projetos ou código, pode conectar o AgentOS para que os especialistas tenham acesso direto aos seus repositórios.
+**Antes do evento**
+- Defina uma ferramenta por grupo e confirme que todos conseguem fazer login.
+- Teste a instalação em um computador da empresa: proxy, antivírus ou falta de permissão podem bloquear os instaladores.
+- Combine com TI e jurídico quais dados podem ser usados. Na dúvida, use dados fictícios.
 
-### Como configurar
+**Durante o evento**
+1. Cada pessoa faz o próprio setup.
+2. O grupo descreve o problema para o **Requisitos** e mapeia o processo com o **Operacional**.
+3. Com o problema claro, o grupo cria um especialista próprio.
 
-**1. Crie um token de acesso no GitHub**
-
-- Acesse [github.com/settings/tokens](https://github.com/settings/tokens)
-- Clique em **"Generate new token (classic)"**
-- Em "Note", coloque um nome como `AgentOS`
-- Em "Expiration", escolha o prazo que preferir
-- Em "Select scopes", marque: `repo`, `read:org`
-- Clique em **"Generate token"** e copie o token gerado (ele aparece só uma vez)
-
-**2. Configure o token no AgentOS**
-
-Abra o arquivo `.env` na pasta do AgentOS (é um arquivo de texto simples) e adicione:
-
-```
-GITHUB_PERSONAL_ACCESS_TOKEN=seu_token_aqui
-```
-
-Substitua `seu_token_aqui` pelo token que você copiou.
-
-**3. Teste a integração**
-
-No chat, peça algo como:
-
-> "Quais são os repositórios que tenho no GitHub?"
-
-Se tudo estiver certo, o AgentOS vai listar seus repositórios.
+**Para compartilhar um especialista**, envie a pasta dele, que fica em `agents/user/`. Quem receber coloca no mesmo lugar e diz "ativar [nome]". Times que usam Git podem versionar essa pasta.
 
 ---
 
-## Dúvidas frequentes
+## Microsoft 365 Copilot
 
-**O AgentOS funciona em português?**
-Sim. Todo o sistema foi desenvolvido em português brasileiro. Você pode conversar naturalmente.
+O Microsoft 365 Copilot não abre pastas do computador como as ferramentas acima, então o setup não roda nele. Mas dá para levar um especialista por vez:
 
-**Precisa saber programar para usar?**
-Não. A instalação requer alguns comandos simples no terminal (todos explicados acima), mas o uso diário é só conversar.
+1. No Microsoft 365 Copilot, crie um agente pelo [Agent Builder](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/copilot-studio-lite-build).
+2. Na aba **Configurar**, cole em **Instruções** o conteúdo do `persona.md` do especialista, por exemplo [o Operacional](agents/registry/operacional/persona.md). Todos os de fábrica cabem no limite de 8.000 caracteres.
+3. Use o nome e a descrição do `agent.json` da mesma pasta.
 
-**É gratuito?**
-O AgentOS em si é gratuito e open source. O Claude Code usa a API da Anthropic, que tem um plano gratuito. Para uso intenso, pode ser necessário um plano pago.
-
-**Posso usar em equipe?**
-Sim. Cada pessoa instala o AgentOS na sua máquina e faz o seu próprio setup. Os especialistas podem ser personalizados para cada usuário ou padronizados para o time.
-
-**E se eu quiser adicionar um especialista que não existe?**
-Use o comando `/create-agent`. O Criador de Agentes vai te guiar com 5 perguntas simples e gerar o especialista sob medida. Você também pode simplesmente dizer: *"Preciso de um agente para [área]"* — o AgentOS detecta e inicia o processo automaticamente.
-
-**Como atualizo o AgentOS quando sair uma nova versão?**
-Na pasta do AgentOS, execute no terminal:
-```bash
-git pull
-```
+O recurso depende da licença e das regras da sua empresa.
 
 ---
+
+## Problemas comuns
+
+**A ferramenta não se comporta como o AgentOS.** Confira se o terminal está dentro da pasta do AgentOS, a que contém o arquivo `AGENTS.md`, e se você aceitou confiar na pasta. Feche e abra de novo. Se persistir, escreva: "Leia o arquivo AGENTS.md e siga as instruções".
+
+**O setup não consegue gravar o perfil.** Aceite o pedido de permissão. No Codex, se você baixou o ZIP, a pasta pode abrir só para leitura: digite `/permissions` e libere a edição.
+
+**Comando não encontrado depois de instalar.** Feche o terminal e abra outro.
+
+**O Gemini CLI diz que o cliente não é mais suportado.** Contas pessoais migraram para o Antigravity CLI. Instale-o e use a mesma pasta.
+
+**Como atualizo?** Com Git, rode `git pull`. Sem Git, baixe o novo ZIP e copie para ele as pastas `agents/user` e `.agentos` (que é oculta).
+
+**Já usava uma versão anterior?** Seu perfil continua valendo. Os arquivos antigos em `.claude/agents/` não são mais usados. Se você não tiver outros agentes ali, pode apagá-los.
+
+---
+
+## Como funciona
+
+O AgentOS é só texto: não há servidor, chave de API própria nem programa em segundo plano. A conversa é processada pela ferramenta que você escolheu, segundo os termos dela.
+
+```
+AGENTS.md            Instruções principais, lidas por todas as ferramentas
+.agents/skills/      Os 6 comandos, no padrão aberto Agent Skills
+agents/registry/     Especialistas de fábrica
+agents/user/         Especialistas criados ou personalizados por você
+.agentos/            Seu perfil (pessoal, fora do Git)
+
+CLAUDE.md, .claude/  Adaptadores para o Claude Code
+.gemini/             Adaptador para o Gemini CLI
+```
+
+Para mudar um comando, edite apenas o arquivo em `.agents/skills/`: os adaptadores só apontam para ele. Padrões usados: [AGENTS.md](https://agents.md) e [Agent Skills](https://agentskills.io).
 
 ## Contribuindo
 
-Este projeto é open source. Pull requests são bem-vindos.
-
----
+Pull requests são bem-vindos.
 
 ## Licença
 
-MIT
+[MIT](LICENSE)
