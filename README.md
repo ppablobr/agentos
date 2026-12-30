@@ -37,137 +37,79 @@ O AgentOS transforma a ferramenta de IA que você já usa em um time de especial
 
 ## Comece em 3 passos
 
-### 1. Instale uma ferramenta de IA
+Leva uns 10 minutos e não exige saber programar.
 
-Escolha **uma**, de preferência a que sua empresa já contratou, e clique para ver como instalar.
+### 1. Instale um aplicativo de IA
 
-<details>
-<summary><b>Claude Code</b> (Anthropic): exige conta paga</summary>
+Escolha **um**, de preferência o que sua empresa já contratou, instale e faça login.
 
-Conta Claude Pro, Max, Team ou Enterprise, ou conta do Console. O plano gratuito não inclui o Claude Code.
+| Aplicativo | Conta necessária | Baixar |
+|:--|:--|:--|
+| **Claude** (Anthropic) | Paga: Pro, Max, Team ou Enterprise | [Windows e Mac](https://claude.com/download) |
+| **ChatGPT**, com o Codex (OpenAI) | ChatGPT, com limites conforme o plano | [Windows e Mac](https://chatgpt.com/download/) |
+| **Antigravity** (Google) | Google, inclusive gratuita | [Windows e Mac](https://antigravity.google/download) |
+| **GitHub Copilot** (Microsoft) | Assinatura do GitHub Copilot. Exige também o [Git](https://git-scm.com/downloads) | [Windows e Mac](https://github.com/features/ai/github-app) |
 
-Windows (PowerShell):
-
-```powershell
-irm https://claude.ai/install.ps1 | iex
-```
-
-Mac:
-
-```bash
-curl -fsSL https://claude.ai/install.sh | bash
-```
-
-[Página oficial](https://code.claude.com/docs/en/setup)
-</details>
+Planos mudam: confirme na página oficial antes de contratar. Se a sua empresa usa o Copilot do Teams e do Word, veja [Microsoft 365 Copilot](#microsoft-365-copilot).
 
 <details>
-<summary><b>Codex</b> (OpenAI): incluído no ChatGPT Plus ou superior</summary>
+<summary><b>Prefere usar o terminal?</b></summary>
 
-Conta ChatGPT Plus, Pro, Business ou Enterprise.
+| Ferramenta | Windows (PowerShell) | Mac | Para abrir |
+|:--|:--|:--|:--|
+| [Claude Code](https://code.claude.com/docs/en/setup) | `irm https://claude.ai/install.ps1 \| iex` | `curl -fsSL https://claude.ai/install.sh \| bash` | `claude` |
+| [Codex](https://learn.chatgpt.com/docs/codex/cli) (ChatGPT Plus ou superior) | `irm https://chatgpt.com/codex/install.ps1 \| iex` | `curl -fsSL https://chatgpt.com/codex/install.sh \| sh` | `codex` |
+| [Antigravity CLI](https://antigravity.google/docs/install) | `irm https://antigravity.google/cli/install.ps1 \| iex` | `curl -fsSL https://antigravity.google/cli/install.sh \| bash` | `agy` |
+| [GitHub Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli) | `winget install GitHub.Copilot` | `brew install --cask copilot-cli` | `copilot` |
+| [Gemini CLI](https://geminicli.com/docs/) (só licenças empresariais) | `npm install -g @google/gemini-cli` | `brew install gemini-cli` | `gemini` |
 
-Windows (PowerShell):
-
-```powershell
-irm https://chatgpt.com/codex/install.ps1 | iex
-```
-
-Mac:
-
-```bash
-curl -fsSL https://chatgpt.com/codex/install.sh | sh
-```
-
-[Página oficial](https://learn.chatgpt.com/docs/codex/cli)
-</details>
-
-<details>
-<summary><b>Antigravity CLI</b> (Google): aceita conta gratuita</summary>
-
-Qualquer conta Google, inclusive gratuita.
-
-Windows (PowerShell):
-
-```powershell
-irm https://antigravity.google/cli/install.ps1 | iex
-```
-
-Mac:
-
-```bash
-curl -fsSL https://antigravity.google/cli/install.sh | bash
-```
-
-[Página oficial](https://antigravity.google/docs/install)
-</details>
-
-<details>
-<summary><b>GitHub Copilot CLI</b> (Microsoft): exige assinatura do Copilot</summary>
-
-Assinatura do GitHub Copilot. Algumas empresas podem entrar com a conta Microsoft. Se a sua usa o Copilot do Teams e do Word, veja [Microsoft 365 Copilot](#microsoft-365-copilot).
-
-Windows (PowerShell):
-
-```powershell
-winget install GitHub.Copilot
-```
-
-Mac:
-
-```bash
-brew install --cask copilot-cli
-```
-
-[Página oficial](https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli)
-</details>
-
-<details>
-<summary><b>Gemini CLI</b> (Google): só para licenças empresariais</summary>
-
-Empresas com Gemini Code Assist Standard ou Enterprise. Nos demais casos, use o Antigravity.
-
-Windows (exige Node.js):
-
-```powershell
-npm install -g @google/gemini-cli
-```
-
-Mac:
-
-```bash
-brew install gemini-cli
-```
-
-[Página oficial](https://geminicli.com/docs/)
-</details>
-
-Planos mudam: confirme na página oficial antes de contratar.
-
-### 2. Baixe o AgentOS
-
-**[Baixar o ZIP](https://github.com/ppablobr/agentos/archive/refs/heads/main.zip)**, extrair e abrir a pasta `agentos-main`. Se você usa Git:
-
-```bash
-git clone https://github.com/ppablobr/agentos.git
-```
-
-### 3. Abra a pasta e peça o setup
-
-Abra o terminal **dentro da pasta do AgentOS**:
+Depois de baixar o AgentOS (passo 2), abra o terminal **dentro da pasta dele**, digite o comando da última coluna, faça login e continue a partir do item 3 do [passo 3](#3-abra-a-pasta-e-peça-o-setup).
 
 - **Windows:** abra a pasta no Explorador de Arquivos, clique com o botão direito e escolha "Abrir no Terminal".
 - **Mac:** digite `cd ` no Terminal, arraste a pasta para a janela e tecle Enter.
+</details>
 
-Digite o comando da sua ferramenta (`claude`, `codex`, `agy`, `copilot` ou `gemini`), faça login e escreva:
+### 2. Baixe o AgentOS
 
-```
-Quero configurar o AgentOS
-```
-
-São 3 perguntas rápidas e a escolha dos especialistas.
+1. **[Baixe o ZIP](https://github.com/ppablobr/agentos/archive/refs/heads/main.zip)**.
+2. Extraia. No Windows, clique com o botão direito no arquivo e escolha "Extrair Tudo". No Mac, dê dois cliques.
+3. Guarde a pasta `agentos-main` em um lugar fixo, como Documentos.
 
 > [!IMPORTANT]
-> Se a ferramenta perguntar se você confia na pasta, aceite. Sem isso, as instruções do AgentOS podem não ser carregadas. Ela também pode pedir permissão para ler arquivos e gravar o seu perfil.
+> A pasta certa é a que tem o arquivo `README.md` logo dentro. No Windows, a extração costuma criar uma `agentos-main` dentro de outra: use a de dentro.
+
+Se você usa Git, pode clonar: `git clone https://github.com/ppablobr/agentos.git`
+
+### 3. Abra a pasta e peça o setup
+
+1. Abra a pasta no aplicativo:
+
+   | Aplicativo | Onde clicar |
+   |:--|:--|
+   | **Claude** | Aba **Code** → ambiente **Local** → **Open folder…** |
+   | **ChatGPT** | **Codex** na barra lateral → crie um projeto → **Add folder** |
+   | **Antigravity** | **New Project** → **Add Folder** → **Create** |
+   | **GitHub Copilot** | **+** ao lado de **Sessions** → **Open local folder** |
+
+2. Se perguntar onde trabalhar, escolha **Local**, e não nuvem nem *worktree*.
+3. Se perguntar se você confia na pasta, aceite.
+4. Escreva na conversa:
+
+   ```
+   Quero configurar o AgentOS
+   ```
+
+**Deu certo se** ele der as boas-vindas e perguntar o seu nome. São 3 perguntas rápidas e a escolha dos especialistas. No final, ele pede permissão para gravar o seu perfil: aceite.
+
+Se ele responder outra coisa, veja [Problemas comuns](#problemas-comuns).
+
+### Primeiros pedidos para testar
+
+- "Crie um checklist para a abertura do turno"
+- "Monte um cronograma para trocar o fornecedor de embalagens em 60 dias"
+- "Me ajude a entender por que os pedidos atrasam. Faça perguntas"
+
+Nos próximos dias, abra a mesma pasta e peça o que precisar. O setup é só uma vez.
 
 ## Especialistas
 
@@ -211,7 +153,7 @@ O time pode ir além dos especialistas:
 
 **Antes do evento**
 
-- [ ] Definir uma ferramenta por grupo e confirmar que todos conseguem fazer login
+- [ ] Definir uma ferramenta por grupo e confirmar que todos têm conta e conseguem fazer login
 - [ ] Testar a instalação em um computador da empresa: proxy, antivírus ou falta de permissão podem bloquear os instaladores
 - [ ] Combinar com TI e jurídico quais dados podem ser usados. Na dúvida, usar dados fictícios
 
@@ -239,17 +181,26 @@ O recurso depende da licença e das regras da sua empresa.
 <details>
 <summary><b>A ferramenta não se comporta como o AgentOS</b></summary>
 
-Confira se o terminal está dentro da pasta que contém o arquivo `AGENTS.md` e se você aceitou confiar nela. Feche e abra de novo. Se persistir, escreva: "Leia o arquivo AGENTS.md e siga as instruções".
+1. Confira se você abriu a pasta certa: a que tem o arquivo `README.md` logo dentro. É a causa mais comum.
+2. Confira se você aceitou confiar na pasta.
+3. Comece uma conversa nova.
+4. Se persistir, escreva: "Leia o arquivo AGENTS.md e siga as instruções".
 </details>
 
 <details>
 <summary><b>O setup não consegue gravar o perfil</b></summary>
 
-Aceite o pedido de permissão. No Codex, se você baixou o ZIP, a pasta pode abrir só para leitura: digite `/permissions` e libere a edição.
+Aceite o pedido de permissão. No Codex, se você baixou o ZIP, a pasta pode abrir só para leitura: mude a permissão no seletor abaixo da caixa de mensagem ou, no terminal, digite `/permissions`.
 </details>
 
 <details>
-<summary><b>Comando não encontrado depois de instalar</b></summary>
+<summary><b>Não consigo instalar no computador da empresa</b></summary>
+
+Peça à TI para instalar o aplicativo ou liberar o seu usuário. O AgentOS em si não instala nada: é uma pasta com arquivos de texto.
+</details>
+
+<details>
+<summary><b>O terminal diz que o comando não foi encontrado</b></summary>
 
 Feche o terminal e abra outro.
 </details>
@@ -263,7 +214,13 @@ Contas pessoais migraram para o Antigravity CLI. Instale-o e use a mesma pasta.
 <details>
 <summary><b>Como atualizo o AgentOS?</b></summary>
 
-Com Git, rode `git pull`. Sem Git, baixe o novo ZIP e copie para ele as pastas `agents/user` e `.agentos` (que é oculta).
+Com Git, rode `git pull`. Sem Git, baixe o novo ZIP e copie da pasta antiga para a nova:
+
+- `agents/user`, com os especialistas que você criou
+- `.agentos`, com o seu perfil
+- as skills que você adicionou em `.agents/skills`
+
+As pastas que começam com ponto são ocultas: [veja como mostrá-las](docs/skills-e-mcps.md#o-que-é-compartilhado-e-o-que-é-pessoal).
 </details>
 
 <details>
