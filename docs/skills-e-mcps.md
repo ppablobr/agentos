@@ -13,6 +13,8 @@ Pastas que começam com ponto são **ocultas**, mas isso não quer dizer que fic
 |:--|:--|:--|
 | `.agents/skills/` | Sim | É do time |
 | `agents/user/` | Sim | Especialistas criados pelo time |
+| `spaces/` | Sim | Conhecimento das áreas |
+| `output/` | Não | Trabalhos pontuais, que podem ter dados sensíveis |
 | `.agentos/` | Não | Seu perfil |
 | `.mcp.json`, `.agents/mcp_config.json`, `.env` | Não | Podem conter senhas e chaves |
 
