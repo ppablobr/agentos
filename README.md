@@ -37,7 +37,7 @@ O AgentOS transforma a ferramenta de IA que você já usa em um time de especial
 
 ## Comece em 3 passos
 
-Leva uns 10 minutos e não exige saber programar.
+Não exige saber programar.
 
 ### 1. Instale um aplicativo de IA
 
