@@ -41,12 +41,12 @@ Não exige saber programar.
 
 ### 1. Instale um aplicativo de IA
 
-Escolha **um**, de preferência o que sua empresa já contratou, instale e faça login.
+Escolha **um**, instale e faça login. Use o que sua empresa já contratou. Não tem nenhum? Comece pelo **Antigravity**, que aceita conta Google gratuita.
 
 | Aplicativo | Conta necessária | Baixar |
 |:--|:--|:--|
 | **Claude** (Anthropic) | Paga: Pro, Max, Team ou Enterprise | [Windows e Mac](https://claude.com/download) |
-| **ChatGPT**, com o Codex (OpenAI) | ChatGPT, com limites conforme o plano | [Windows e Mac](https://chatgpt.com/download/) |
+| **ChatGPT**, com o Codex (OpenAI) | ChatGPT Plus ou superior. Nos planos Free e Go, o Codex está sendo liberado aos poucos | [Windows e Mac](https://chatgpt.com/download/) |
 | **Antigravity** (Google) | Google, inclusive gratuita | [Windows e Mac](https://antigravity.google/download) |
 | **GitHub Copilot** (Microsoft) | Assinatura do GitHub Copilot. Exige também o [Git](https://git-scm.com/downloads) | [Windows e Mac](https://github.com/features/ai/github-app) |
 
@@ -103,6 +103,9 @@ Se você usa Git, pode clonar: `git clone https://github.com/ppablobr/agentos.gi
 
 Se ele responder outra coisa, veja [Problemas comuns](#problemas-comuns).
 
+> [!WARNING]
+> O que você escreve é processado pela ferramenta de IA que você escolheu. Antes de usar dados pessoais ou da empresa, confira se a política da empresa permite. Para testar, use dados fictícios.
+
 ### Primeiros pedidos para testar
 
 - "Crie um checklist para a abertura do turno"
@@ -115,14 +118,14 @@ Nos próximos dias, abra a mesma pasta e peça o que precisar. O setup é só um
 
 | Especialista | Chame para |
 |:--|:--|
-| ⚙️ **Operacional** | Processos, SOPs, checklists, relatórios, rotinas |
-| 📊 **Projetos** | Cronogramas, riscos, stakeholders, status reports |
-| 📋 **Requisitos** | Entrevistas, mapeamento de necessidades, documentação |
-| 🔍 **Pesquisa** | Levantamento de informações, análise de dados, síntese de fontes |
-| 🗺️ **Tático** | Planos de ação, priorização, roadmaps |
-| 🧭 **Estratégico** | Visão de longo prazo, OKRs, análise de mercado |
-| 📦 **Produto** | PRDs, user stories, backlog, métricas |
-| 🎨 **Design** | Personas, jornada do usuário, pesquisa de UX |
+| ⚙️ **Operacional** | Padronizar processos, criar checklists, relatórios e rotinas |
+| 📊 **Projetos** | Montar cronogramas, prever riscos, informar o andamento aos envolvidos |
+| 📋 **Requisitos** | Entender um problema, preparar entrevistas, documentar o que é preciso |
+| 🔍 **Pesquisa** | Levantar informações, analisar dados, comparar opções |
+| 🗺️ **Tático** | Transformar metas em plano de ação e definir prioridades |
+| 🧭 **Estratégico** | Pensar no longo prazo, definir objetivos e metas, analisar o mercado |
+| 📦 **Produto** | Descrever um produto ou sistema, organizar o que fazer primeiro, medir resultados |
+| 🎨 **Design** | Entender o usuário, mapear a experiência dele, propor melhorias |
 | ➕ **O seu** | O que faltar: diga "criar um especialista" |
 
 ## Comandos
@@ -147,7 +150,7 @@ O time pode ir além dos especialistas:
 | **Skill** | Um passo a passo que a IA segue | O padrão de relatório da empresa | Fica em `.agents/skills/` e vai junto com o projeto |
 | **MCP** | Uma conexão com outro sistema | Notion, GitHub, banco de dados | Cada pessoa conecta o seu, porque usa o próprio login |
 
-O AgentOS já vem com skills para **Excel, Word, PowerPoint e PDF**. É só pedir o arquivo.
+O AgentOS já vem com skills para **Excel, Word, PowerPoint e PDF**. É só pedir o arquivo. Se faltar algum programa no computador, a IA explica e pede autorização para instalar.
 
 **[Como adicionar skills e MCPs em cada ferramenta](docs/skills-e-mcps.md)**
 
@@ -198,7 +201,7 @@ Aceite o pedido de permissão. No Codex, se você baixou o ZIP, a pasta pode abr
 <details>
 <summary><b>Não consigo instalar no computador da empresa</b></summary>
 
-Peça à TI para instalar o aplicativo ou liberar o seu usuário. O AgentOS em si não instala nada: é uma pasta com arquivos de texto.
+Peça à TI para instalar o aplicativo ou liberar o seu usuário. O AgentOS em si é uma pasta, sem instalador. Só as skills de Excel, Word, PowerPoint e PDF trazem scripts e podem precisar de programas como Python, Node.js e LibreOffice. A IA é orientada a pedir autorização antes de instalar qualquer um.
 </details>
 
 <details>
@@ -243,7 +246,7 @@ flowchart LR
     esp --> entrega([Resultado])
 ```
 
-O AgentOS é só texto: não há servidor, chave de API própria nem programa em segundo plano. A conversa é processada pela ferramenta que você escolheu, segundo os termos dela.
+O AgentOS é um conjunto de instruções em texto, mais os scripts das skills de Excel, Word, PowerPoint e PDF. Não há servidor, chave de API própria nem programa em segundo plano. A conversa é processada pela ferramenta que você escolheu, segundo os termos dela.
 
 <details>
 <summary><b>Estrutura do repositório</b></summary>
