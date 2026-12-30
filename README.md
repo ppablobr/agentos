@@ -13,6 +13,7 @@
   <a href="#comece-em-3-passos"><b>Começar</b></a> ·
   <a href="#especialistas">Especialistas</a> ·
   <a href="#comandos">Comandos</a> ·
+  <a href="#skills-e-mcps">Skills e MCPs</a> ·
   <a href="#em-equipe-ou-em-um-hackathon">Hackathon</a> ·
   <a href="#problemas-comuns">Ajuda</a>
 </p>
@@ -195,6 +196,17 @@ Não é preciso decorar nada: as frases funcionam em qualquer ferramenta. Se pre
 | Criar um sob medida | "criar um especialista" | `create-agent` |
 | Personalizar | "personalizar o operacional" | `evolve` |
 
+## Skills e MCPs
+
+O time pode ir além dos especialistas:
+
+| | O que é | Exemplo | Como compartilhar |
+|:--|:--|:--|:--|
+| **Skill** | Um passo a passo que a IA segue | O padrão de relatório da empresa | Fica em `.agents/skills/` e vai junto com o projeto |
+| **MCP** | Uma conexão com outro sistema | Notion, GitHub, banco de dados | Cada pessoa conecta o seu, porque usa o próprio login |
+
+**[Como adicionar skills e MCPs em cada ferramenta](docs/skills-e-mcps.md)**
+
 ## Em equipe ou em um hackathon
 
 **Antes do evento**
@@ -279,7 +291,8 @@ O AgentOS é só texto: não há servidor, chave de API própria nem programa em
 
 ```
 AGENTS.md            Instruções principais, lidas por todas as ferramentas
-.agents/skills/      Os 6 comandos, no padrão aberto Agent Skills
+.agents/skills/      Comandos e skills do time, no padrão aberto Agent Skills
+docs/                Guia de skills e MCPs
 agents/registry/     Especialistas de fábrica
 agents/user/         Especialistas criados ou personalizados por você
 .agentos/            Seu perfil (pessoal, fora do Git)
