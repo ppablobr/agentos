@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" role="img" aria-labelledby="t d">
+  <title id="t">AgentOS</title>
+  <desc id="d">Um time de especialistas em IA para quem não programa: Operacional, Projetos, Requisitos, Pesquisa, Tático, Estratégico, Produto e Design, mais os que você criar.</desc>
+  <rect width="1280" height="400" rx="20" fill="#12231f"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="72" y="172" font-size="92" font-weight="700" letter-spacing="-3" fill="#f6f2e7">Agent<tspan fill="#f4b740">OS</tspan></text>
+    <text x="76" y="232" font-size="29" fill="#d5dcd2">Um time de especialistas em IA</text>
+    <text x="76" y="270" font-size="29" fill="#d5dcd2">para quem não programa.</text>
+    <text x="76" y="328" font-size="19" fill="#93a89f">Claude Code · Codex · Antigravity · Copilot · Gemini CLI</text>
+    <g font-size="21" font-weight="600" fill="#f6f2e7">
+      <g fill="#1d3630" stroke="#33554c" stroke-width="1.5">
+        <rect x="748" y="62" width="222" height="56" rx="12"/>
+        <rect x="986" y="62" width="222" height="56" rx="12"/>
+        <rect x="748" y="134" width="222" height="56" rx="12"/>
+        <rect x="986" y="134" width="222" height="56" rx="12"/>
+        <rect x="748" y="206" width="222" height="56" rx="12"/>
+        <rect x="986" y="206" width="222" height="56" rx="12"/>
+        <rect x="748" y="278" width="143" height="56" rx="12"/>
+        <rect x="907" y="278" width="143" height="56" rx="12"/>
+      </g>
+      <rect x="1066" y="278" width="142" height="56" rx="12" fill="#f4b740"/>
+      <g text-anchor="middle">
+        <text x="859" y="97">Operacional</text>
+        <text x="1097" y="97">Projetos</text>
+        <text x="859" y="169">Requisitos</text>
+        <text x="1097" y="169">Pesquisa</text>
+        <text x="859" y="241">Tático</text>
+        <text x="1097" y="241">Estratégico</text>
+        <text x="819.500" y="313">Produto</text>
+        <text x="978.500" y="313">Design</text>
+        <text x="1137" y="313" fill="#12231f">+ o seu</text>
+      </g>
+    </g>
+  </g>
+</svg>
