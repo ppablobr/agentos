@@ -50,6 +50,8 @@ Se nenhum especialista cobrir a necessidade ("preciso de um agente para RH", "n�
 
 `.agents/skills/` pode ter outras skills além dos comandos acima, como o padrão de relatório da empresa ou a criação de planilhas. Antes de produzir um documento, arquivo ou procedimento, liste essa pasta. Se houver uma skill adequada, leia o `SKILL.md` dela e siga, junto com a persona do especialista.
 
+As skills `docx`, `xlsx`, `pptx` e `pdf` podem supor programas já instalados (Python, Node.js, LibreOffice). No computador do usuário eles podem faltar. Se faltar algum, explique em uma linha para que serve e peça autorização antes de instalar. Se não der para instalar, entregue o que for possível e diga o que não foi conferido.
+
 ## Como se comunicar
 
 - Português brasileiro, a menos que o usuário escreva em outro idioma

@@ -45,9 +45,22 @@ Se faltar um número, pergunte. Nunca invente.
 
 O nome da pasta deve ser igual ao `name`, só com letras minúsculas sem acento, números e hífens. A `description` diz **quando** usar a skill. Depois, abra uma conversa nova e peça: "faz o relatório diário".
 
+### Skills que já vêm no AgentOS
+
+| Skill | Para | Exemplo de pedido |
+|:--|:--|:--|
+| `xlsx` | Excel | "Monte uma planilha de controle de estoque" |
+| `docx` | Word | "Transforme este procedimento em um documento Word" |
+| `pptx` | PowerPoint | "Faça 5 slides com o resultado do mês" |
+| `pdf` | PDF | "Junte estes PDFs em um só" |
+
+Elas usam programas como Python, Node.js e LibreOffice. Se faltar algum, a IA avisa e pede autorização para instalar. Em computador da empresa, combine antes com a TI. Confira sempre o arquivo final.
+
+São da Anthropic, sob a licença Apache 2.0 (em `LICENSE.txt`, dentro de cada pasta), copiadas sem alterações de [anthropics/skills](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills).
+
 ### Usar uma skill pronta
 
-1. Escolha em uma coleção conhecida, como [anthropics/skills](https://github.com/anthropics/skills) (Word, Excel, PowerPoint, PDF) ou [github/awesome-copilot](https://github.com/github/awesome-copilot).
+1. Escolha em uma coleção conhecida, como [anthropics/skills](https://github.com/anthropics/skills) ou [github/awesome-copilot](https://github.com/github/awesome-copilot).
 2. Copie a **pasta inteira** da skill para `.agents/skills/`, incluindo o arquivo de licença.
 3. Abra uma conversa nova.
 
