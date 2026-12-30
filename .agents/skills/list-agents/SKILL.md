@@ -1,0 +1,22 @@
+---
+name: list-agents
+description: Lista os especialistas do AgentOS, ativos e disponíveis. Use quando o usuário quiser ver, listar ou saber quais especialistas ou agentes existem.
+---
+
+# Ver especialistas
+
+1. Leia `active_agents` em `.agentos/profile.json`. Se o arquivo não existir, siga `.agents/skills/setup/SKILL.md`.
+2. Leia os `agent.json` de `agents/registry/` e `agents/user/`. Se o mesmo `id` estiver nos dois, mostre uma vez só, com ✏️ (personalizado). Os que existem apenas em `agents/user/` levam ⭐ (criado pelo usuário).
+3. Não liste os que têm `"always_installed": true`.
+
+Formato:
+
+```
+Seus especialistas ([N] ativos):
+✅ 🔍 Pesquisa — Levanta informações, analisa dados e sintetiza fontes
+
+Disponíveis para ativar:
+➕ 🎨 Design — Personas, jornada do usuário e UX research
+```
+
+Omita a segunda seção se todos estiverem ativos. Termine com: "Para ativar, diga 'ativar design'. Para criar um sob medida, diga 'criar um especialista'."

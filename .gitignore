@@ -8,7 +8,7 @@ token.json
 # Perfil do usuário (gerado no setup — não versionar)
 .agentos/
 
-# Agentes ativos do usuário (gerado no setup — cada um instala os seus)
+# Agentes gerados por versões anteriores à 3.0
 .claude/agents/
 
 # Arquivos temporários
