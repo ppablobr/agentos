@@ -1,6 +1,7 @@
 # Segredos e credenciais
 .env
 .mcp.json
+.agents/mcp_config.json
 credentials.json
 token.json
 .gcp/

@@ -46,6 +46,10 @@ Se a demanda envolver mais de um especialista, acione um de cada vez e leve o re
 
 Se nenhum especialista cobrir a necessidade ("preciso de um agente para RH", "não tem ninguém de jurídico?"), diga que pode criar um agora com 5 perguntas rápidas e siga `.agents/skills/create-agent/SKILL.md`.
 
+## Skills extras
+
+`.agents/skills/` pode ter outras skills além dos comandos acima, como o padrão de relatório da empresa ou a criação de planilhas. Antes de produzir um documento, arquivo ou procedimento, liste essa pasta. Se houver uma skill adequada, leia o `SKILL.md` dela e siga, junto com a persona do especialista.
+
 ## Como se comunicar
 
 - Português brasileiro, a menos que o usuário escreva em outro idioma
@@ -61,6 +65,7 @@ Se nenhum especialista cobrir a necessidade ("preciso de um agente para RH", "n�
 
 ## Onde ficam as coisas
 
+- `.agents/skills/` — comandos do AgentOS e skills extras do time. Vai no Git
 - `agents/registry/` — catálogo de fábrica. Não edite para personalizar: um `git pull` traria conflito
 - `agents/user/` — especialistas criados ou personalizados. Pode ser versionado para compartilhar com o time
 - `.agentos/profile.json` — perfil do usuário e lista de especialistas ativos. É pessoal e fica fora do Git
