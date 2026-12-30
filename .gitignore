@@ -1,5 +1,7 @@
 # Segredos e credenciais
 .env
+.env.*
+!.env.example
 .mcp.json
 .agents/mcp_config.json
 credentials.json
