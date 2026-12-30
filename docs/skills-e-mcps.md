@@ -63,6 +63,9 @@ Algumas skills exigem programas instalados, como Python. O `SKILL.md` costuma in
 
 Para um hackathon, o mais simples é o organizador fazer um fork deste repositório, incluir as skills do evento e enviar o link do fork.
 
+> [!WARNING]
+> O fork de um repositório público também é público. Se as skills tiverem conteúdo interno da empresa, não use fork: crie um repositório privado, copie os arquivos para ele e dê acesso só ao time.
+
 ## MCPs
 
 Cada pessoa conecta o seu, com o próprio login. A conexão fica nas suas configurações pessoais, fora do projeto.
