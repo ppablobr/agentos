@@ -13,6 +13,7 @@
   <a href="#comece-em-3-passos"><b>Começar</b></a> ·
   <a href="#especialistas">Especialistas</a> ·
   <a href="#comandos">Comandos</a> ·
+  <a href="#espaços-por-área">Espaços</a> ·
   <a href="#skills-e-mcps">Skills e MCPs</a> ·
   <a href="#em-equipe-ou-em-um-hackathon">Hackathon</a> ·
   <a href="#problemas-comuns">Ajuda</a>
@@ -70,6 +71,9 @@ Depois de baixar o AgentOS (passo 2), abra o terminal **dentro da pasta dele**, 
 </details>
 
 ### 2. Baixe o AgentOS
+
+> [!IMPORTANT]
+> **Sua organização já tem um repositório do AgentOS?** Não baixe o ZIP daqui: clone o repositório dela, com `git clone [endereço do repositório]`, e siga para o passo 3. É nele que está o conhecimento das áreas.
 
 1. **[Baixe o ZIP](https://github.com/ppablobr/agentos/archive/refs/heads/main.zip)**.
 2. Extraia. No Windows, clique com o botão direito no arquivo e escolha "Extrair Tudo". No Mac, dê dois cliques.
@@ -180,7 +184,7 @@ Peça, por exemplo: "documente este processo e salve na minha área", "o que o t
    git push -u origin main
    ```
 
-3. As outras clonam o repositório privado e fazem o próprio setup. Quem é de uma área nova cria a dela; quem é de uma que já existe entra e aproveita o que há.
+3. As outras pessoas recebem acesso ao repositório, clonam com `git clone [endereço do repositório privado]` e fazem o próprio setup. Quem é de uma área nova cria a dela; quem é de uma que já existe entra e aproveita o que há.
 4. Para enviar o que você documentou, peça "envie as mudanças da minha área para o repositório". Para receber o que os outros fizeram, "atualize o projeto".
 
 > [!WARNING]
@@ -264,7 +268,7 @@ Contas pessoais migraram para o Antigravity CLI. Instale-o e use a mesma pasta.
 <details>
 <summary><b>Como atualizo o AgentOS?</b></summary>
 
-Com Git, rode `git pull`. Se a sua organização tem um [repositório próprio](#compartilhar-na-organização), quem o criou roda `git pull agentos main` e depois `git push`. Sem Git, baixe o novo ZIP e copie da pasta antiga para a nova:
+Com Git, rode `git pull`. Se a sua organização tem um [repositório próprio](#compartilhar-na-organização), quem o criou roda `git pull --no-rebase --no-edit agentos main` e depois `git push`; as demais rodam só `git pull`. Sem Git, baixe o novo ZIP e copie da pasta antiga para a nova:
 
 - `agents/user`, com os especialistas que você criou
 - `spaces`, com o conhecimento das áreas
@@ -287,6 +291,7 @@ Seu perfil continua valendo. Os arquivos antigos em `.claude/agents/` não são 
 flowchart LR
     voce([Você]) --> os[AgentOS]
     perfil[(Seu perfil)] -.-> os
+    spaces[(Espaços por área)] <--> os
     os --> esp[Especialista]
     os -->|falta alguém| criar[Criador]
     criar -->|5 perguntas| esp
