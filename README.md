@@ -205,6 +205,8 @@ O time pode ir além dos especialistas:
 | **Skill** | Um passo a passo que a IA segue | O padrão de relatório da empresa | Fica em `.agents/skills/` e vai junto com o projeto |
 | **MCP** | Uma conexão com outro sistema | Notion, GitHub, banco de dados | Cada pessoa conecta o seu, porque usa o próprio login |
 
+O AgentOS já vem com skills para **Excel, Word, PowerPoint e PDF**. É só pedir o arquivo.
+
 **[Como adicionar skills e MCPs em cada ferramenta](docs/skills-e-mcps.md)**
 
 ## Em equipe ou em um hackathon
@@ -308,4 +310,4 @@ Para mudar um comando, edite apenas o arquivo em `.agents/skills/`: os adaptador
 
 Encontrou um problema ou tem uma ideia? [Abra uma issue](https://github.com/ppablobr/agentos/issues) ou envie um pull request.
 
-Distribuído sob a [licença MIT](LICENSE).
+Distribuído sob a [licença MIT](LICENSE). As skills `docx`, `xlsx`, `pptx` e `pdf` são da Anthropic, sob a licença Apache 2.0.
