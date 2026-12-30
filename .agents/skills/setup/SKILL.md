@@ -38,6 +38,8 @@ A escolha do usuário já é a confirmação. Crie `.agentos/profile.json` (e a 
 
 Em `active_agents` vão os `id` dos escolhidos. Não é preciso copiar nenhum arquivo. Depois, releia o arquivo para confirmar que foi gravado.
 
+Se a gravação falhar, não diga que o setup terminou. Explique em linguagem simples que falta liberar a edição de arquivos nesta pasta, diga onde fazer isso na ferramenta em uso e tente de novo quando o usuário avisar.
+
 ## 4. Finalização
 
 > "Tudo pronto, [Nome]! Você tem [N] especialistas: [lista].

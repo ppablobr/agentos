@@ -76,9 +76,25 @@ Algumas skills exigem programas instalados, como Python. O `SKILL.md` costuma in
 
 Para um hackathon, o mais simples é o organizador fazer um fork deste repositório, incluir as skills do evento e enviar o link do fork.
 
+> [!WARNING]
+> O fork de um repositório público também é público. Se as skills tiverem conteúdo interno da empresa, não use fork: crie um repositório privado, copie os arquivos para ele e dê acesso só ao time.
+
 ## MCPs
 
-Cada pessoa conecta o seu, com o próprio login. Os comandos abaixo guardam a conexão nas suas configurações pessoais, fora do projeto.
+Cada pessoa conecta o seu, com o próprio login. A conexão fica nas suas configurações pessoais, fora do projeto.
+
+### Pelo aplicativo
+
+| Aplicativo | Onde clicar |
+|:--|:--|
+| **Claude** | **+** ao lado da caixa de mensagem → **Connectors** ou **Add connectors** |
+| **ChatGPT**, com o Codex | **Settings** → **MCP servers** → **Add server** |
+| **Antigravity** | **Plugins** → **Installed** → **MCP Servers** → **Add MCP Server (+)** |
+| **GitHub Copilot** | **Customize** → **MCP** |
+
+Escolha o sistema na lista, faça login se ele pedir e comece uma conversa nova. Se ele não estiver na lista, peça ao fornecedor o endereço do servidor MCP.
+
+### Pelo terminal
 
 O exemplo usa o MCP público da documentação da Microsoft, que não pede login e serve para testar. Para outro sistema, troque o nome e o endereço pelos que o fornecedor informar.
 
