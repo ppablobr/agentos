@@ -13,6 +13,7 @@
   <a href="#comece-em-3-passos"><b>Começar</b></a> ·
   <a href="#especialistas">Especialistas</a> ·
   <a href="#comandos">Comandos</a> ·
+  <a href="#espaços-por-área">Espaços</a> ·
   <a href="#skills-e-mcps">Skills e MCPs</a> ·
   <a href="#em-equipe-ou-em-um-hackathon">Hackathon</a> ·
   <a href="#problemas-comuns">Ajuda</a>
@@ -71,6 +72,9 @@ Depois de baixar o AgentOS (passo 2), abra o terminal **dentro da pasta dele**, 
 
 ### 2. Baixe o AgentOS
 
+> [!IMPORTANT]
+> **Sua organização já tem um repositório do AgentOS?** Não baixe o ZIP daqui: clone o repositório dela, com `git clone [endereço do repositório]`, e siga para o passo 3. É nele que está o conhecimento das áreas.
+
 1. **[Baixe o ZIP](https://github.com/ppablobr/agentos/archive/refs/heads/main.zip)**.
 2. Extraia. No Windows, clique com o botão direito no arquivo e escolha "Extrair Tudo". No Mac, dê dois cliques.
 3. Guarde a pasta `agentos-main` em um lugar fixo, como Documentos.
@@ -99,7 +103,7 @@ Se você usa Git, pode clonar: `git clone https://github.com/ppablobr/agentos.gi
    Quero configurar o AgentOS
    ```
 
-**Deu certo se** ele der as boas-vindas e perguntar o seu nome. São 3 perguntas rápidas e a escolha dos especialistas. No final, ele pede permissão para gravar o seu perfil: aceite.
+**Deu certo se** ele der as boas-vindas e perguntar o seu nome. São 4 perguntas rápidas e a escolha dos especialistas. Ele pede permissão para criar o espaço da sua área e gravar o seu perfil: aceite.
 
 Se ele responder outra coisa, veja [Problemas comuns](#problemas-comuns).
 
@@ -140,6 +144,51 @@ Não é preciso decorar nada: as frases funcionam em qualquer ferramenta. Se pre
 | Desativar | "desativar design" | `uninstall design` |
 | Criar um sob medida | "criar um especialista" | `create-agent` |
 | Personalizar | "personalizar o operacional" | `evolve` |
+| Criar uma área ou squad, procurar ou salvar conhecimento | "salvar este processo na minha área" | `spaces` |
+
+## Espaços por área
+
+No setup, você cria ou entra no espaço da sua área. É ali que o AgentOS procura antes de responder e onde ele guarda, com o seu sim, o que vale reutilizar.
+
+```
+spaces/knowledge/
+├── operacional/
+│   ├── README.md         o que a área faz e o que há nela
+│   ├── processos/
+│   ├── queries/
+│   ├── conhecimento/
+│   └── squads/
+│       └── desempenho/   mesma estrutura
+├── estrategia/           criada quando alguém da área fizer o setup
+└── entre-areas/          processos que passam por mais de uma área
+output/                   análises pontuais, uma pasta por trabalho
+```
+
+| | O que guardar | Quem vê |
+|:--|:--|:--|
+| `spaces/` | Processos, queries, regras, glossário | Todos com acesso ao projeto |
+| `output/` | Arquivos de análises, que podem ter dados sensíveis | Só você: fica fora do Git |
+
+Peça, por exemplo: "documente este processo e salve na minha área", "o que o time de Estratégia já tem sobre metas?" ou "me guie no processo de lançamento, que passa por Operações e Estratégia".
+
+### Compartilhar na organização
+
+1. Crie um repositório **privado** e vazio na conta da sua organização.
+2. Uma pessoa envia o AgentOS para ele:
+
+   ```bash
+   git clone https://github.com/ppablobr/agentos.git
+   cd agentos
+   git remote rename origin agentos
+   git remote add origin [endereço do repositório privado]
+   git push -u origin main
+   ```
+
+3. As outras pessoas recebem acesso ao repositório, clonam com `git clone [endereço do repositório privado]` e fazem o próprio setup. Quem é de uma área nova cria a dela; quem é de uma que já existe entra e aproveita o que há.
+4. Para enviar o que você documentou, peça "envie as mudanças da minha área para o repositório". Para receber o que os outros fizeram, "atualize o projeto".
+
+> [!WARNING]
+> Não use fork: o fork de um repositório público também é público. E, se compartilhar por ZIP, tire antes as pastas `output/` e `.agentos/`.
 
 ## Skills e MCPs
 
@@ -219,9 +268,11 @@ Contas pessoais migraram para o Antigravity CLI. Instale-o e use a mesma pasta.
 <details>
 <summary><b>Como atualizo o AgentOS?</b></summary>
 
-Com Git, rode `git pull`. Sem Git, baixe o novo ZIP e copie da pasta antiga para a nova:
+Com Git, rode `git pull`. Se a sua organização tem um [repositório próprio](#compartilhar-na-organização), quem o criou roda `git pull --no-rebase --no-edit agentos main` e depois `git push`; as demais rodam só `git pull`. Sem Git, baixe o novo ZIP e copie da pasta antiga para a nova:
 
 - `agents/user`, com os especialistas que você criou
+- `spaces`, com o conhecimento das áreas
+- `output`, com os seus trabalhos
 - `.agentos`, com o seu perfil
 - as skills que você adicionou em `.agents/skills`
 
@@ -240,6 +291,7 @@ Seu perfil continua valendo. Os arquivos antigos em `.claude/agents/` não são 
 flowchart LR
     voce([Você]) --> os[AgentOS]
     perfil[(Seu perfil)] -.-> os
+    spaces[(Espaços por área)] <--> os
     os --> esp[Especialista]
     os -->|falta alguém| criar[Criador]
     criar -->|5 perguntas| esp
@@ -257,6 +309,8 @@ AGENTS.md            Instruções principais, lidas por todas as ferramentas
 docs/                Guia de skills e MCPs
 agents/registry/     Especialistas de fábrica
 agents/user/         Especialistas criados ou personalizados por você
+spaces/knowledge/    Conhecimento por área e squad, criado no setup
+output/              Trabalhos pontuais (fora do Git)
 .agentos/            Seu perfil (pessoal, fora do Git)
 
 CLAUDE.md, .claude/  Adaptadores para o Claude Code

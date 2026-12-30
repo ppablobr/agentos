@@ -9,6 +9,9 @@ token.json
 # Perfil do usuário (gerado no setup — não versionar)
 .agentos/
 
+# Trabalhos pontuais (podem conter dados sensíveis — não versionar)
+/output/
+
 # Agentes gerados por versões anteriores à 3.0
 .claude/agents/
 

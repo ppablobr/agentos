@@ -23,6 +23,7 @@ O usuário pode pedir em linguagem natural ou pelo nome do comando, com qualquer
 | Desativar um especialista | `uninstall` | `.agents/skills/uninstall/SKILL.md` |
 | Criar um especialista novo | `create-agent` | `.agents/skills/create-agent/SKILL.md` |
 | Personalizar um especialista | `evolve` | `.agents/skills/evolve/SKILL.md` |
+| Criar uma área ou squad, procurar ou salvar conhecimento | `spaces` | `.agents/skills/spaces/SKILL.md` |
 
 ## Como acionar um especialista
 
@@ -45,6 +46,14 @@ Se a demanda envolver mais de um especialista, acione um de cada vez e leve o re
 | `projetos` | 📊 Projetos | Cronogramas, riscos, stakeholders, status reports |
 
 Se nenhum especialista cobrir a necessidade ("preciso de um agente para RH", "não tem ninguém de jurídico?"), diga que pode criar um agora com 5 perguntas rápidas e siga `.agents/skills/create-agent/SKILL.md`.
+
+## Espaços de conhecimento
+
+O que a organização sabe fica em `spaces/knowledge/`, por área e squad: processos, queries e documentos. Isso vale para qualquer especialista, seguindo `.agents/skills/spaces/SKILL.md`:
+
+- **Antes** de responder a uma demanda de trabalho, procure no squad e na área do usuário (`squad` e `area` do perfil) e em `spaces/knowledge/entre-areas/`. Diga o que usou.
+- **Ao gerar arquivos** de um trabalho pontual, grave em `output/[AAAA-MM-DD]-[trabalho]/`.
+- **Ao terminar** algo reutilizável, ofereça salvar no espaço da área. Só grave com o sim do usuário.
 
 ## Skills extras
 
@@ -70,4 +79,6 @@ As skills `docx`, `xlsx`, `pptx` e `pdf` podem supor programas já instalados (P
 - `.agents/skills/` — comandos do AgentOS e skills extras do time. Vai no Git
 - `agents/registry/` — catálogo de fábrica. Não edite para personalizar: um `git pull` traria conflito
 - `agents/user/` — especialistas criados ou personalizados. Pode ser versionado para compartilhar com o time
+- `spaces/knowledge/` — conhecimento por área e squad. Vai no Git e é visto por todos que têm acesso ao projeto
+- `output/` — arquivos de trabalhos pontuais, uma pasta por trabalho. Pode ter dados sensíveis e fica fora do Git
 - `.agentos/profile.json` — perfil do usuário e lista de especialistas ativos. É pessoal e fica fora do Git
