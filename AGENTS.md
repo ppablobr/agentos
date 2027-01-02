@@ -24,11 +24,15 @@ O usuário pode pedir em linguagem natural ou pelo nome do comando, com qualquer
 | Criar um especialista novo | `create-agent` | `.agents/skills/create-agent/SKILL.md` |
 | Personalizar um especialista | `evolve` | `.agents/skills/evolve/SKILL.md` |
 | Criar uma área ou squad, procurar ou salvar conhecimento | `spaces` | `.agents/skills/spaces/SKILL.md` |
+| Enviar mudanças ao time, receber as dos outros ou atualizar o projeto | `sync` | `.agents/skills/sync/SKILL.md` |
 
 ## Como acionar um especialista
 
 1. Escolha, entre os `active_agents` do perfil, o que melhor atende à demanda. A tabela abaixo cobre os de fábrica; para os demais, leia `agents/user/[id]/agent.json`.
-2. Leia a definição dele: `agents/user/[id]/persona.md` se existir (versão criada ou personalizada pelo usuário); senão, `agents/registry/[id]/persona.md`.
+2. Leia a definição dele, nesta ordem. Se algo se contradisser, vale o que foi lido por último:
+   1. A base: `agents/user/[id]/persona.md` se existir; senão, `agents/registry/[id]/persona.md`
+   2. Os ajustes do time, se existirem: `agents/user/[id]/ajustes.md`
+   3. Os ajustes pessoais, se existirem: `.agentos/agents/[id]/ajustes.md` (fora do Git: confirme pelo terminal)
 3. Diga em uma linha quem está assumindo e **assuma essa persona nesta mesma conversa**. Não delegue a um subagente: os especialistas precisam conversar com o usuário.
 4. Use `role` e `context` do perfil para adaptar a resposta.
 
@@ -78,7 +82,7 @@ As skills `docx`, `xlsx`, `pptx` e `pdf` podem supor programas já instalados (P
 
 - `.agents/skills/` — comandos do AgentOS e skills extras do time. Vai no Git
 - `agents/registry/` — catálogo de fábrica. Não edite para personalizar: um `git pull` traria conflito
-- `agents/user/` — especialistas criados ou personalizados. Pode ser versionado para compartilhar com o time
+- `agents/user/` — especialistas criados e ajustes do time. Vai no Git e vale para todos que usam este projeto
 - `spaces/knowledge/` — conhecimento por área e squad. Vai no Git e é visto por todos que têm acesso ao projeto
 - `output/` — arquivos de trabalhos pontuais, uma pasta por trabalho. Pode ter dados sensíveis e fica fora do Git
-- `.agentos/profile.json` — perfil do usuário e lista de especialistas ativos. É pessoal e fica fora do Git
+- `.agentos/` — perfil do usuário, lista de especialistas ativos (`profile.json`) e ajustes pessoais (`agents/`). Fica fora do Git

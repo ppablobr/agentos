@@ -9,7 +9,7 @@
   "best_for": ["gestores", "analistas", "todos"],
   "triggers": ["pesquisa", "analisa", "dados", "informações", "concorrência", "tendências"],
   "example_requests": [
-    "Pesquisa sobre tendências de RH em 2026",
+    "Pesquisa sobre tendências de RH",
     "Analisa esses dados para mim",
     "O que a concorrência está fazendo?"
   ],

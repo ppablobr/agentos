@@ -12,10 +12,10 @@ Pastas que começam com ponto são **ocultas**, mas isso não quer dizer que fic
 | Onde | Vai no Git? | Por quê |
 |:--|:--|:--|
 | `.agents/skills/` | Sim | É do time |
-| `agents/user/` | Sim | Especialistas criados pelo time |
+| `agents/user/` | Sim | Especialistas criados e ajustes do time |
 | `spaces/` | Sim | Conhecimento das áreas |
 | `output/` | Não | Trabalhos pontuais, que podem ter dados sensíveis |
-| `.agentos/` | Não | Seu perfil |
+| `.agentos/` | Não | Seu perfil e seus ajustes pessoais |
 | `.mcp.json`, `.agents/mcp_config.json`, `.env` | Não | Podem conter senhas e chaves |
 
 Para ver pastas ocultas no Mac, tecle `Cmd + Shift + .` no Finder. No Windows, essas pastas costumam aparecer normalmente no Explorador de Arquivos.
@@ -76,10 +76,10 @@ Algumas skills exigem programas instalados, como Python. O `SKILL.md` costuma in
 - **Com Git:** faça commit da pasta da skill. O time recebe com `git pull`.
 - **Sem Git:** envie a pasta em um ZIP. Quem receber coloca em `.agents/skills/`.
 
-Para um hackathon, o mais simples é o organizador fazer um fork deste repositório, incluir as skills do evento e enviar o link do fork.
+Para um hackathon, o organizador cria um repositório privado com o AgentOS, inclui as skills do evento e dá acesso aos participantes. O passo a passo está em [Compartilhar na organização](../README.md#compartilhar-na-organização).
 
 > [!WARNING]
-> O fork de um repositório público também é público. Se as skills tiverem conteúdo interno da empresa, não use fork: crie um repositório privado, copie os arquivos para ele e dê acesso só ao time.
+> Não use fork: o fork de um repositório público também é público.
 
 ## MCPs
 

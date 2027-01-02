@@ -6,7 +6,7 @@ description: Lista os especialistas do AgentOS, ativos e disponíveis. Use quand
 # Ver especialistas
 
 1. Leia `active_agents` em `.agentos/profile.json`. Se o arquivo não existir, siga `.agents/skills/setup/SKILL.md`.
-2. Leia os `agent.json` de `agents/registry/` e `agents/user/`. Se o mesmo `id` estiver nos dois, mostre uma vez só, com ✏️ (personalizado). Os que existem apenas em `agents/user/` levam ⭐ (criado pelo usuário).
+2. Leia os `agent.json` de `agents/registry/` e `agents/user/`. Mostre cada `id` uma vez só, com ✏️ (personalizado) se ele estiver nos dois ou tiver `ajustes.md` em `agents/user/[id]/` ou `.agentos/agents/[id]/` (fora do Git: confirme pelo terminal). Os que existem apenas em `agents/user/` levam ⭐ (criado pelo usuário).
 3. Não liste os que têm `"always_installed": true`.
 
 Formato:
