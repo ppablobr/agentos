@@ -682,3 +682,15 @@ footer .round svg { transform: rotate(-90deg) }
 
 
 #pedido { scroll-margin-top: min(32vh, 260px) }
+
+.guide-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  margin-top: var(--space-xl);
+  min-height: 44px;
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: .3em;
+}
+.guide-link:hover { color: var(--color-ink) }

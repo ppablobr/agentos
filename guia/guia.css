@@ -1,0 +1,43 @@
+.opening, .reading {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 56% 44%;
+}
+.opening { padding-block: var(--space-2xl) }
+.opening img {
+  mask-image: radial-gradient(ellipse, var(--color-ink) 53%, transparent 74%);
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: right center;
+}
+.opening h1 { font-size: clamp(2.5rem, 5.5vw, 5rem) }
+.opening p { margin-top: var(--space-lg); max-width: 48ch; font-size: var(--text-lead) }
+.reading {
+  grid-template-columns: 32% minmax(0, 42em);
+  align-items: start;
+  font-size: clamp(1rem, 1.4vw, 1.2rem);
+}
+aside { display: grid; position: sticky; top: var(--space-lg); padding-block: var(--space-2xl); padding-right: var(--space-lg) }
+aside a { padding-block: var(--space-sm); font-size: var(--text-md); color: var(--color-muted) }
+section { border-top: 1px solid var(--color-rule); padding-block: var(--space-2xl) }
+section h2 { font-size: clamp(2rem, 3.5vw, 3rem) }
+section p, section ol, section dl { margin: var(--space-lg) 0 }
+section p, .opening p, dd, li { color: var(--color-ink-2); line-height: 1.6 }
+section a { color: var(--color-accent); text-decoration: underline; text-underline-offset: .2em }
+.reading a:hover { color: var(--color-ink) }
+blockquote { padding-left: var(--space-lg); border-left: 3px solid var(--color-accent); font-size: var(--text-lead) }
+dt { font-size: var(--text-title); font-weight: 500; margin-top: var(--space-xl); letter-spacing: -.03em }
+dd { margin: var(--space-xs) 0 0 }
+ol { padding-left: var(--space-lg) }
+li { padding-left: var(--space-xs); margin-bottom: var(--space-md) }
+li::marker { color: var(--color-accent) }
+@media (max-width: 800px) {
+  .opening, .reading { display: block }
+  .opening { padding-block: var(--space-xl) }
+  .opening img { display: none }
+  aside { position: static; padding: 0 0 var(--space-lg); display: flex; gap: 0 var(--space-md); flex-wrap: wrap }
+  aside a { font-size: var(--text-sm); text-decoration: underline }
+  section { padding-block: var(--space-xl) }
+  .opening h1 { font-size: clamp(2.25rem, 9vw, 3.75rem) }
+}
