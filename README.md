@@ -315,6 +315,7 @@ output/              Trabalhos pontuais (fora do Git)
 
 CLAUDE.md, .claude/  Adaptadores para o Claude Code
 .gemini/             Adaptador para o Gemini CLI
+.github/             Verificação e revisão dos pull requests
 ```
 
 Para mudar um comando, edite apenas o arquivo em `.agents/skills/`: os adaptadores só apontam para ele.
@@ -322,6 +323,6 @@ Para mudar um comando, edite apenas o arquivo em `.agents/skills/`: os adaptador
 
 ## Contribuir
 
-Encontrou um problema ou tem uma ideia? [Abra uma issue](https://github.com/ppablobr/agentos/issues) ou envie um pull request.
+Encontrou um problema ou tem uma ideia? [Abra uma issue](https://github.com/ppablobr/agentos/issues) ou envie um pull request. Cada um passa por uma verificação automática (`python3 .github/scripts/verificar.py`), e os de colaboradores externos são revisados e aceitos por uma pessoa.
 
 Distribuído sob a [licença MIT](LICENSE). As skills `docx`, `xlsx`, `pptx` e `pdf` são da Anthropic, sob a licença Apache 2.0.

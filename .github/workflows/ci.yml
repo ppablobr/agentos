@@ -1,0 +1,94 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  verificacao:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 .github/scripts/verificar.py
+
+  revisao-ia:
+    # Forks não recebem o token do Claude. Rascunhos são revisados quando ficarem prontos.
+    if: github.event.pull_request.head.repo.full_name == github.repository && !github.event.pull_request.draft
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - id: prompt
+        run: |
+          {
+            echo 'texto<<FIM_DO_PROMPT'
+            cat .github/revisao-ia.md
+            echo 'FIM_DO_PROMPT'
+          } >> "$GITHUB_OUTPUT"
+      - id: claude
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ github.token }}
+          prompt: ${{ steps.prompt.outputs.texto }}
+          claude_args: |
+            --permission-mode default
+            --allowedTools "Read,Grep,Glob,Bash(git diff:*),Bash(git show:*),Bash(git log:*)"
+            --json-schema '{"type":"object","properties":{"resumo":{"type":"string"},"problemas":{"type":"array","items":{"type":"object","properties":{"gravidade":{"type":"string","enum":["grave","sugestao"]},"arquivo":{"type":"string"},"descricao":{"type":"string"}},"required":["gravidade","arquivo","descricao"]}}},"required":["resumo","problemas"]}'
+      - name: Mostrar o erro da IA
+        if: failure()
+        run: jq -r 'last | .result // .errors // .subtype' "$RUNNER_TEMP/claude-execution-output.json"
+      - name: Comentar e decidir
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RESULTADO: ${{ steps.claude.outputs.structured_output }}
+          PR: ${{ github.event.pull_request.html_url }}
+        run: |
+          # Sem resposta válida da IA, falha: o pull request não pode entrar sem revisão.
+          jq -e '.problemas | type == "array"' <<< "$RESULTADO" > /dev/null
+          jq -r '
+            def lista(g): [.problemas[] | select(.gravidade == g) | "- `\(.arquivo)`: \(.descricao)"] | join("\n");
+            "## Revisão por IA\n\n\(.resumo)",
+            (lista("grave") | select(. != "") | "\n### Impede o merge\n\n\(.)"),
+            (lista("sugestao") | select(. != "") | "\n### Sugestões\n\n\(.)"),
+            (if .problemas == [] then "\nNenhum problema encontrado." else empty end)
+          ' <<< "$RESULTADO" > comentario.md
+          gh pr comment "$PR" --body-file comentario.md --edit-last --create-if-none
+          jq -e 'all(.problemas[]; .gravidade != "grave")' <<< "$RESULTADO" > /dev/null
+
+  merge:
+    # Só entra sozinho o que é do dono do repositório e passou nas duas verificações.
+    needs: [verificacao, revisao-ia]
+    if: github.event.pull_request.user.login == github.repository_owner
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.html_url }}
+          NUMERO: ${{ github.event.pull_request.number }}
+          COMMIT: ${{ github.event.pull_request.head.sha }}
+        run: |
+          arquivos=$(gh api --paginate "repos/$GITHUB_REPOSITORY/pulls/$NUMERO/files" --jq '.[] | .filename, (.previous_filename // empty)')
+          if grep -q '^\.github/' <<< "$arquivos"; then
+            echo "::notice::Este pull request muda .github/, então o merge é manual."
+            exit 0
+          fi
+          gh pr merge "$PR" --squash --match-head-commit "$COMMIT"
