@@ -4,7 +4,6 @@ import re
 import sys
 from pathlib import Path
 
-EXTERNAS = {"docx", "xlsx", "pptx", "pdf"}  # copiadas da Anthropic, sem atalho próprio
 LIMITE_PERSONA = 8000  # limite do Microsoft 365 Copilot, prometido no README
 CAMPOS = ("id", "name", "emoji", "description", "example_requests")
 
@@ -39,22 +38,23 @@ for pasta in sorted(p for p in Path("agents/registry").iterdir() if p.is_dir()):
     if len(persona) > LIMITE_PERSONA:
         erros.append(f"{pasta}/persona.md: {len(persona)} caracteres, o limite é {LIMITE_PERSONA}")
 
-# Comandos: cada skill própria tem atalho e aparece na documentação
+# Comandos: cada um tem skill, atalho e documentação. Skills fora da tabela e sem atalho são do time ou de terceiros
 skills = {p.parent.name for p in Path(".agents/skills").glob("*/SKILL.md")}
 atalhos = {p.stem for p in Path(".claude/commands").glob("*.md")}
+na_tabela = set(re.findall(r"`\.agents/skills/([\w-]+)/SKILL\.md` \|", agents_md))
 for nome in sorted(skills):
     if not re.search(rf"^name: {re.escape(nome)}$", ler(f".agents/skills/{nome}/SKILL.md"), re.M):
         erros.append(f".agents/skills/{nome}/SKILL.md: o name deve ser igual ao nome da pasta")
-for nome in sorted((skills - EXTERNAS) ^ atalhos):
-    erros.append(f"{nome}: precisa existir em .agents/skills/ e em .claude/commands/")
-for nome in sorted(skills - EXTERNAS):
-    if f".agents/skills/{nome}/SKILL.md" not in agents_md:
+for nome in sorted(atalhos | na_tabela):
+    if nome not in skills or nome not in atalhos:
+        erros.append(f"{nome}: precisa existir em .agents/skills/ e em .claude/commands/")
+    if nome not in na_tabela:
         erros.append(f"{nome}: falta na tabela de comandos do AGENTS.md")
     if not re.search(rf"`{re.escape(nome)}[ `]", readme):
         erros.append(f"{nome}: falta na tabela de comandos do README.md")
 
 # Links internos
-for arquivo in [Path("README.md"), Path("AGENTS.md"), *Path("docs").glob("*.md")]:
+for arquivo in [Path("README.md"), Path("AGENTS.md"), *Path("docs").glob("*.md"), *Path("exemplos").rglob("*.md")]:
     for link in re.findall(r"\]\((?!https?:|mailto:)([^)\s]+)\)", ler(arquivo)):
         caminho, _, secao = link.partition("#")
         alvo = arquivo.parent / caminho if caminho else arquivo

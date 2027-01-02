@@ -1,0 +1,7 @@
+pedido,cliente_id,data_compra,canal,item,tipo,valor,cobrancas,data_prevista,data_entrega,situacao,valor_estornado
+1042,C01,2026-03-02,site,Luminária de mesa,produto,189.90,2,2026-03-09,2026-03-07,entregue,0.00
+1049,C06,2026-03-03,loja,Jogo de panelas,produto,329.00,1,2026-03-10,2026-03-10,entregue,0.00
+1057,C02,2026-02-10,loja,Fogão 4 bocas,produto,1249.00,1,2026-02-20,2026-02-18,entregue,0.00
+1063,C03,2026-03-04,site,Cafeteira elétrica,produto,259.00,1,2026-03-11,2026-03-10,entregue,0.00
+1071,C04,2026-03-01,loja,Montagem de guarda-roupa,serviço,220.00,1,2026-03-08,,agendado,0.00
+1080,C05,2026-03-06,site,Cadeira de escritório,produto,540.00,1,2026-03-14,2026-03-12,entregue,0.00

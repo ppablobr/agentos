@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="#comece-em-3-passos"><b>Começar</b></a> ·
+  <a href="#coloque-a-ia-em-um-processo">Processos</a> ·
   <a href="#especialistas">Especialistas</a> ·
   <a href="#comandos">Comandos</a> ·
   <a href="#espaços-por-área">Espaços</a> ·
@@ -118,6 +119,18 @@ Se ele responder outra coisa, veja [Problemas comuns](#problemas-comuns).
 
 Nos próximos dias, abra a mesma pasta e peça o que precisar. O setup é só uma vez.
 
+## Coloque a IA em um processo
+
+Um bom começo é uma tarefa que você repete toda semana. Diga "quero implantar IA em um processo" e o AgentOS conduz 5 etapas: escolher, mapear, montar, testar com casos que você já resolveu e medir o resultado. A IA prepara, e uma pessoa aprova o que envolve dinheiro, sistemas ou clientes.
+
+**Veja funcionando antes, com dados fictícios.** Escreva:
+
+```
+Quero ver o exemplo de tratamento de reclamações
+```
+
+Ele acha o pedido do cliente, confere as regras da empresa, propõe a solução, faz o ajuste depois do seu sim e escreve a resposta. [Conheça o exemplo](exemplos/tratar-reclamacoes/README.md).
+
 ## Especialistas
 
 | Especialista | Chame para |
@@ -144,6 +157,7 @@ Não é preciso decorar nada: as frases funcionam em qualquer ferramenta. Se pre
 | Desativar | "desativar design" | `uninstall design` |
 | Criar um sob medida | "criar um especialista" | `create-agent` |
 | Personalizar | "personalizar o operacional" | `evolve` |
+| Implantar IA em um processo | "quero implantar IA em um processo" | `implantar` |
 | Criar uma área ou squad, procurar ou salvar conhecimento | "salvar este processo na minha área" | `spaces` |
 | Enviar o que você fez ou receber o que os outros fizeram | "enviar minhas mudanças", "atualizar o projeto" | `sync` |
 
@@ -310,6 +324,7 @@ AGENTS.md            Instruções principais, lidas por todas as ferramentas
 docs/                Guia de skills e MCPs
 agents/registry/     Especialistas de fábrica
 agents/user/         Especialistas criados e ajustes do time
+exemplos/            Processos prontos para testar e adaptar
 spaces/knowledge/    Conhecimento por área e squad, criado no setup
 output/              Trabalhos pontuais (fora do Git)
 .agentos/            Seu perfil e seus ajustes (pessoal, fora do Git)
