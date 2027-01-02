@@ -18,7 +18,15 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
       - run: python3 .github/scripts/verificar.py
+      - name: Conferir se a mudança está no CHANGELOG
+        # Só no projeto original: nos repositórios das organizações, .agents/ e agents/ têm conteúdo do time
+        if: github.repository == 'ppablobr/agentos'
+        env:
+          BASE: origin/${{ github.base_ref }}
+        run: bash .github/scripts/conferir-changelog.sh
 
   revisao-ia:
     # Forks não recebem o token do Claude. Rascunhos são revisados quando ficarem prontos.
