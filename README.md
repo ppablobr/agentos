@@ -12,7 +12,7 @@
 <p align="center">Coloque a IA para trabalhar em um processo da sua área, sem programar.</p>
 
 <p align="center">
-  <a href="https://ppablobr.github.io/agentos/#casos"><b>Experimentar no site</b></a> ·
+  <a href="https://ppablobr.github.io/agentos/pt-br/#casos"><b>Experimentar no site</b></a> ·
   <a href="#comece-em-3-passos">Começar</a> ·
   <a href="#o-que-você-pode-pedir">O que pedir</a> ·
   <a href="#seus-dados">Seus dados</a> ·
@@ -46,7 +46,7 @@ Chegou uma reclamação na loja. Você cola a mensagem na conversa:
 
 Esse exemplo vem junto, com dados inventados, para você experimentar. A mesma ideia serve para atas, relatórios, conferências, cobranças e o que mais você repete no trabalho ou em um projeto pessoal.
 
-[Experimente os casos de estoque, reunião e atendimento no navegador](https://ppablobr.github.io/agentos/#casos) ou [consulte as cinco reclamações e as decisões esperadas](https://ppablobr.github.io/agentos/guia/#casos).
+[Experimente os casos de estoque, reunião e atendimento no navegador](https://ppablobr.github.io/agentos/pt-br/#casos) ou [consulte as cinco reclamações e as decisões esperadas](https://ppablobr.github.io/agentos/pt-br/guia/#casos).
 
 ## Comece em 3 passos
 
