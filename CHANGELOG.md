@@ -4,6 +4,15 @@ O que mudou em cada versão do AgentOS, para quem usa. O formato segue o [Keep a
 
 ## [Não publicado]
 
+### Adicionado
+
+- [Site do AgentOS](https://ppablobr.github.io/agentos/) com simulações de estoque, reunião e atendimento. Você pode ajustar os exemplos e copiar o pedido para a sua IA.
+- [Guia de atendimento](https://ppablobr.github.io/agentos/guia/) com cinco reclamações fictícias, as regras da loja e as decisões que precisam de aprovação.
+
+### Modificado
+
+- O README ganhou um novo banner e atalhos para experimentar o AgentOS e consultar o histórico de mudanças.
+
 ## [3.1.0] - 2027-01-02
 
 ### Adicionado
