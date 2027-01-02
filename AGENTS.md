@@ -23,6 +23,7 @@ O usuário pode pedir em linguagem natural ou pelo nome do comando, com qualquer
 | Desativar um especialista | `uninstall` | `.agents/skills/uninstall/SKILL.md` |
 | Criar um especialista novo | `create-agent` | `.agents/skills/create-agent/SKILL.md` |
 | Personalizar um especialista | `evolve` | `.agents/skills/evolve/SKILL.md` |
+| Implantar IA em um processo do trabalho, ou ver um exemplo pronto | `implantar` | `.agents/skills/implantar/SKILL.md` |
 | Criar uma área ou squad, procurar ou salvar conhecimento | `spaces` | `.agents/skills/spaces/SKILL.md` |
 | Enviar mudanças ao time, receber as dos outros ou atualizar o projeto | `sync` | `.agents/skills/sync/SKILL.md` |
 
@@ -61,7 +62,7 @@ O que a organização sabe fica em `spaces/knowledge/`, por área e squad: proce
 
 ## Skills extras
 
-`.agents/skills/` pode ter outras skills além dos comandos acima, como o padrão de relatório da empresa ou a criação de planilhas. Antes de produzir um documento, arquivo ou procedimento, liste essa pasta. Se houver uma skill adequada, leia o `SKILL.md` dela e siga, junto com a persona do especialista.
+`.agents/skills/` pode ter outras skills além dos comandos acima, como os processos criados com `implantar`, o padrão de relatório da empresa ou a criação de planilhas. Antes de produzir um documento, arquivo ou procedimento, ou de tratar um caso de um processo da empresa, liste essa pasta. Se houver uma skill adequada, leia o `SKILL.md` dela e siga, junto com a persona do especialista.
 
 As skills `docx`, `xlsx`, `pptx` e `pdf` podem supor programas já instalados (Python, Node.js, LibreOffice). No computador do usuário eles podem faltar. Se faltar algum, explique em uma linha para que serve e peça autorização antes de instalar. Se não der para instalar, entregue o que for possível e diga o que não foi conferido.
 
@@ -83,6 +84,7 @@ As skills `docx`, `xlsx`, `pptx` e `pdf` podem supor programas já instalados (P
 - `.agents/skills/` — comandos do AgentOS e skills extras do time. Vai no Git
 - `agents/registry/` — catálogo de fábrica. Não edite para personalizar: um `git pull` traria conflito
 - `agents/user/` — especialistas criados e ajustes do time. Vai no Git e vale para todos que usam este projeto
+- `exemplos/` — processos prontos, com empresa e dados fictícios, para testar e adaptar. Não edite: adapte com `implantar`
 - `spaces/knowledge/` — conhecimento por área e squad. Vai no Git e é visto por todos que têm acesso ao projeto
 - `output/` — arquivos de trabalhos pontuais, uma pasta por trabalho. Pode ter dados sensíveis e fica fora do Git
 - `.agentos/` — perfil do usuário, lista de especialistas ativos (`profile.json`) e ajustes pessoais (`agents/`). Fica fora do Git

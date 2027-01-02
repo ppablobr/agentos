@@ -24,6 +24,8 @@ Para ver pastas ocultas no Mac, tecle `Cmd + Shift + .` no Finder. No Windows, e
 
 ### Criar uma skill do time
 
+Para um processo inteiro, com regras, aprovações e testes, diga "quero implantar IA em um processo". Para algo simples, como um modelo de relatório, siga abaixo.
+
 Peça à IA, dentro da pasta do AgentOS:
 
 > Crie uma skill em `.agents/skills/relatorio-diario/SKILL.md` com o nosso padrão de relatório: [cole o modelo ou descreva as regras]
