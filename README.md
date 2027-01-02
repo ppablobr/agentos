@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="AgentOS: um time de especialistas em IA para quem não programa" width="100%">
+  <img src="assets/banner.svg" alt="AgentOS, um time de especialistas em IA para quem não programa. Exemplo: você pede um checklist de carga e o especialista Operacional responde com itens de conferência." width="100%">
 </p>
 
 <p align="center">
