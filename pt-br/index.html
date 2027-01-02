@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#02071d">
+  <title>AgentOS | Agentes de IA em português para quem não programa</title>
+  <meta name="description" content="Use oito especialistas de IA no Claude, ChatGPT com Codex, Antigravity ou GitHub Copilot. Simule o atendimento de uma loja, a reposição de estoque e uma reunião.">
+  <link rel="canonical" href="https://ppablobr.github.io/agentos/pt-br/">
+  <link rel="alternate" hreflang="en" href="https://ppablobr.github.io/agentos/">
+  <link rel="alternate" hreflang="pt-BR" href="https://ppablobr.github.io/agentos/pt-br/">
+  <link rel="alternate" hreflang="es" href="https://ppablobr.github.io/agentos/es/">
+  <link rel="alternate" hreflang="x-default" href="https://ppablobr.github.io/agentos/">
+  <meta name="robots" content="max-image-preview:large">
+  <meta property="og:site_name" content="AgentOS">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://ppablobr.github.io/agentos/pt-br/">
+  <meta property="og:title" content="AgentOS | Agentes de IA em português para quem não programa">
+  <meta property="og:description" content="Use oito especialistas de IA no Claude, ChatGPT com Codex, Antigravity ou GitHub Copilot. Simule o atendimento de uma loja, a reposição de estoque e uma reunião.">
+  <meta property="og:image" content="https://ppablobr.github.io/agentos/assets/agentos-pt-br.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="AgentOS. Uma luminária ilumina o recibo da Casa Boreal com uma cobrança em dobro.">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://ppablobr.github.io/agentos/#site",
+      "name": "AgentOS",
+      "url": "https://ppablobr.github.io/agentos/",
+      "inLanguage": [
+        "en",
+        "pt-BR",
+        "es"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://ppablobr.github.io/agentos/pt-br/#page",
+      "url": "https://ppablobr.github.io/agentos/pt-br/",
+      "name": "AgentOS | Agentes de IA em português para quem não programa",
+      "description": "Use oito especialistas de IA no Claude, ChatGPT com Codex, Antigravity ou GitHub Copilot. Simule o atendimento de uma loja, a reposição de estoque e uma reunião.",
+      "inLanguage": "pt-BR",
+      "isPartOf": {
+        "@id": "https://ppablobr.github.io/agentos/#site"
+      },
+      "mainEntity": {
+        "@id": "https://ppablobr.github.io/agentos/#projeto"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://ppablobr.github.io/agentos/#projeto",
+      "name": "AgentOS",
+      "url": "https://ppablobr.github.io/agentos/",
+      "description": "Projeto de código aberto com instruções em português para oito especialistas em IA e processos com aprovação humana.",
+      "codeRepository": "https://github.com/ppablobr/agentos",
+      "license": "https://github.com/ppablobr/agentos/blob/main/LICENSE",
+      "inLanguage": "pt-BR",
+      "isAccessibleForFree": true,
+      "version": "3.1.0",
+      "image": "https://ppablobr.github.io/agentos/assets/agentos-pt-br.jpg",
+      "subjectOf": {
+        "@id": "https://ppablobr.github.io/agentos/pt-br/guia/#article"
+      }
+    }
+  ]
+}
+</script>
+  <link rel="preload" as="image" href="../assets/luminaria.jpg">
+  <link rel="icon" href="../assets/mark.svg">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../language.js" defer></script>
+  <script src="content.js" defer></script>
+  <script src="../site.js" defer></script>
+  <script src="../cases.js" defer></script>
+  <script src="../orb.js" defer></script>
+  <noscript>
+    <style>
+      .track, .handoff, [role="tablist"], .play, .inspect, .motion, .sound, .menu-toggle, .picker, .choices, .copy, .app-select, label { display: none }
+      .demo, nav { display: block; position: static; transform: none }
+      nav a { display: block }
+      .scene { cursor: auto }
+      header { flex-wrap: wrap; height: auto }
+    </style>
+  </noscript>
+</head>
+<body id="inicio">
+  <a class="skip" href="#principal">Ir ao conteúdo</a>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m17 7-3 7-7 3 3-7z"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+    <symbol id="layers" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+    <symbol id="chart" viewBox="0 0 24 24"><path d="M4 3v17h17M9 14v-4m5 4V4m5 10V8"/></symbol>
+    <symbol id="list" viewBox="0 0 24 24"><path d="m2 6 2 2 4-4M11 6h11M2 16l2 2 4-4m3 2h11"/></symbol>
+    <symbol id="box" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10M7.5 4.5l9 5"/></symbol>
+    <symbol id="pen" viewBox="0 0 24 24"><path d="M3 21 6 9l10-3 2 2-3 10zM3 21l6-6M14 4l6 6 2-2-6-6z"/><circle cx="11" cy="13" r="2"/></symbol>
+    <symbol id="note" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8m-8 4h8m-8 4h4"/></symbol>
+  </svg>
+
+  <header class="wrap">
+    <a class="brand" href="#inicio"><img src="../assets/mark.svg" alt="">AgentOS</a>
+    <nav id="menu" aria-label="Navegação principal">
+      <a href="#casos">Casos de uso</a>
+      <a href="#especialistas">Especialistas</a>
+      <a href="#como-funciona">Como começar</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <div class="actions">
+      <a class="github" aria-label="GitHub" href="https://github.com/ppablobr/agentos" target="_blank" rel="noopener">
+        <img src="../assets/github.svg" alt=""><span>GitHub</span>
+      </a>
+      <details class="language">
+        <summary aria-label="Mudar idioma · Português (Brasil)">PT-BR<svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div>
+          <a href="../" lang="en" hreflang="en">English</a>
+          <a href="../pt-br/" lang="pt-BR" hreflang="pt-BR" aria-current="page">Português (Brasil)</a>
+          <a href="../es/" lang="es" hreflang="es">Español</a>
+        </div>
+      </details>
+      <a class="download" href="https://github.com/ppablobr/agentos/archive/refs/heads/main.zip">Baixar<span> AgentOS</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
+      <button class="menu-toggle" aria-expanded="false" aria-label="Menu" aria-controls="menu"><i></i><i></i></button>
+    </div>
+  </header>
+
+  <main id="principal">
+    <section class="hero" aria-label="AgentOS" data-state="inicio">
+      <div class="desk">
+        <img class="lamp" src="../assets/luminaria.jpg" fetchpriority="high" alt="">
+        <div class="receipt">
+          <div class="paper">
+            <strong>Casa Boreal</strong>
+            <span>Pedido 1042</span>
+            <div class="item"><span>Luminária de mesa</span><span>1 un.</span></div>
+            <div class="entry"><span>1ª cobrança</span><span>R$ 189,90</span></div>
+            <div class="entry duplicate"><span>2ª cobrança</span><span>R$ 189,90</span>
+              <svg aria-hidden="true" viewBox="0 0 120 43"><path d="M100 7C76 0 7 5 4 23S101 45 115 23C126 6 82 2 58 6"/></svg>
+            </div>
+            <span class="barcode" aria-hidden="true"></span>
+          </div>
+          <button class="inspect" aria-label="Abrir simulação do pedido 1042" data-step="mensagem"></button>
+          <span class="stamp" hidden>Estorno aprovado</span>
+        </div>
+      </div>
+      <div class="wrap">
+        <div class="intro">
+          <h1><span>A IA prepara.</span> <span>Você aprova.</span></h1>
+          <p>O AgentOS reúne oito especialistas em IA para quem não programa.</p>
+          <div class="calls">
+            <button class="primary play" data-step="mensagem"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 4.8v14.4L19 12z"/></svg>Simular atendimento</button>
+            <a class="start" href="#casos">Casos de uso</a>
+          </div>
+        </div>
+        <div class="case" hidden>
+          <button class="back" data-step="inicio"><svg aria-hidden="true"><use href="#arrow"/></svg>Voltar ao início</button>
+          <p class="context">Simulação com dados fictícios</p>
+          <div class="progress" aria-hidden="true"></div>
+          <div id="mensagem" hidden>
+            <h2 tabindex="-1">Marina escreveu</h2>
+            <blockquote>“Comprei uma luminária, pedido 1042, e veio cobrada duas vezes no cartão! Quero meu dinheiro de volta.”</blockquote>
+            <button class="primary" data-step="proposta">Conferir pedido</button>
+          </div>
+          <div id="proposta" hidden>
+            <h2 tabindex="-1">Duas cobranças para uma luminária.</h2>
+            <p>O cadastro confere. A devolução de R$ 189,90 está dentro do seu limite de R$ 300,00.</p>
+            <div class="calls">
+              <button class="primary" data-step="aprovado">Aprovar devolução</button>
+              <button class="start" data-step="revisao">Revisar depois</button>
+            </div>
+          </div>
+          <div id="aprovado" hidden>
+            <h2 tabindex="-1">Resposta para Marina</h2>
+            <blockquote>“Olá, Marina! Você tem razão, a luminária foi cobrada duas vezes. Pedimos desculpas. Já registramos a devolução de R$ 189,90, que aparece no seu cartão em até 10 dias úteis.”</blockquote>
+            <div class="calls">
+              <a class="primary" id="try-marina" href="#pedido">Usar na minha IA</a>
+              <button class="start" data-step="mensagem">Recomeçar</button>
+            </div>
+          </div>
+          <div id="revisao" hidden>
+            <h2 tabindex="-1">Aguardando sua decisão</h2>
+            <p>As duas cobranças continuam no pedido até você aprovar a devolução.</p>
+            <button class="primary" data-step="proposta">Rever proposta</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="tools wrap">
+      <span>Funciona com</span>
+      <div class="logos">
+        <a href="#como-funciona" data-app="claude" aria-label="Configurar com Claude"><img src="../assets/claude.svg" alt="">Claude</a>
+        <a href="#como-funciona" data-app="openai" aria-label="Configurar com Codex"><img src="../assets/openai.svg" alt="">Codex</a>
+        <a href="#como-funciona" data-app="gemini" aria-label="Configurar com Gemini CLI"><img src="../assets/gemini.svg" alt="">Gemini CLI</a>
+        <a href="#como-funciona" data-app="githubcopilot" aria-label="Configurar com Copilot"><img src="../assets/githubcopilot.svg" alt="">Copilot</a>
+        <a href="#como-funciona" data-app="antigravity" aria-label="Configurar com Antigravity"><img src="../assets/antigravity.svg" alt="">Antigravity</a>
+      </div>
+    </div>
+
+    <section id="casos" class="section wrap">
+      <div class="case-head">
+        <h2>Casos de uso</h2>
+        <div role="tablist" aria-label="Casos de uso">
+          <button role="tab" id="tab-estoque" aria-controls="estoque" aria-selected="true">Estoque</button>
+          <button role="tab" id="tab-reuniao" aria-controls="reuniao" aria-selected="false" tabindex="-1">Reuniões</button>
+          <button role="tab" id="tab-atendimento" aria-controls="atendimento" aria-selected="false" tabindex="-1">Atendimento</button>
+        </div>
+      </div>
+      <div class="workbench">
+        <div role="tabpanel" id="estoque" aria-labelledby="tab-estoque">
+          <div class="task">
+            <h3>O que falta na prateleira?</h3>
+            <p>Ajuste o estoque mínimo e veja a lista de compras para o Excel.</p>
+            <label for="minimum">Mínimo por produto <output for="minimum" id="quantity">15 unidades</output></label>
+            <div class="track"><input type="range" id="minimum" min="0" max="30" value="15"></div>
+          </div>
+          <article class="sheet">
+            <h4>Reposição de estoque</h4>
+            <table>
+              <thead><tr><th>Produto</th><th>Saldo</th><th>Comprar</th></tr></thead>
+              <tbody>
+                <tr><th>Luminária</th><td>4</td><td>11</td></tr>
+                <tr><th>Cafeteira</th><td>12</td><td>3</td></tr>
+                <tr><th>Cadeira</th><td>18</td><td>0</td></tr>
+              </tbody>
+            </table>
+            <strong id="total" aria-live="polite">Comprar 14 unidades</strong>
+          </article>
+        </div>
+        <div role="tabpanel" id="reuniao" aria-labelledby="tab-reuniao" hidden>
+          <div class="task">
+            <h3>Quem ficou de fazer?</h3>
+            <p>“Trocamos a embalagem na sexta. Bia pede as amostras hoje. Quem testa o material amanhã?”</p>
+            <fieldset>
+              <legend>Quem faz o teste?</legend>
+              <label><input type="radio" name="owner" value="" checked>A definir</label>
+              <label><input type="radio" name="owner" value="Bia">Bia</label>
+              <label><input type="radio" name="owner" value="Caio">Caio</label>
+            </fieldset>
+          </div>
+          <article class="sheet">
+            <h4>Ata de reunião</h4>
+            <p>Troca da embalagem aprovada para sexta.</p>
+            <table>
+              <thead><tr><th>Ação</th><th>Prazo</th><th>Responsável</th></tr></thead>
+              <tbody>
+                <tr><th>Pedir amostras</th><td>Hoje</td><td>Bia</td></tr>
+                <tr><th>Testar material</th><td>Amanhã</td><td id="owner">A definir</td></tr>
+              </tbody>
+            </table>
+            <strong id="pending" aria-live="polite">Falta atribuir o teste</strong>
+          </article>
+        </div>
+        <div role="tabpanel" id="atendimento" aria-labelledby="tab-atendimento" hidden>
+          <div class="task">
+            <h3>Quem pode aprovar?</h3>
+            <p id="complaint" aria-live="polite"></p>
+            <div class="paging">
+              <button class="round" aria-label="Reclamação anterior"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+              <span id="position"></span>
+              <button class="round" aria-label="Próxima reclamação"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+            </div>
+          </div>
+          <article class="sheet" aria-live="polite" aria-atomic="true">
+            <h4 id="request"></h4>
+            <p id="rule"></p>
+            <strong id="decision"></strong>
+          </article>
+        </div>
+        <div class="handoff">
+          <a class="primary" id="try-case" href="#pedido">Usar na minha IA <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <p>Simulação com dados fictícios.</p>
+        </div>
+      </div>
+      <a class="guide-link" href="guia/">Como usar IA no atendimento ao cliente <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      <noscript><p>O AgentOS também pode transformar anotações em atas e conferir reclamações com você. <a href="https://github.com/ppablobr/agentos/tree/main/exemplos/tratar-reclamacoes">Veja os cinco casos de atendimento</a>.</p></noscript>
+    </section>
+
+    <section class="section wrap" id="especialistas">
+      <h2>Quem assume a tarefa?</h2>
+      <p>Escolha um especialista ou arraste a esfera.</p>
+      <div class="demo">
+        <div class="choices" role="group" aria-label="Especialistas"></div>
+        <div class="exhibit" aria-label="Explore os especialistas" role="group">
+          <button class="scene" aria-label="Mostrar o próximo especialista" type="button">
+            <canvas id="dust" aria-hidden="true"></canvas>
+            <span class="orb">
+              <img src="../assets/orb.png" loading="lazy" alt="">
+              <canvas id="light" aria-hidden="true"></canvas>
+            </span>
+          </button>
+          <div class="picker">
+            <button class="round prev" aria-label="Especialista anterior"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+            <a class="selected" href="#conversa" aria-live="polite"><svg aria-hidden="true"><use href="#compass"/></svg><span>Estratégico</span></a>
+            <button class="round next" aria-label="Próximo especialista"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+          </div>
+          <div class="controls">
+            <button class="motion" aria-label="Pausar animação" title="Pausar animação">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 5v14M15 5v14"/></svg>
+            </button>
+            <button class="sound" aria-label="Som ambiente" aria-pressed="false" title="Ativar som">
+              <i></i><i></i><i></i><i></i><i></i>
+            </button>
+          </div>
+        </div>
+        <article id="conversa" class="example" aria-live="polite" aria-atomic="true">
+          <div class="question"><p id="prompt">Preciso de um checklist para conferir uma carga.</p><button class="copy" data-copy="prompt" aria-label="Copiar pedido"><svg aria-hidden="true"><use href="#copy"/></svg></button></div>
+          <div class="answer">
+            <h3><svg aria-hidden="true"><use href="#list"/></svg><span>Operacional</span></h3>
+            <strong>Antes de liberar a descarga</strong>
+            <ul><li>Confira a placa e o motorista.</li><li>Compare a nota fiscal com o pedido.</li></ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="como-funciona" class="section wrap split">
+      <div>
+        <h2>Configure o AgentOS</h2>
+        <p>Se sua empresa já usa o AgentOS, peça acesso à equipe.</p>
+        <a class="primary" href="https://github.com/ppablobr/agentos/archive/refs/heads/main.zip">Baixar AgentOS <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
+      </div>
+      <ol class="steps">
+        <li><h3>Baixe e extraia o ZIP</h3><p>Use a pasta agentos-main que contém o README.</p></li>
+        <li><h3>Abra a pasta na sua IA</h3>
+          <label for="app">Escolha seu aplicativo</label>
+          <div class="app-select">
+            <select id="app" aria-describedby="instruction">
+              <option value="claude" data-instruction="Em Code, selecione Local e depois Open folder.">Claude</option>
+              <option value="openai" data-instruction="Abra o Codex na barra lateral, crie um projeto e use Add folder para selecionar a pasta local.">ChatGPT com Codex</option>
+              <option value="githubcopilot" data-instruction="No GitHub Copilot, use + ao lado de Sessions e Open local folder. É preciso instalar o Git. O Copilot do Teams e do Word não abre pastas.">GitHub Copilot</option>
+              <option value="antigravity" data-instruction="Em New Project, escolha Add Folder e selecione a pasta local.">Antigravity</option>
+              <option value="gemini" data-instruction="Abra o terminal dentro da pasta do projeto e execute o comando gemini.">Gemini CLI</option>
+            </select>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
+          </div>
+          <p id="instruction" aria-live="polite">Abra a pasta local no aplicativo de IA.</p>
+        </li>
+        <li id="pedido"><h3>Envie na conversa</h3>
+          <label for="intent">O que você quer fazer?</label>
+          <div class="app-select">
+            <select id="intent" aria-describedby="setup hint">
+              <option value="atendimento">Testar uma reclamação</option>
+              <option value="estoque">Planilha de estoque</option>
+              <option value="reuniao">Ata de reunião</option>
+              <option value="perfil">Configurar meu perfil</option>
+              <option value="processo">Implantar um processo</option>
+            </select>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
+          </div>
+          <div class="command"><span id="setup">Quero ver o exemplo de tratamento de reclamações</span><button class="copy" data-copy="setup" aria-label="Copiar mensagem para a IA"><svg aria-hidden="true"><use href="#copy"/></svg></button></div>
+          <p id="hint" aria-live="polite">Escolha a primeira reclamação, da Marina.</p>
+        </li>
+      </ol>
+    </section>
+    <section id="duvidas" class="section wrap split">
+      <h2>Dúvidas sobre o AgentOS</h2>
+      <div class="faq">
+        <details><summary>O que é o AgentOS e onde ele funciona?<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary><p>É um projeto de código aberto com instruções em português. Abra a pasta no Claude, no ChatGPT com Codex, no Antigravity, no GitHub Copilot ou no Gemini CLI. A IA segue suas regras e pede sua aprovação antes de alterar um pedido ou enviar uma resposta.</p></details>
+        <details><summary>Preciso saber programar?<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary><p>Basta pedir em português, como “Monte um cronograma de entregas”.</p></details>
+        <details><summary>Quanto custa usar o AgentOS?<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary><p>O AgentOS é gratuito. O aplicativo de IA pode cobrar assinatura.</p></details>
+        <details><summary>O que mudou na versão 3.1.0?<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary><p>Agora você pode testar o atendimento antes de configurar o perfil, implantar uma rotina em cinco etapas e guardar processos por equipe. Veja o <a href="guia/#versao">resumo da versão</a> e o <a href="https://github.com/ppablobr/agentos/blob/main/CHANGELOG.md">histórico completo</a>.</p></details>
+        <details><summary>Posso criar meu próprio especialista?<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary><p>Peça “Crie um especialista em vendas” e responda a cinco perguntas.</p></details>
+        <details><summary>Como transformo uma tarefa em rotina?<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary><p>Peça “Quero implantar IA em um processo”. Escolha uma tarefa, descreva as regras, monte a rotina, teste com três casos resolvidos e acompanhe o tempo gasto.</p></details>
+        <details><summary>Que arquivos posso pedir?<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary><p>Excel, Word, PowerPoint e PDF. A IA pode pedir autorização para instalar programas auxiliares.</p></details>
+        <details><summary>Como uso com minha equipe?<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary><p>Guarde processos no espaço da área. Personalize especialistas para você ou para o time. Peça “atualize o projeto” para receber mudanças. Consulte o <a href="https://github.com/ppablobr/agentos/blob/main/docs/em-equipe.md">guia da equipe</a>.</p></details>
+        <details><summary>Onde ficam meus dados?<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary><p>Perfil e trabalhos pontuais ficam no computador, fora do Git. Sua IA processa o que você envia. Confira as regras da empresa.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <div class="close"><h2>Leve o AgentOS para sua rotina.</h2><a class="primary" href="https://github.com/ppablobr/agentos/archive/refs/heads/main.zip">Baixar AgentOS</a></div>
+    <a class="brand" href="#inicio"><img src="../assets/mark.svg" alt="">AgentOS</a>
+    <a href="https://github.com/ppablobr/agentos#readme">Documentação</a>
+    <a href="https://github.com/ppablobr/agentos/blob/main/CHANGELOG.md">Novidades</a>
+    <a class="round" href="#inicio" aria-label="Voltar ao início"><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  </footer>
+  <div id="feedback" role="status"></div>
+</body>
+</html>

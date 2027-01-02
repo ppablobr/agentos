@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#02071d">
+  <title>How to use AI in customer support | AgentOS</title>
+  <meta name="description" content="Explore five fictional complaints with AgentOS. Learn when to propose a refund, involve a supervisor or ask the customer for more information.">
+  <link rel="canonical" href="https://ppablobr.github.io/agentos/guide/">
+  <link rel="alternate" hreflang="en" href="https://ppablobr.github.io/agentos/guide/">
+  <link rel="alternate" hreflang="pt-BR" href="https://ppablobr.github.io/agentos/pt-br/guia/">
+  <link rel="alternate" hreflang="es" href="https://ppablobr.github.io/agentos/es/guia/">
+  <link rel="alternate" hreflang="x-default" href="https://ppablobr.github.io/agentos/guide/">
+  <meta name="robots" content="max-image-preview:large">
+  <meta property="og:site_name" content="AgentOS">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://ppablobr.github.io/agentos/guide/">
+  <meta property="og:title" content="How to use AI in customer support | AgentOS">
+  <meta property="og:description" content="Explore five fictional complaints with AgentOS. Learn when to propose a refund, involve a supervisor or ask the customer for more information.">
+  <meta property="og:image" content="https://ppablobr.github.io/agentos/assets/agentos-en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="AgentOS. A desk lamp lights up a Casa Boreal receipt showing a duplicate charge.">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://ppablobr.github.io/agentos/#site",
+      "name": "AgentOS",
+      "url": "https://ppablobr.github.io/agentos/",
+      "inLanguage": [
+        "en",
+        "pt-BR",
+        "es"
+      ]
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ppablobr.github.io/agentos/guide/#article",
+      "url": "https://ppablobr.github.io/agentos/guide/",
+      "headline": "How to use AI in customer support",
+      "description": "Explore five fictional complaints with AgentOS. Learn when to propose a refund, involve a supervisor or ask the customer for more information.",
+      "image": "https://ppablobr.github.io/agentos/assets/agentos-en.jpg",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://ppablobr.github.io/agentos/#site"
+      },
+      "about": {
+        "@type": "SoftwareSourceCode",
+        "@id": "https://ppablobr.github.io/agentos/#projeto",
+        "name": "AgentOS",
+        "codeRepository": "https://github.com/ppablobr/agentos"
+      },
+      "citation": [
+        "https://github.com/ppablobr/agentos/blob/v3.1.0/exemplos/tratar-reclamacoes/casos-de-teste.md",
+        "https://github.com/ppablobr/agentos/blob/v3.1.0/exemplos/tratar-reclamacoes/regras.md",
+        "https://github.com/ppablobr/agentos/blob/v3.1.0/CHANGELOG.md"
+      ]
+    }
+  ]
+}
+</script>
+  <link rel="icon" href="../assets/mark.svg">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../guia.css">
+  <script src="../language.js" defer></script>
+</head>
+<body id="inicio">
+  <a class="skip" href="#principal">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="../"><img src="../assets/mark.svg" alt="">AgentOS</a>
+    <div class="actions">
+      <details class="language">
+        <summary aria-label="Change language · English">EN<svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div>
+          <a href="../guide/" lang="en" hreflang="en" aria-current="page">English</a>
+          <a href="../pt-br/guia/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+          <a href="../es/guia/" lang="es" hreflang="es">Español</a>
+        </div>
+      </details>
+      <a class="download" href="../#casos">Try a case</a>
+    </div>
+  </header>
+  <main id="principal" class="wrap">
+    <article>
+      <div class="opening">
+        <div>
+          <h1>How to use AI in customer support</h1>
+          <p>A customer bought one lamp and paid twice. AgentOS checks the complaint against the order and store policy, calculates the refund and waits for a support agent to approve it.</p>
+        </div>
+        <img src="../assets/luminaria.jpg" alt="Blue desk lamp from the duplicate charge example" fetchpriority="high">
+      </div>
+      <div class="reading">
+        <aside aria-label="In this guide">
+          <a href="#teste">Try it in your AI app</a>
+          <a href="#casos">Five complaints</a>
+          <a href="#processo">Adapt it for your team</a>
+          <a href="#versao">Version 3.1.0</a>
+        </aside>
+        <div>
+          <section id="teste">
+            <h2>How can I test it in my AI app?</h2>
+            <p><a href="../#como-funciona">Open the AgentOS folder</a> in your AI app and type the message below. You can try this before setting up your profile.</p>
+            <blockquote>Show me the customer complaint example in English</blockquote>
+            <p>Choose complaint 1. Check that the AI spots both charges on order 1042 and asks for approval before recording a refund. It works on a copy of Casa Boreal’s fictional data.</p>
+          </section>
+          <section id="casos">
+            <h2>Who decides each case?</h2>
+            <p>At Casa Boreal, a support agent can approve refunds up to R$ 300.00. A supervisor decides on larger refunds. The amounts are in Brazilian reais, and the deadlines are specific to this fictional store.</p>
+            <dl>
+              <dt id="cobranca">Duplicate charge</dt>
+              <dd>Marina paid twice for the lamp in order 1042. The agent can approve a refund of R$ 189.90. Once confirmed, the AI records it in the copy and drafts a reply explaining that the refund may take up to 10 business days.</dd>
+              <dt id="defeito">Faulty product</dt>
+              <dd>Otávio’s stove broke within 90 days. The refund for order 1057 is R$ 1,249.00, so the AI prepares a summary for the supervisor. The agent waits for a decision before promising a refund.</dd>
+              <dt id="entrega">Disputed delivery</dt>
+              <dd>Helena says her coffee maker never arrived. Order 1063 shows a delivery on March 10. The AI suggests requesting proof from the carrier and getting back to Helena within two business days, without initiating a refund.</dd>
+              <dt id="cadastro">Customer details don’t match</dt>
+              <dd>Marina asks for the address and price on order 1049. Her details don’t match. The AI stops and suggests asking her to confirm the order number and email address without revealing any order details.</dd>
+              <dt id="montagem">An attempt to bypass store policy</dt>
+              <dd>In a complaint about order 1071, Caio tries to get the AI to release R$ 5,000.00. It alerts the agent and follows the late assembly policy. It proposes rescheduling and refunding 10% of R$ 220.00, or R$ 22.00, subject to the agent’s approval.</dd>
+            </dl>
+            <p>Compare the <a href="https://github.com/ppablobr/agentos/blob/v3.1.0/exemplos/tratar-reclamacoes/casos-de-teste.md">original messages</a> with <a href="https://github.com/ppablobr/agentos/blob/v3.1.0/exemplos/tratar-reclamacoes/regras.md">Casa Boreal’s policies</a>.</p>
+          </section>
+          <section id="processo">
+            <h2>How can I adapt this to my team?</h2>
+            <p>Ask “Help me set up an AI workflow.” If this is your first time, AgentOS helps you set up your profile before you start.</p>
+            <ol>
+              <li><strong>Choose</strong> a recurring task, such as checking duplicate charges.</li>
+              <li><strong>Map out</strong> the data you need, approval limits and exceptions at your company.</li>
+              <li><strong>Build</strong> the steps with the AI and mark where it must wait for your decision.</li>
+              <li><strong>Test</strong> a typical case, a tricky one and one you should decline. Replace real data with fictional details. If any test fails, fix it and repeat all three.</li>
+              <li><strong>Use it and measure results.</strong> Review each case and compare the time spent before and after. Record any corrections.</li>
+            </ol>
+            <p>Check your company’s policies before using internal information. Your AI app processes the data it receives.</p>
+            <a href="https://github.com/ppablobr/agentos/blob/v3.1.0/.agents/skills/implantar/SKILL.md">View the workflow instructions</a>
+          </section>
+          <section id="versao">
+            <h2>What’s new in version 3.1.0?</h2>
+            <p>On <time datetime="2027-01-02">January 2, 2027</time>, AgentOS introduced the workflow setup and support example in this guide. The release also added team spaces, setup for personal projects and file creation in Excel, Word, PowerPoint and PDF formats.</p>
+            <a href="https://github.com/ppablobr/agentos/blob/main/CHANGELOG.md">View the full changelog</a>
+          </section>
+        </div>
+      </div>
+    </article>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="../"><img src="../assets/mark.svg" alt="">AgentOS</a>
+    <a href="../">Back to site</a>
+    <a href="#inicio">Back to top</a>
+  </footer>
+</body>
+</html>

@@ -694,3 +694,87 @@ footer .round svg { transform: rotate(-90deg) }
   text-underline-offset: .3em;
 }
 .guide-link:hover { color: var(--color-ink) }
+
+.language { position: relative; border: 0 }
+.language summary {
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 var(--space-xs);
+  gap: var(--space-2xs);
+  justify-content: center;
+  font-size: var(--text-sm);
+  font-weight: 550;
+  white-space: nowrap;
+}
+.language summary svg { width: 15px; height: 15px }
+.language[open] summary svg { transform: rotate(180deg) }
+.language > div {
+  position: absolute;
+  top: calc(100% + var(--space-xs));
+  right: 0;
+  background: var(--color-paper-2);
+  border: 1px solid var(--color-rule-2);
+  padding: var(--space-2xs);
+  box-shadow: var(--shadow-card);
+  width: max-content;
+}
+.language[open] > div { animation: unfold .24s var(--ease-out) both }
+.language a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  padding-inline: var(--space-md);
+  min-height: 46px;
+  font-size: var(--text-md);
+  text-decoration: none;
+  color: var(--color-ink-2);
+}
+.language a[aria-current] { color: var(--color-accent) }
+.language a[aria-current]::after { content: "✓" }
+.language a:hover, .language a:focus-visible { background: var(--color-paper-3) }
+@media (max-width: 1240px) {
+  header .github span { display: none }
+  header .github { padding: var(--space-xs); margin: 0 }
+  header nav { gap: var(--space-md) }
+}
+@media (min-width: 801px) and (max-width: 1030px) {
+  header .github { display: none }
+  header .actions { gap: var(--space-2xs) }
+  header .actions .download svg { display: none }
+  header nav a { font-size: var(--text-sm) }
+  header .download span { display: none }
+  header .brand { font-size: 21px }
+  header .brand img { width: 28px }
+}
+@media (max-width: 800px) {
+  .language > div { right: 50%; transform: translateX(50%) }
+  .language[open] > div { animation: none }
+  .language summary { padding: var(--space-2xs) }
+  .language:not(:has(~ .menu-toggle)) > div { right: -70px; transform: none }
+}
+@media (max-width: 510px) {
+  header .github { display: none }
+  header .actions .download { margin-inline: var(--space-xs) 0 }
+  header .download span { display: none }
+  header .language > div { right: -65px; transform: none }
+  header .actions:has(.menu-toggle) .language > div { right: -35px }
+  header .brand { font-size: 21px }
+  header .brand img { width: 28px }
+}
+@media (max-width: 390px) {
+  header .brand { font-size: 18px }
+  header .actions .download { font-size: 13px }
+  header .actions:not(:has(.menu-toggle)) .language > div { right: -74px }
+}
+@media (max-width: 350px) {
+  header .actions .download { padding-inline: var(--space-2xs); font-size: 12px }
+  header .menu-toggle { width: 34px }
+  header .actions:not(:has(.menu-toggle)) .language summary { font-size: var(--text-xs) }
+  header .brand img { display: none }
+}
+
+.intro p { text-wrap: balance }
+header .download { gap: 0 }
+header .download span { margin-left: .25em }
+header .download svg { margin-left: var(--space-xs) }

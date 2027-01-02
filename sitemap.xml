@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://ppablobr.github.io/agentos/</loc></url>
-  <url><loc>https://ppablobr.github.io/agentos/guia/</loc></url>
+  <url><loc>https://ppablobr.github.io/agentos/pt-br/</loc></url>
+  <url><loc>https://ppablobr.github.io/agentos/es/</loc></url>
+  <url><loc>https://ppablobr.github.io/agentos/guide/</loc></url>
+  <url><loc>https://ppablobr.github.io/agentos/pt-br/guia/</loc></url>
+  <url><loc>https://ppablobr.github.io/agentos/es/guia/</loc></url>
 </urlset>

@@ -143,7 +143,7 @@
       hue = specialists[current].hue;
       paint();
     }
-    const label = paused ? 'Ativar animação' : 'Pausar animação';
+    const label = paused ? labels.play : labels.pause;
     motion.title = label;
     motion.setAttribute('aria-label', label);
     motion.querySelector('path').setAttribute('d', paused ? 'M7 5v14l11-7z' : 'M9 5v14M15 5v14');

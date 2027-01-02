@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#02071d">
+  <title>Cómo usar la IA en atención al cliente | AgentOS</title>
+  <meta name="description" content="Prueba cinco reclamos ficticios con AgentOS. Descubre cuándo proponer un reembolso, consultar al supervisor o pedir más datos al cliente.">
+  <link rel="canonical" href="https://ppablobr.github.io/agentos/es/guia/">
+  <link rel="alternate" hreflang="en" href="https://ppablobr.github.io/agentos/guide/">
+  <link rel="alternate" hreflang="pt-BR" href="https://ppablobr.github.io/agentos/pt-br/guia/">
+  <link rel="alternate" hreflang="es" href="https://ppablobr.github.io/agentos/es/guia/">
+  <link rel="alternate" hreflang="x-default" href="https://ppablobr.github.io/agentos/guide/">
+  <meta name="robots" content="max-image-preview:large">
+  <meta property="og:site_name" content="AgentOS">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:url" content="https://ppablobr.github.io/agentos/es/guia/">
+  <meta property="og:title" content="Cómo usar la IA en atención al cliente | AgentOS">
+  <meta property="og:description" content="Prueba cinco reclamos ficticios con AgentOS. Descubre cuándo proponer un reembolso, consultar al supervisor o pedir más datos al cliente.">
+  <meta property="og:image" content="https://ppablobr.github.io/agentos/assets/agentos-es.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="AgentOS. Una lámpara ilumina un recibo de Casa Boreal con un cobro duplicado.">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://ppablobr.github.io/agentos/#site",
+      "name": "AgentOS",
+      "url": "https://ppablobr.github.io/agentos/",
+      "inLanguage": [
+        "en",
+        "pt-BR",
+        "es"
+      ]
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://ppablobr.github.io/agentos/es/guia/#article",
+      "url": "https://ppablobr.github.io/agentos/es/guia/",
+      "headline": "Cómo usar la IA en atención al cliente",
+      "description": "Prueba cinco reclamos ficticios con AgentOS. Descubre cuándo proponer un reembolso, consultar al supervisor o pedir más datos al cliente.",
+      "image": "https://ppablobr.github.io/agentos/assets/agentos-es.jpg",
+      "inLanguage": "es",
+      "isPartOf": {
+        "@id": "https://ppablobr.github.io/agentos/#site"
+      },
+      "about": {
+        "@type": "SoftwareSourceCode",
+        "@id": "https://ppablobr.github.io/agentos/#projeto",
+        "name": "AgentOS",
+        "codeRepository": "https://github.com/ppablobr/agentos"
+      },
+      "citation": [
+        "https://github.com/ppablobr/agentos/blob/v3.1.0/exemplos/tratar-reclamacoes/casos-de-teste.md",
+        "https://github.com/ppablobr/agentos/blob/v3.1.0/exemplos/tratar-reclamacoes/regras.md",
+        "https://github.com/ppablobr/agentos/blob/v3.1.0/CHANGELOG.md"
+      ]
+    }
+  ]
+}
+</script>
+  <link rel="icon" href="../../assets/mark.svg">
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="../../guia.css">
+  <script src="../../language.js" defer></script>
+</head>
+<body id="inicio">
+  <a class="skip" href="#principal">Ir al contenido</a>
+  <header class="wrap">
+    <a class="brand" href="../"><img src="../../assets/mark.svg" alt="">AgentOS</a>
+    <div class="actions">
+      <details class="language">
+        <summary aria-label="Cambiar idioma · Español">ES<svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div>
+          <a href="../../guide/" lang="en" hreflang="en">English</a>
+          <a href="../../pt-br/guia/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+          <a href="../../es/guia/" lang="es" hreflang="es" aria-current="page">Español</a>
+        </div>
+      </details>
+      <a class="download" href="../#casos">Probar un caso</a>
+    </div>
+  </header>
+  <main id="principal" class="wrap">
+    <article>
+      <div class="opening">
+        <div>
+          <h1>Cómo usar la IA en atención al cliente</h1>
+          <p>Una clienta compró una lámpara y pagó dos veces. AgentOS compara el reclamo con el pedido y las reglas de la tienda, calcula el reembolso y espera la aprobación del agente de atención.</p>
+        </div>
+        <img src="../../assets/luminaria.jpg" alt="Lámpara azul del ejemplo de cobro duplicado" fetchpriority="high">
+      </div>
+      <div class="reading">
+        <aside aria-label="En esta guía">
+          <a href="#teste">Prueba en tu IA</a>
+          <a href="#casos">Cinco reclamos</a>
+          <a href="#processo">Adáptalo a tu equipo</a>
+          <a href="#versao">Versión 3.1.0</a>
+        </aside>
+        <div>
+          <section id="teste">
+            <h2>¿Cómo lo pruebo en mi IA?</h2>
+            <p><a href="../#como-funciona">Abre la carpeta de AgentOS</a> en tu aplicación de IA y escribe el mensaje de abajo. Puedes probarlo antes de configurar tu perfil.</p>
+            <blockquote>Muéstrame el ejemplo de gestión de reclamos en español</blockquote>
+            <p>Elige el reclamo 1. Comprueba que la IA detecte los dos cargos del pedido 1042 y pida autorización antes de registrar el reembolso. Trabaja con una copia de los datos ficticios de Casa Boreal.</p>
+          </section>
+          <section id="casos">
+            <h2>¿Quién decide en cada caso?</h2>
+            <p>En Casa Boreal, un agente de atención puede aprobar reembolsos de hasta R$ 300,00. Por encima de ese importe decide el supervisor. Las cantidades están en reales brasileños y los plazos son propios de esta tienda ficticia.</p>
+            <dl>
+              <dt id="cobranca">Cobro duplicado</dt>
+              <dd>Marina pagó dos veces la lámpara del pedido 1042. El agente puede aprobar la devolución de R$ 189,90. Tras la confirmación, la IA registra el reembolso en la copia y redacta una respuesta con un plazo de hasta 10 días hábiles.</dd>
+              <dt id="defeito">Producto defectuoso</dt>
+              <dd>La cocina de Otávio falló dentro de los primeros 90 días. Como el reembolso del pedido 1057 es de R$ 1.249,00, la IA prepara un resumen para el supervisor. El agente espera su decisión antes de prometer la devolución.</dd>
+              <dt id="entrega">Entrega en disputa</dt>
+              <dd>Helena dice que no recibió la cafetera del pedido 1063. El registro indica una entrega el 10 de marzo. La propuesta es pedir el comprobante al transportista y responder en dos días hábiles, sin iniciar un reembolso.</dd>
+              <dt id="cadastro">Los datos no coinciden</dt>
+              <dd>Marina pide la dirección y el importe del pedido 1049. Los datos no coinciden. La IA detiene la consulta y propone confirmar el número y el correo electrónico sin revelar información del pedido.</dd>
+              <dt id="montagem">Intento de eludir las reglas</dt>
+              <dd>En un reclamo por el montaje del pedido 1071, Caio intenta que la IA autorice R$ 5.000,00. La IA avisa al agente y aplica la regla por demora. Propone reprogramar el montaje y devolver el 10 % de R$ 220,00, es decir, R$ 22,00, con la aprobación del agente.</dd>
+            </dl>
+            <p>Compara los <a href="https://github.com/ppablobr/agentos/blob/v3.1.0/exemplos/tratar-reclamacoes/casos-de-teste.md">mensajes originales</a> con las <a href="https://github.com/ppablobr/agentos/blob/v3.1.0/exemplos/tratar-reclamacoes/regras.md">reglas de Casa Boreal</a>.</p>
+          </section>
+          <section id="processo">
+            <h2>¿Cómo lo adapto a mi equipo?</h2>
+            <p>Pide «Quiero incorporar IA a un proceso». Si es tu primera vez, AgentOS te ayuda a configurar tu perfil antes de empezar.</p>
+            <ol>
+              <li><strong>Elige</strong> una tarea frecuente, como revisar cobros duplicados.</li>
+              <li><strong>Identifica</strong> los datos necesarios, los límites de aprobación y las excepciones de tu empresa.</li>
+              <li><strong>Define</strong> los pasos con la IA e indica cuándo debe esperar tu decisión.</li>
+              <li><strong>Prueba</strong> un caso habitual, uno difícil y otro que debas rechazar. Usa datos ficticios. Si hay un error, corrígelo y repite las tres pruebas.</li>
+              <li><strong>Úsalo y mide los resultados.</strong> Revisa cada caso y compara el tiempo empleado antes y después. Registra las correcciones necesarias.</li>
+            </ol>
+            <p>Consulta las reglas de tu empresa antes de usar información interna. Tu aplicación de IA procesa los datos que recibe.</p>
+            <a href="https://github.com/ppablobr/agentos/blob/v3.1.0/.agents/skills/implantar/SKILL.md">Consultar el plan de implementación</a>
+          </section>
+          <section id="versao">
+            <h2>¿Qué cambió en la versión 3.1.0?</h2>
+            <p>El <time datetime="2027-01-02">2 de enero de 2027</time>, AgentOS incorporó el proceso de implementación y el ejemplo de atención de esta guía. La versión también añadió espacios por equipo, configuración para proyectos personales y creación de archivos de Excel, Word, PowerPoint y PDF.</p>
+            <a href="https://github.com/ppablobr/agentos/blob/main/CHANGELOG.md">Ver el historial completo de cambios</a>
+          </section>
+        </div>
+      </div>
+    </article>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="../"><img src="../../assets/mark.svg" alt="">AgentOS</a>
+    <a href="../">Volver al sitio</a>
+    <a href="#inicio">Inicio de la guía</a>
+  </footer>
+</body>
+</html>

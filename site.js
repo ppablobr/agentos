@@ -1,86 +1,3 @@
-const specialists = [
-  {
-    name: 'Estratégico', icon: 'compass', hue: 0,
-    prompt: 'Vale a pena abrir uma loja em outra cidade?',
-    title: 'Teste a demanda antes de alugar',
-    steps: [
-      'Mapeie os pedidos que já vêm da cidade.',
-      'Teste entregas locais e calcule a margem por pedido.',
-      'Divida os custos fixos pela margem média. O volume de pedidos cobre esse mínimo?'
-    ]
-  },
-  {
-    name: 'Pesquisa', icon: 'search', hue: -68,
-    prompt: 'Recebi três propostas de frete. O que devo comparar além do preço?',
-    title: 'Compare as mesmas rotas e volumes',
-    steps: [
-      'Custo total por entrega, incluindo seguro, pedágio e reentrega.',
-      'Prazo prometido e percentual de entregas no prazo em cada região.',
-      'Cobertura em caso de avaria e tempo para resolver ocorrências.'
-    ]
-  },
-  {
-    name: 'Operacional', icon: 'list', hue: -145,
-    prompt: 'Preciso de um checklist curto para a conferência de carga.',
-    title: 'Antes de liberar a descarga',
-    steps: [
-      'Confira a placa e o motorista com o agendamento.',
-      'Compare fornecedor, itens e quantidades da nota fiscal com o pedido.',
-      'Registre divergências e avise o responsável pelo recebimento.'
-    ]
-  },
-  {
-    name: 'Projetos', icon: 'chart', hue: -205,
-    prompt: 'Monte um cronograma de 60 dias para trocar o fornecedor de embalagens.',
-    title: 'Plano de transição em três etapas',
-    steps: [
-      'Dias 1 a 15. Compras confirma volumes, preços e prazos com os candidatos.',
-      'Dias 16 a 35. Qualidade testa as amostras no transporte e aprova um lote piloto.',
-      'Dias 36 a 60. Operações acompanha as primeiras entregas antes de encerrar o contrato anterior.'
-    ]
-  },
-  {
-    name: 'Tático', icon: 'layers', hue: -255,
-    prompt: 'Temos um mês para reduzir atrasos nos pedidos. Por onde começar?',
-    title: 'Plano para as próximas quatro semanas',
-    steps: [
-      'Semana 1. Separe os atrasos por etapa e identifique o maior gargalo.',
-      'Semanas 2 e 3. Teste uma mudança nessa etapa em um único turno.',
-      'Semana 4. Compare o percentual de pedidos no prazo e decida se vale ampliar o teste.'
-    ]
-  },
-  {
-    name: 'Produto', icon: 'box', hue: 34,
-    prompt: 'Como saber se a nova busca da loja está funcionando melhor?',
-    title: 'Acompanhe o caminho da busca à compra',
-    steps: [
-      'Compare a proporção de buscas que levam a uma compra antes e depois da mudança.',
-      'Veja quantas consultas voltam sem resultado ou exigem uma nova tentativa.',
-      'Analise celular e computador separadamente para identificar dificuldades em cada um.'
-    ]
-  },
-  {
-    name: 'Design', icon: 'pen', hue: -34,
-    prompt: 'Quero entender por que as pessoas abandonam o cadastro. Como conduzir um teste?',
-    title: 'Roteiro para observar o primeiro acesso',
-    steps: [
-      'Peça à pessoa que crie uma conta de teste com dados fictícios.',
-      'Observe onde ela hesita, volta ou tenta tocar em algo. Evite dar pistas.',
-      'Pergunte o que ela esperava que acontecesse no trecho mais difícil.'
-    ]
-  },
-  {
-    name: 'Requisitos', icon: 'note', hue: -100,
-    prompt: 'Vamos criar uma tela de aprovação de despesas. O que preciso perguntar à equipe?',
-    title: 'Perguntas para definir as regras de aprovação',
-    steps: [
-      'Quem aprova cada faixa de valor e quem assume nas ausências?',
-      'Quais comprovantes são obrigatórios para cada tipo de despesa?',
-      'O que acontece quando a despesa é recusada ou precisa de correção?'
-    ]
-  }
-];
-
 const find = selector => document.querySelector(selector);
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const choices = find('.choices');
@@ -231,7 +148,7 @@ document.querySelectorAll('.copy').forEach(button => {
     try {
       await navigator.clipboard.writeText(source.textContent);
       button.querySelector('use').setAttribute('href', '#check');
-      notifyUser('Texto copiado');
+      notifyUser(labels.copied);
       clearTimeout(resetIcon);
       resetIcon = setTimeout(() => button.querySelector('use').setAttribute('href', '#copy'), 1600);
     } catch {
@@ -239,7 +156,7 @@ document.querySelectorAll('.copy').forEach(button => {
       range.selectNodeContents(source);
       window.getSelection().removeAllRanges();
       window.getSelection().addRange(range);
-      notifyUser('Texto selecionado. Use a opção Copiar.');
+      notifyUser(labels.selected);
     }
   };
 });
@@ -299,9 +216,9 @@ sound.onclick = async () => {
     if (sound.getAttribute('aria-pressed') === 'true') await audio.suspend();
     else await audio.resume();
     sound.setAttribute('aria-pressed', audio.state === 'running');
-    sound.title = audio.state === 'running' ? 'Desativar som' : 'Ativar som';
+    sound.title = audio.state === 'running' ? labels.mute : labels.unmute;
   } catch {
-    notifyUser('O navegador bloqueou a reprodução do som.');
+    notifyUser(labels.soundBlocked);
   }
 };
 
