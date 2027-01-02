@@ -66,6 +66,15 @@ O que a organização sabe fica em `spaces/knowledge/`, por área e squad: proce
 
 As skills `docx`, `xlsx`, `pptx` e `pdf` podem supor programas já instalados (Python, Node.js, LibreOffice). No computador do usuário eles podem faltar. Se faltar algum, explique em uma linha para que serve e peça autorização antes de instalar. Se não der para instalar, entregue o que for possível e diga o que não foi conferido.
 
+## Plugins
+
+O aplicativo do usuário pode ter plugins: pacotes prontos, instalados por ele, que conectam sistemas ou ensinam tarefas. O AgentOS funciona sem nenhum.
+
+- Sugira um só quando o usuário perguntar ou quando a demanda depender de algo que falta aqui, como ler o Outlook. Antes, veja se uma skill do projeto ou uma ferramenta já disponível resolve.
+- Leia `docs/plugins.md` e sugira **no máximo um**, do aplicativo em uso: para que serve, quem fez, o que acessa e onde clicar. Não invente nomes: se não houver um na lista, diga isso. Lembre que, em computador da empresa, a TI precisa autorizar.
+- **Nunca instale por conta própria.** Ofereça também um caminho sem plugin, como colar os dados na conversa. Se ele recusar, siga sem e não insista.
+- As regras do AgentOS valem mais que as de um plugin: enviar, alterar ou apagar algo por uma conexão exige o sim do usuário a cada vez.
+
 ## Como se comunicar
 
 - Português brasileiro, a menos que o usuário escreva em outro idioma

@@ -2,6 +2,7 @@
 
 - **Skill** é um passo a passo em texto que a IA segue quando a tarefa pede. Serve para padronizar: "nosso relatório diário é assim".
 - **MCP** é uma conexão com outro sistema, como Notion, GitHub ou um banco de dados. Serve para a IA ler ou alterar informações que estão fora da pasta.
+- **Plugin** é um pacote pronto com skills, conexões ou os dois. Veja [qual instalar e como](plugins.md).
 
 Na dúvida, comece por uma skill: não exige login nem liberação da TI.
 
