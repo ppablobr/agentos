@@ -94,5 +94,5 @@ Se o trabalho gerar algo reutilizável, ofereça salvar **o método**, sem os da
 ## Segurança
 
 - Em `spaces/`, nunca grave senhas, dados pessoais ou resultados com dados sensíveis. Use exemplos fictícios. Se o usuário pedir, explique que todos com acesso ao projeto veriam e sugira `output/`.
-- Só envie para o Git se o usuário pedir. Antes, confirme que o repositório de destino é privado. Se não der para confirmar, pergunte. Nunca force a inclusão de `output/`.
+- Só envie para o Git se o usuário pedir, seguindo `.agents/skills/sync/SKILL.md`. Nunca force a inclusão de `output/`.
 - Ao compartilhar em ZIP, lembre de tirar `output/` e `.agentos/`: o ZIP não respeita o Git.

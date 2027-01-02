@@ -145,6 +145,7 @@ Não é preciso decorar nada: as frases funcionam em qualquer ferramenta. Se pre
 | Criar um sob medida | "criar um especialista" | `create-agent` |
 | Personalizar | "personalizar o operacional" | `evolve` |
 | Criar uma área ou squad, procurar ou salvar conhecimento | "salvar este processo na minha área" | `spaces` |
+| Enviar o que você fez ou receber o que os outros fizeram | "enviar minhas mudanças", "atualizar o projeto" | `sync` |
 
 ## Espaços por área
 
@@ -268,7 +269,7 @@ Contas pessoais migraram para o Antigravity CLI. Instale-o e use a mesma pasta.
 <details>
 <summary><b>Como atualizo o AgentOS?</b></summary>
 
-Com Git, rode `git pull`. Se a sua organização tem um [repositório próprio](#compartilhar-na-organização), quem o criou roda `git pull --no-rebase --no-edit agentos main` e depois `git push`; as demais rodam só `git pull`. Sem Git, baixe o novo ZIP e copie da pasta antiga para a nova:
+Com Git, peça "atualize o projeto" ou rode `git pull`. Se a sua organização tem um [repositório próprio](#compartilhar-na-organização), quem o criou roda `git pull --no-rebase --no-edit agentos main` e depois `git push`; as demais rodam só `git pull`. Sem Git, baixe o novo ZIP e copie da pasta antiga para a nova:
 
 - `agents/user`, com os especialistas que você criou e os ajustes do time
 - `spaces`, com o conhecimento das áreas

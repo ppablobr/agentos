@@ -24,6 +24,7 @@ O usuário pode pedir em linguagem natural ou pelo nome do comando, com qualquer
 | Criar um especialista novo | `create-agent` | `.agents/skills/create-agent/SKILL.md` |
 | Personalizar um especialista | `evolve` | `.agents/skills/evolve/SKILL.md` |
 | Criar uma área ou squad, procurar ou salvar conhecimento | `spaces` | `.agents/skills/spaces/SKILL.md` |
+| Enviar mudanças ao time, receber as dos outros ou atualizar o projeto | `sync` | `.agents/skills/sync/SKILL.md` |
 
 ## Como acionar um especialista
 
