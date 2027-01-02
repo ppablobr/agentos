@@ -49,6 +49,9 @@ jobs:
             --permission-mode default
             --allowedTools "Read,Grep,Glob,Bash(git diff:*),Bash(git show:*),Bash(git log:*)"
             --json-schema '{"type":"object","properties":{"resumo":{"type":"string"},"problemas":{"type":"array","items":{"type":"object","properties":{"gravidade":{"type":"string","enum":["grave","sugestao"]},"arquivo":{"type":"string"},"descricao":{"type":"string"}},"required":["gravidade","arquivo","descricao"]}}},"required":["resumo","problemas"]}'
+      - name: Mostrar o erro da IA
+        if: failure()
+        run: jq -r 'last | .result // .errors // .subtype' "$RUNNER_TEMP/claude-execution-output.json"
       - name: Comentar e decidir
         env:
           GH_TOKEN: ${{ github.token }}
