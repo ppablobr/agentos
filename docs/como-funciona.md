@@ -33,6 +33,17 @@ output/              Trabalhos pontuais (fora do Git)
 CLAUDE.md, .claude/  Adaptadores para o Claude Code
 .gemini/             Adaptador para o Gemini CLI
 .github/             Verificação e revisão dos pull requests
+CHANGELOG.md         O que mudou em cada versão
 ```
 
 Para mudar um comando, edite apenas o arquivo em `.agents/skills/`: os adaptadores só apontam para ele.
+
+## Registrar mudanças e publicar uma versão
+
+Todo pull request que muda `AGENTS.md`, `.agents/`, `agents/` ou `exemplos/` inclui uma linha no [CHANGELOG.md](../CHANGELOG.md), em "Não publicado". Escreva para quem usa, e não para quem programa: o que a pessoa passa a poder fazer ou o que deixou de dar errado. Sem isso, a verificação não passa.
+
+Para publicar:
+
+1. Escolha o número: o primeiro muda se algo que a pessoa já usava deixa de funcionar, o segundo se há novidades e o terceiro se há só correções.
+2. Em um pull request, passe os itens de "Não publicado" para a nova versão, com a data, e ajuste os links do fim do arquivo.
+3. Depois do merge, crie a versão no GitHub com o nome `v[número]` e o texto dela no CHANGELOG.

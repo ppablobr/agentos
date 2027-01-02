@@ -53,8 +53,29 @@ for nome in sorted(atalhos | na_tabela):
     if not re.search(rf"`{re.escape(nome)}[ `]", readme):
         erros.append(f"{nome}: falta na tabela de comandos do README.md")
 
+# CHANGELOG no formato Keep a Changelog
+changelog = ler("CHANGELOG.md")
+TIPOS = {"Adicionado", "Modificado", "Obsoleto", "Removido", "Corrigido", "Segurança"}
+titulos = re.findall(r"^## (.+)$", changelog, re.M)
+if titulos[:1] != ["[Não publicado]"]:
+    erros.append("CHANGELOG.md: a primeira seção deve ser [Não publicado]")
+versoes = []
+for titulo in titulos[1:]:
+    partes = re.fullmatch(r"\[(\d+)\.(\d+)\.(\d+)\] - \d{4}-\d{2}-\d{2}", titulo)
+    if partes:
+        versoes.append(tuple(map(int, partes.groups())))
+    else:
+        erros.append(f"CHANGELOG.md: use '[1.2.3] - AAAA-MM-DD' em '{titulo}'")
+if versoes != sorted(set(versoes), reverse=True):
+    erros.append("CHANGELOG.md: as versões devem ir da mais nova para a mais antiga, sem repetir")
+for tipo in sorted(set(re.findall(r"^### (.+)$", changelog, re.M)) - TIPOS):
+    erros.append(f"CHANGELOG.md: '{tipo}' não é um tipo de mudança. Use {', '.join(sorted(TIPOS))}")
+for nome in re.findall(r"^## (\[[^]]+\])", changelog, re.M):
+    if f"\n{nome}: https://" not in changelog:
+        erros.append(f"CHANGELOG.md: falta o link de {nome} no fim do arquivo")
+
 # Links internos
-for arquivo in [Path("README.md"), Path("AGENTS.md"), *Path("docs").glob("*.md"), *Path("exemplos").rglob("*.md")]:
+for arquivo in [Path("README.md"), Path("CHANGELOG.md"), Path("AGENTS.md"), *Path("docs").glob("*.md"), *Path("exemplos").rglob("*.md")]:
     for link in re.findall(r"\]\((?!https?:|mailto:)([^)\s]+)\)", ler(arquivo)):
         caminho, _, secao = link.partition("#")
         alvo = arquivo.parent / caminho if caminho else arquivo

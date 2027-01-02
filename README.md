@@ -196,6 +196,8 @@ Ele não abre pastas do computador, mas dá para levar um especialista por vez: 
 <details>
 <summary><b>Como atualizo o AgentOS?</b></summary>
 
+Veja [o que mudou em cada versão](CHANGELOG.md).
+
 Baixe o novo arquivo, extraia e copie da pasta antiga para a nova:
 
 - `agents/user`, com os especialistas que você criou e os ajustes do time
