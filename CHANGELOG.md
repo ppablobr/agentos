@@ -7,12 +7,13 @@ O que mudou em cada versão do AgentOS, para quem usa. O formato segue o [Keep a
 ### Adicionado
 
 - [Site do AgentOS](https://ppablobr.github.io/agentos/) com simulações de estoque, reunião e atendimento. Você pode ajustar os exemplos e copiar o pedido para a sua IA.
-- [Guia de atendimento](https://ppablobr.github.io/agentos/guia/) com cinco reclamações fictícias, as regras da loja e as decisões que precisam de aprovação.
+- [Guia de atendimento](https://ppablobr.github.io/agentos/pt-br/guia/) com cinco reclamações fictícias, as regras da loja e as decisões que precisam de aprovação.
 - [Guia de plugins](docs/plugins.md): quais valem a pena para e-mail, agenda e cada área, onde clicar em cada aplicativo e o que conferir antes.
 - A IA sugere um plugin quando o pedido depende de um sistema que não está conectado. Ela nunca instala sozinha e sempre oferece um caminho sem plugin.
 
 ### Modificado
 
+- O site abre em [inglês](https://ppablobr.github.io/agentos/). No menu de idiomas, você pode mudar para [português do Brasil](https://ppablobr.github.io/agentos/pt-br/) ou [espanhol](https://ppablobr.github.io/agentos/es/). O guia, as simulações e os pedidos para copiar acompanham a escolha.
 - O README ganhou um novo banner e atalhos para experimentar o AgentOS e consultar o histórico de mudanças.
 
 ## [3.1.0] - 2027-01-02
