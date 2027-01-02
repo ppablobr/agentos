@@ -9,7 +9,7 @@
   "best_for": ["diretores", "gerentes sênior", "fundadores"],
   "triggers": ["estratégia", "okrs", "planejamento estratégico", "visão", "longo prazo", "posicionamento"],
   "example_requests": [
-    "Preciso definir a estratégia do meu time para 2026",
+    "Preciso definir a estratégia do meu time para o próximo ano",
     "Como estruturo nossos OKRs?",
     "Quero analisar o mercado antes de decidir"
   ],
