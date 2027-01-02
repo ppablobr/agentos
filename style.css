@@ -1,0 +1,684 @@
+/* Hallmark · shape: Interactive case · genre: atmospheric · theme: Midnight (deal 1/3, seed muito-doido-interativo-anima-ac63·57b945e4·2027-01-02·r0) · job: try · draw: b7087f
+ * hero: Case study · nav: edge-aligned · footer: statement · imagery: desk lamp · signature: test order 1042 and approve the refund on a receipt
+ * axes: dark/grotesk-sans/cool · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S4 R4 V4 · weakest: S, tied the eight examples to a light instrument controlled by the visitor. */
+/* Hallmark · hero-review: in-thread · 3 resolved (type, contrast, canvas bounds) · finish-review: in-thread · 3 resolved (controls, font weights, container) */
+@import url("./tokens.css");
+@import url("./base.css");
+@import url("./cases.css");
+
+html { scroll-behavior: smooth; scroll-padding-top: 0 }
+.skip { position: absolute; z-index: var(--z-toast); background: var(--color-paper); transform: translateY(-150%) }
+.skip:focus { transform: none }
+button, .primary, .play, nav a, footer a { white-space: nowrap }
+button:disabled { opacity: .55; cursor: not-allowed }
+button:active, .primary:active { transform: translateY(1px) }
+a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 4px }
+a, button { color: inherit; text-decoration: none; cursor: pointer }
+button, select { background: none; font: inherit; border: 0; padding: 0; color: inherit }
+a, button, select { -webkit-tap-highlight-color: transparent; touch-action: manipulation }
+h1, h2, h3, p, ol, ul { margin: 0; padding: 0 }
+svg {
+  width: 21px;
+  height: 21px;
+  stroke: currentColor;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.7;
+  flex: none;
+}
+.symbols { position: absolute; width: 0; height: 0 }
+.wrap { width: 86%; max-width: var(--container); margin-inline: auto }
+header, .brand, nav, .actions, .github, .sound, .calls, .primary, .play,
+.picker, .selected, .round, .tools, .logos, .logos a, footer, footer a {
+  display: flex;
+  align-items: center;
+}
+header {
+  height: 80px;
+  justify-content: space-between;
+  position: relative;
+  z-index: 3;
+}
+.brand { gap: var(--space-xs); font-weight: 500; font-size: 26px; letter-spacing: -.04em }
+.brand img { width: 37px }
+nav {
+  gap: clamp(var(--space-md), 2.2vw, var(--space-xl));
+  white-space: nowrap;
+}
+nav a, .github, footer a { font-size: 15px; font-weight: 500 }
+nav a, footer a:not(.brand, .primary) { color: var(--color-ink-2); }
+nav a:hover, footer a:not(.primary):hover { color: var(--color-ink) }
+.github {
+  padding: var(--space-xs) var(--space-md);
+  gap: var(--space-xs);
+  line-height: 1.4;
+}
+.github img, .logos img { filter: invert(1); width: 19px; height: 19px }
+.sound { justify-content: center; gap: var(--space-3xs); width: 44px; height: 44px }
+.sound i { width: 2px; height: 8px; background: var(--color-ink) }
+.sound i:nth-child(2) { height: 16px; animation-delay: -.8s }
+.sound i:nth-child(3) { height: 22px; animation-delay: -.5s }
+.sound i:nth-child(4) { height: 13px; animation-delay: -.25s }
+.sound[aria-pressed=true] i {
+  background: var(--accent);
+  animation-name: beat;
+  animation-iteration-count: infinite;
+  animation-duration: .8s;
+  animation-direction: alternate;
+}
+@keyframes beat { from { transform: scaleY(.35) } to { transform: scaleY(1.35) } }
+.menu-toggle { display: none }
+.motion { display: grid; place-items: center; width: 44px; height: 44px }
+.motion svg { stroke-width: 2.5 }
+.motion:hover, .sound:hover { background: var(--color-paper-3) }
+.actions { gap: var(--space-xs) }
+.github { margin-left: var(--space-xs); min-height: 44px }
+
+.download, .back, .controls, .start {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-xs);
+  min-height: 44px;
+}
+.download {
+  border: 1px solid var(--color-muted);
+  padding-inline: var(--space-md);
+  font-size: 15px;
+  font-weight: 500;
+}
+.download:hover, .start:hover, .back:hover { color: var(--color-accent) }
+.download svg { width: 18px }
+.hero {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-items: center;
+  min-height: clamp(540px, 50vw, 840px);
+}
+.hero .wrap {
+  width: min(43%, 660px);
+  margin-left: max(7%, calc((100% - var(--container)) / 2));
+  padding-block: var(--space-xl) var(--space-2xl);
+}
+.desk {
+  position: absolute;
+  width: min(54%, 840px);
+  left: 46%;
+  top: 50%;
+  transform: translateY(-50%);
+  aspect-ratio: 1.1;
+}
+.lamp {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: right center;
+  mask-image: linear-gradient(transparent, var(--color-ink) 7%, var(--color-ink) 91%, transparent),
+              linear-gradient(90deg, transparent, var(--color-ink) 22%, var(--color-ink) 97%, transparent);
+  mask-composite: intersect;
+}
+.receipt {
+  position: absolute;
+  left: 34%;
+  top: 69%;
+  font-size: min(1.04vw, 16px);
+  width: 17em;
+  transform: translate(-50%, -50%) rotate(-8deg);
+  filter: drop-shadow(var(--paper-shadow));
+}
+.paper {
+  display: grid;
+  text-align: center;
+  color: var(--print);
+  font: 500 1em/1.5 var(--ticket-font);
+  padding: 1.4em 1.25em;
+  background: linear-gradient(105deg, var(--paper-edge), var(--ticket) 44%, var(--paper-edge));
+  mask: conic-gradient(from 135deg at top, var(--print) 90deg, transparent 0) top / 10px 5px repeat-x,
+        linear-gradient(var(--print), var(--print)) center / 100% calc(100% - 9px) no-repeat,
+        conic-gradient(from -45deg at bottom, var(--print) 90deg, transparent 0) bottom / 10px 5px repeat-x;
+}
+.paper strong {
+  font: 650 1.45em/1.2 var(--font-body);
+  letter-spacing: -.05em;
+  margin-bottom: .15em;
+}
+.item, .entry { display: flex; justify-content: space-between; position: relative }
+.item {
+  margin-block: .75em;
+  padding-block: .6em;
+  border-block: 1px dashed currentColor;
+}
+.duplicate span { position: relative; z-index: 1 }
+.duplicate svg {
+  pointer-events: none;
+  width: 7.1em;
+  height: 2.5em;
+  position: absolute;
+  top: -.45em;
+  right: -.85em;
+  stroke: var(--red-pen);
+  stroke-width: 2.8;
+  transform: rotate(4deg);
+  stroke-dasharray: 300;
+  animation: circle-amount .75s .88s both;
+}
+@keyframes circle-amount { from { stroke-dashoffset: 300 } to { stroke-dashoffset: 0 } }
+.inspect { position: absolute; inset: 0; z-index: 2; width: 100% }
+.receipt { transition: transform .35s var(--ease-out) }
+@media (hover: hover) {
+  .receipt:has(.inspect:hover) { transform: translate(-50%, -54%) rotate(-4deg) }
+}
+.barcode {
+  display: block;
+  width: 75%;
+  height: 1.55em;
+  margin: 1.3em auto .15em;
+  background: repeating-linear-gradient(90deg,currentColor 0 2px,transparent 2px 4px,currentColor 4px 5px, transparent 5px 8px,currentColor 8px 12px,transparent 12px 14px,currentColor 14px 15px,transparent 15px 17px);
+}
+.stamp {
+  position: absolute;
+  bottom: 5%;
+  left: 7%;
+  width: 86%;
+  text-align: center;
+  background: var(--ticket);
+  font: 700 1.19em/1.8 var(--ticket-font);
+  color: var(--seal);
+  border: 3px double;
+  transform: rotate(5deg);
+  animation: stamp .5s .1s both;
+}
+@keyframes stamp {
+  0% { transform: scale(2.2) rotate(18deg); opacity: 0 }
+  42% { transform: scale(.93) rotate(5deg); opacity: 1 }
+  60% { transform: scale(1.04) rotate(5deg) }
+}
+@keyframes inspect {
+  from { transform: translate(-50%, -44%) rotate(-8deg) scale(.9) }
+}
+.hero:not([data-state=inicio]) .receipt {
+  transform: translate(-50%, -50%) rotate(3deg) scale(1.1);
+  animation: inspect .6s var(--ease-out);
+}
+.intro, .case { position: relative; width: 98%; min-width: 0 }
+h1, h2 { font-weight: 450; letter-spacing: -.04em; line-height: 1.02 }
+h1 { font-size: min(6.78vw, 104px) }
+h1 span { display: block }
+p { color: var(--color-muted); line-height: 1.62 }
+.hero .intro p, .case p:not(.context), blockquote {
+  margin: var(--space-lg) 0 var(--gap-columns);
+  max-width: 36ch;
+  color: var(--color-ink-2);
+  font-size: clamp(18px, 1.48vw, 23px);
+  line-height: 1.5;
+  letter-spacing: -.015em;
+}
+.calls { gap: var(--space-lg); flex-wrap: wrap }
+.primary, .start, .back { font-weight: 500 }
+.primary {
+  width: max-content;
+  gap: var(--space-sm);
+  padding: 0 var(--space-lg);
+  height: 52px;
+  background: var(--color-accent);
+  color: var(--color-accent-ink);
+  transition: transform var(--dur-micro);
+}
+.primary:hover { background: var(--color-focus) }
+.play svg { width: 19px; height: 19px; fill: currentColor }
+.start { text-decoration: underline; text-underline-offset: .35em }
+.back { font-size: 15px; margin-bottom: var(--space-lg) }
+.back svg { transform: rotate(180deg); width: 18px }
+.context { margin-bottom: var(--space-sm) }
+.case h2 { font-size: min(4.1vw, 64px) }
+.case blockquote { margin-inline: 0 }
+.case [tabindex="-1"]:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 4px }
+
+.exhibit { display: grid; justify-items: center; position: relative; align-content: center }
+.scene {
+  position: relative;
+  width: min(84%, 255px);
+  aspect-ratio: 1;
+  cursor: grab;
+  touch-action: pan-y;
+  isolation: isolate; background: var(--color-paper);
+}
+.scene:active { cursor: grabbing }
+.orb, #dust { position: absolute; pointer-events: none }
+.orb {
+  inset: 0;
+  filter: hue-rotate(var(--hue));
+}
+.orb { mix-blend-mode: screen; will-change: transform; user-select: none }
+.orb img, .orb canvas { width: 100%; height: 100%; position: absolute; inset: 0 }
+.orb img { mask-image: radial-gradient(circle, var(--color-ink) 65%, transparent 71%) }
+.orb.rendering img { visibility: hidden }
+#dust { width: 114%; height: 114%; left: -7%; top: -7% }
+.picker { gap: var(--space-md); margin-top: var(--space-xs); position: relative; z-index: 1 }
+.round {
+  width: 44px;
+  height: 44px;
+  justify-content: center;
+
+  border: 1px solid var(--color-rule-2);
+}
+.round svg { width: 18px }
+.prev svg { transform: rotate(180deg) }
+.round:hover, .github:hover, .choices button:hover, .copy:hover { background: var(--color-paper-3) }
+.round:active { transform: scale(.89) }
+.selected {
+  font-size: 16px;
+  font-weight: 500;
+  gap: var(--space-xs);
+  justify-content: center;
+  min-width: 142px;
+  padding: var(--space-xs) 0;
+}
+.selected svg, .answer svg { color: var(--accent); }
+.selected:hover { color: var(--accent) }
+nav a:hover, footer a:not(.primary, .brand, .round):hover { text-decoration: underline; text-decoration-color: var(--color-accent) }
+.tools {
+  position: relative;
+  margin-top: var(--space-2xl);
+  min-height: clamp(112px, 14svh, 150px);
+  gap: 6%;
+  border-top: 1px solid var(--color-rule);
+}
+.tools > span { white-space: nowrap; font-size: 14px; color: var(--color-muted) }
+.logos {
+  flex: 1;
+  justify-content: space-between;
+  color: var(--color-muted);
+  font-weight: 500;
+  font-size: clamp(18px, 1.65vw, 27px);
+  letter-spacing: -.046em;
+}
+.logos a { gap: .32em; min-height: 44px; white-space: nowrap }
+.logos a:hover, .logos a:focus-visible { color: var(--color-ink) }
+.logos a:hover img, .logos a:focus-visible img { opacity: 1 }
+.logos img { width: 1.25em; height: 1.25em; opacity: .7 }
+
+.section { padding-block: var(--section-gap) }
+#como-funciona { border-block: 1px solid var(--color-rule) }
+#especialistas { padding-bottom: var(--section-gap-l) }
+h2 { font-size: clamp(44px, 4.7vw, 76px); text-wrap: balance }
+.section > p, .split p { font-size: 18px; max-width: 60ch; margin-top: var(--space-md) }
+.split { display: grid; gap: 8%; grid-template-columns: 38% 54% }
+.demo {
+  display: grid;
+  gap: var(--gap-columns);
+  grid-template-columns: 21% 28% minmax(0, 1fr);
+  margin-top: var(--space-2xl);
+  align-items: start;
+}
+.choices { display: grid }
+.choices button {
+  display: flex;
+  align-items: center;
+  min-height: 52px;
+  gap: var(--space-sm);
+  color: var(--color-muted);
+  font-size: 18px;
+  border-bottom: 1px solid var(--color-rule);
+  padding-inline: var(--space-xs);
+}
+.choices button[aria-pressed=true] { color: var(--accent); border-color: currentColor }
+.controls { gap: var(--space-xs); margin-top: var(--space-xs) }
+.example { position: relative; min-height: 360px }
+.question, .command {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-sm) var(--space-md) var(--space-sm) var(--space-lg);
+  background: var(--color-paper-2);
+
+  margin-left: auto;
+  max-width: 88%;
+  width: fit-content;
+}
+.copy { flex: none; display: grid; place-items: center; width: 44px; height: 44px; color: var(--color-muted) }
+.copy svg { width: 18px }
+.question p { color: var(--color-ink); margin: 0 }
+.answer { margin-top: var(--space-xl); font-size: 18px }
+h3 { font-weight: 500; font-size: clamp(21px, 1.8vw, 28px); letter-spacing: -.04em }
+.answer h3 { display: flex; align-items: center; color: var(--accent); gap: var(--space-sm); margin-bottom: var(--space-sm) }
+.answer h3 svg { width: 26px; height: 26px }
+.answer strong { font-weight: 500 }
+.answer ul { padding-left: var(--space-lg); color: var(--color-muted) }
+.answer li { margin-top: var(--space-xs); padding-left: var(--space-2xs) }
+.answer li::marker { color: var(--accent) }
+.split { align-items: start }
+.split .primary { margin-top: var(--gap-columns) }
+.steps { list-style: none; counter-reset: step }
+.steps li { position: relative; padding-left: var(--space-2xl); counter-increment: step }
+.steps li::before {
+  content: counter(step);
+  display: grid;
+  place-content: center;
+  position: absolute;
+  left: 0;
+  top: 0;
+
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--color-rule);
+  color: var(--color-accent);
+}
+.steps li + li { margin-top: var(--gap-columns) }
+.steps p, .faq p { margin-top: var(--space-xs); font-size: 17px }
+.app-select {
+  position: relative;
+  width: min(100%, 360px);
+  margin: var(--space-xs) 0 var(--space-md);
+}
+.app-select svg {
+  position: absolute;
+  right: var(--space-md);
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-accent);
+  pointer-events: none;
+}
+label { display: block; margin-top: var(--space-md); color: var(--color-muted) }
+select {
+  appearance: none;
+  width: 100%;
+  height: 48px;
+  padding: 0 48px 0 var(--space-md);
+  border: 1px solid var(--color-muted);
+  border-radius: 0;
+  cursor: pointer;
+  background: var(--color-paper-2);
+}
+select:hover { border-color: var(--color-accent) }
+select:open + svg { transform: translateY(-50%) rotate(180deg) }
+option { background: var(--color-paper-2); color: var(--color-ink) }
+@supports (appearance: base-select) {
+  @media (forced-colors: none) {
+    select, select::picker(select) { appearance: base-select }
+    select { align-items: center }
+    select::picker-icon { display: none }
+    select::picker(select) {
+      background: var(--color-paper-2);
+      border: 1px solid var(--color-muted);
+      max-height: min(280px, 50dvh);
+      overflow-y: auto;
+    }
+    option {
+      padding: var(--space-sm) var(--space-md);
+      min-height: 48px;
+      cursor: pointer;
+    }
+    option:checked { color: var(--color-accent) }
+    option:hover, option:focus-visible { background: var(--color-paper-3) }
+    option:focus-visible { outline-offset: -2px }
+  }
+}
+@media (forced-colors: active) {
+  select { appearance: auto }
+  .app-select svg { display: none }
+}
+.command { border: 1px solid var(--color-rule); margin: var(--space-md) 0; padding: var(--space-xs) var(--space-sm) var(--space-xs) var(--space-md); max-width: 100% }
+summary {
+  padding-block: var(--space-lg);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  list-style: none;
+  font-size: clamp(19px, 1.6vw, 24px);
+  letter-spacing: -.025em;
+  cursor: pointer;
+}
+summary::-webkit-details-marker { display: none }
+summary svg { width: 26px; height: 26px; transition: transform .3s }
+details[open] summary svg { transform: rotate(45deg) }
+summary:hover, summary:focus-visible, details[open] summary { color: var(--color-accent) }
+details { border-bottom: 1px solid var(--color-rule) }
+#duvidas { display: block }
+.faq { margin-top: var(--space-xl) }
+.faq summary { font-size: clamp(20px, 2.1vw, 32px) }
+.faq details p { max-width: 58ch }
+.faq details p { margin: 0; padding-bottom: var(--space-lg) }
+details:not([open]) > p { display: none }
+details a { white-space: nowrap; text-decoration: underline; color: var(--color-ink) }
+footer { flex-wrap: wrap }
+.close { display: flex; align-items: center; justify-content: space-between; flex-basis: 100%; gap: var(--space-lg); flex-wrap: wrap; padding-block: var(--section-gap-s) }
+footer { border-top: 1px solid var(--color-rule); gap: var(--space-lg); padding: var(--space-xl) 0 }
+footer .brand { margin-right: auto }
+footer a { gap: var(--space-xs) }
+footer a:not(.brand, .primary) { min-height: 44px }
+footer .round svg { transform: rotate(-90deg) }
+#feedback {
+  position: fixed;
+  inset: auto 50% 30px auto;
+  transform: translateX(50%);
+
+  background: var(--color-ink);
+  color: var(--color-paper);
+  padding: var(--space-xs) var(--space-md);
+  z-index: 5;
+  pointer-events: none;
+  width: max-content;
+  max-width: 90%;
+}
+#feedback:empty { display: none }
+
+@keyframes unfold {
+  from { opacity: 0; transform: translateY(-14px) }
+}
+@media (prefers-reduced-motion: no-preference) {
+  details[open] p { animation: unfold var(--dur-long) var(--ease-out) both }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { scroll-behavior: auto }
+  *, *::before, *::after { transition: none !important; animation: none !important }
+}
+@media (max-width: 1100px) {
+  .hero .wrap { margin-left: 5%; width: 45% }
+  .case .calls { gap: var(--space-sm) }
+  .case .primary { padding-inline: var(--space-md) }
+  .download { padding-inline: var(--space-sm) }
+  .github span { display: none }
+  .wrap { width: 90% }
+  .choices button { padding-inline: var(--space-xs) }
+  .split { gap: 5%; grid-template-columns: 41% 54% }
+  .demo { grid-template-columns: 19% 30% minmax(0, 1fr); gap: var(--space-md) }
+  .choices button { font-size: 16px }
+  .picker { gap: var(--space-xs) }
+  .selected { min-width: 125px }
+  .logos { font-size: 18px }
+  .tools { gap: 4% }
+  nav { gap: var(--space-md) }
+}
+@media (max-width: 960px) {
+  .actions .github { padding: var(--space-xs); margin: 0 }
+  .actions .download svg { display: none }
+  .demo { grid-template-columns: 42% minmax(0, 1fr) }
+  .choices { grid-column: 1 / -1; grid-template-columns: repeat(4, minmax(0, 1fr)) }
+  nav { gap: var(--space-md) }
+}
+@media (max-width: 880px) {
+  nav { gap: var(--space-md) }
+  nav a { font-size: 14px }
+  .actions { gap: 0 }
+  header .brand { font-size: 22px }
+  .actions .download { font-size: 14px; padding-inline: var(--space-xs) }
+  .sound { width: 40px }
+  .github { padding: var(--space-xs) }
+  .primary { gap: var(--space-sm); padding-inline: var(--space-md); height: 50px }
+  .tools { margin-top: var(--space-lg); flex-direction: column; justify-content: center; gap: var(--space-md); padding-block: var(--gap-columns) }
+  .logos { width: 100% }
+  .choices button { padding: var(--space-xs); font-size: 14px }
+}
+@media (max-width: 800px) {
+  .wrap { width: 88% }
+  .hero { display: flex; flex-direction: column-reverse; min-height: 0; padding-top: var(--gap-columns) }
+  .hero .wrap { padding-block: 0; width: 88%; margin-inline: auto }
+  .intro, .case { width: 100% }
+  h1 { font-size: min(13vw, 76px) }
+  .case h2 { font-size: min(9vw, 52px) }
+  .hero .intro p, .case p:not(.context), blockquote { font-size: 17px; margin: var(--space-md) 0 var(--space-lg) }
+  .calls { gap: var(--space-md); font-size: 15px }
+  .calls .play { padding: 0 var(--space-sm); gap: var(--space-xs) }
+  .back { margin-bottom: var(--space-sm) }
+  .desk { position: relative; transform: none; inset: auto; width: 100%; overflow: clip; aspect-ratio: 1.22; margin-top: var(--space-sm) }
+  .receipt { font-size: min(2.25vw, 15px); left: 32%; top: 71% }
+  .hero:not([data-state=inicio]) .receipt { transform: translate(-50%, -50%) rotate(3deg) }
+  .desk .lamp { position: absolute; width: 151%; height: auto; max-width: none; right: -1%; mask-image: linear-gradient(transparent, var(--color-ink) 15%,var(--color-ink) 90%,transparent) }
+  .scene { width: 180px }
+  .choices { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .download { font-size: 14px; padding-inline: var(--space-xs) }
+  .download svg { display: none }
+  .github { min-width: 40px; justify-content: center }
+  header { height: 74px }
+  .brand { font-size: 22px; gap: var(--space-xs) }
+  .brand img { width: 30px }
+  .github { font-size: 13px; gap: var(--space-2xs); margin: 0; padding: var(--space-xs) }
+  .github img { width: 16px; height: 16px }
+  .menu-toggle { display: grid; gap: var(--space-2xs); align-content: center; justify-content: end; width: 44px; height: 44px }
+  .menu-toggle i { background: var(--color-ink); height: 1.5px; width: 22px; transition: transform .3s }
+  .menu-toggle[aria-expanded=true] i:first-child { transform: translateY(2.75px) rotate(45deg) }
+  .menu-toggle[aria-expanded=true] i:last-child { transform: translateY(-2.75px) rotate(-45deg) }
+  nav {
+    display: none;
+    position: absolute;
+    inset: 100% 0 auto;
+    background: var(--color-paper-2);
+    border: 1px solid var(--color-rule);
+    padding: var(--space-sm) var(--space-lg);
+    gap: var(--space-2xs);
+    transform: none;
+    flex-direction: column;
+    align-items: start;
+  }
+  nav.open { display: flex; animation: unfold .38s var(--ease-out) both }
+  nav a { display: flex; align-items: center; width: 100%; min-height: 44px; font-size: 18px }
+  .faq { margin-top: var(--space-md) }
+  .exhibit { width: 100% }
+  .picker { margin: 0 }
+  .logos { flex-wrap: wrap; justify-content: center; gap: var(--space-2xs) var(--space-lg); font-size: 16px }
+  h2 { font-size: clamp(36px, 8vw, 58px) }
+  .demo, .split { grid-template-columns: minmax(0, 1fr); gap: var(--gap-columns) }
+  .demo { margin-top: var(--space-lg) }
+  .choices { gap: 0 var(--space-sm) }
+  .choices button { min-height: 44px; flex-direction: row; gap: var(--space-2xs); align-items: center; font-size: 14px; padding: var(--space-xs) var(--space-sm) }
+  .choices svg { width: 16px; height: 16px }
+  .example { min-height: 390px }
+  .section p, .answer { font-size: 16px }
+  .question { max-width: 96%; padding: var(--space-sm) var(--space-xs) var(--space-sm) var(--space-md) }
+  .steps li { padding-left: var(--space-xl) }
+  .steps li::before { width: 29px; height: 29px }
+  #intent { padding-inline: var(--space-sm) var(--space-xl); font-size: 15px }
+  .command { font-size: 14px; gap: var(--space-2xs) }
+  footer { gap: var(--space-sm) }
+  footer .brand { font-size: 19px }
+  footer a { font-size: 13px; gap: var(--space-2xs) }
+}
+@media (max-width: 400px) {
+  header .brand { font-size: 18px; gap: var(--space-2xs) }
+  .github { margin: 0; min-width: 32px }
+  .github span { display: none }
+  .primary { padding-inline: var(--space-md); gap: var(--space-xs) }
+  footer .brand img { display: none }
+}
+
+@media (max-width: 365px) {
+  .github { display: none }
+  .calls { gap: var(--space-sm); font-size: 14px }
+  .calls .play svg, footer .brand { display: none }
+  .calls .primary { padding-inline: var(--space-xs) }
+}
+
+.progress {
+  height: 3px;
+  width: min(100%, 19em);
+  margin-bottom: var(--space-lg);
+  background: var(--color-rule);
+}
+.progress::before {
+  content: "";
+  display: block;
+  height: 100%;
+  background: var(--color-accent);
+  transform-origin: left;
+  transform: scaleX(.333);
+  transition: transform .55s var(--ease-out);
+}
+:is([data-state=proposta],[data-state=revisao]) .progress::before { transform: scaleX(.667) }
+[data-state=aprovado] .progress::before { transform: scaleX(1) }
+[data-state=aprovado] .duplicate span:last-of-type { text-decoration: line-through 2px var(--seal) }
+[data-state=aprovado] .duplicate svg { opacity: 0 }
+@media (prefers-reduced-motion: no-preference) {
+  .brand img { transition: rotate .85s var(--ease-out) }
+  .brand:hover img { rotate: 150deg }
+  .primary, .download, .round, .logos a, .choices button, .copy {
+    transition: background-color .22s, color .22s, transform .3s var(--ease-out);
+  }
+  .primary svg, .choices button svg, .logos img, .app-select > svg {
+    transition: transform .38s var(--ease-out), opacity .25s;
+  }
+  .primary:hover svg { transform: translateX(4px) }
+  .download:hover svg { animation: download .65s var(--ease-out) }
+  .choices button[aria-pressed=true] svg { transform: rotate(-8deg) scale(1.15) }
+  .intro h1 span { animation: line-in .86s var(--ease-out) both }
+  .intro h1 span + span { animation-delay: .12s }
+  .intro p, .intro .calls { animation: line-in .8s .24s var(--ease-out) both }
+  .intro .calls { animation-delay: .34s }
+  .lamp { animation: power-on 1.05s ease-out both; transition: translate .6s var(--ease-out) }
+  .desk { perspective: 1000px }
+  .receipt {
+    transform-origin: 50% 70%;
+    transition: transform .6s var(--ease-out), rotate .35s ease-out;
+  }
+  [data-state=inicio] .receipt { animation: drop-receipt .95s var(--ease-out) backwards }
+  [data-state=proposta] .paper::after {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto;
+    height: 4em;
+    box-shadow: 0 7px 12px -5px var(--ink-blue);
+    border-bottom: 2px solid var(--ink-blue);
+    animation: scan .86s var(--ease-in-out) both;
+  }
+  [data-state=proposta] .duplicate svg { animation: mark-charge .52s .52s both }
+  [data-state=revisao] .receipt { transform: translate(-50%, -48%) rotate(-5deg) }
+  [data-state=aprovado] .paper { animation: impact .38s .2s }
+  [data-state=aprovado] .duplicate svg { transition: opacity .26s }
+  .orb { transition: filter .65s var(--ease-out) }
+  .choices button[aria-pressed=true] { transform: translateX(4px) }
+  select:open::picker(select) { animation: unfold .26s var(--ease-out) }
+  @media (hover: hover) {
+    .desk .lamp { translate: var(--shift-x, 0) var(--shift-y, 0) }
+    [data-state=inicio] .receipt { rotate: y var(--tilt, 0deg) }
+    .primary:hover, .download:hover { transform: translateY(-3px) }
+    .primary:active, .download:active { transform: translateY(1px) scale(.98) }
+  }
+}
+@keyframes line-in {
+  from { opacity: 0; transform: translateY(38px) rotate(1.6deg) }
+}
+@keyframes power-on {
+  0% { opacity: .2 }
+  38% { opacity: .5 }
+  55% { opacity: 1 }
+  67% { opacity: .9 }
+  100% { opacity: 1 }
+}
+@keyframes drop-receipt {
+  0% { opacity: 0; transform: translate(-84%, -108%) rotateX(65deg) rotate(-32deg) scale(.65) }
+  70% { opacity: 1; transform: translate(-48%, -48%) rotateX(-8deg) rotate(-6deg) }
+}
+@keyframes scan {
+  from { transform: translateY(-105%) }
+  to { transform: translateY(430%) }
+}
+@keyframes mark-charge { from { stroke-dashoffset: 300 } to { stroke-dashoffset: 0 } }
+@keyframes impact { 35% { transform: scale(.96) rotate(-1deg) } }
+@keyframes download { 35% { transform: translateY(4px) } }
+
+
+#pedido { scroll-margin-top: min(32vh, 260px) }
