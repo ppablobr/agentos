@@ -11,13 +11,13 @@ O usuário não precisa conhecer Git. Execute os comandos por ele e fale em "env
 
 ## Antes de começar
 
-1. Confirme que a pasta é um repositório próprio: `git rev-parse --show-toplevel` deve mostrar a pasta do AgentOS. Se não for, ela veio de um ZIP: não há como enviar nem receber por aqui. Para receber, siga "Como atualizo o AgentOS?" no `README.md`. Para enviar, a organização precisa de um repositório: "Compartilhar na organização", no mesmo arquivo. Não rode `git init`.
+1. Confirme que a pasta é um repositório próprio: `git rev-parse --show-toplevel` deve mostrar a pasta do AgentOS. Se não for, ela veio de um ZIP: não há como enviar nem receber por aqui. Para receber, siga "Como atualizo o AgentOS?" no `README.md`. Para enviar, a organização precisa de um repositório: "Compartilhar na organização", em `docs/em-equipe.md`. Não rode `git init`.
 2. Veja o destino com `git remote -v` e a situação com `git status`. Se houver um conflito ou uma junção pela metade, resolva isso primeiro (veja "Conflitos").
 
 ## Enviar
 
 1. **Confira o destino (`origin`).**
-   - Se for `ppablobr/agentos`, é o repositório público do AgentOS: **não envie**. Explique que a organização precisa de um repositório privado e aponte "Compartilhar na organização" no `README.md`.
+   - Se for `ppablobr/agentos`, é o repositório público do AgentOS: **não envie**. Explique que a organização precisa de um repositório privado e aponte "Compartilhar na organização" em `docs/em-equipe.md`.
    - Nos demais, confirme que é privado. Se for público, não envie. Se não der para confirmar, pergunte.
 2. **Liste o que será enviado**, em linguagem simples: documentos novos, alterados e apagados em `spaces/`, `agents/user/` e `.agents/skills/`. Inclua o que já foi gravado no Git e ainda não enviado (`git log --stat @{u}..`), porque vai junto. Se houver mudanças fora dessas pastas, avise que elas ficam de fora.
 3. **Leia o conteúdo dessas mudanças** procurando senhas, chaves, dados pessoais ou resultados sensíveis. Se achar, mostre onde e não envie até resolver. O que já foi gravado continua no histórico mesmo depois de apagado do arquivo: nesse caso, pare e recomende ajuda da TI.
