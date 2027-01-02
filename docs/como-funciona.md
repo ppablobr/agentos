@@ -22,7 +22,7 @@ Segue os padrões abertos [AGENTS.md](https://agents.md) e [Agent Skills](https:
 ```
 AGENTS.md            Instruções principais, lidas por todas as ferramentas
 .agents/skills/      Comandos e skills do time, no padrão aberto Agent Skills
-docs/                Guia de skills e MCPs
+docs/                Guias de uso
 agents/registry/     Especialistas de fábrica
 agents/user/         Especialistas criados e ajustes do time
 exemplos/            Processos prontos para testar e adaptar

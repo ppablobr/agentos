@@ -231,6 +231,7 @@ Não achou a resposta? [Conte o que aconteceu](https://github.com/ppablobr/agent
 
 - [Usar em equipe](docs/em-equipe.md): dividir processos com o time e organizar um hackathon
 - [Ensinar padrões e conectar sistemas](docs/skills-e-mcps.md): modelos da empresa, Notion, banco de dados
+- [Plugins](docs/plugins.md): pacotes prontos para conectar e-mail e agenda ou ajudar na sua área
 - [Outras formas de usar](docs/outras-formas-de-usar.md): terminal e Microsoft 365 Copilot
 - [Como funciona por dentro](docs/como-funciona.md): para curiosos e para quem quer contribuir
 

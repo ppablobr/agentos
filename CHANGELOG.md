@@ -8,6 +8,8 @@ O que mudou em cada versão do AgentOS, para quem usa. O formato segue o [Keep a
 
 - [Site do AgentOS](https://ppablobr.github.io/agentos/) com simulações de estoque, reunião e atendimento. Você pode ajustar os exemplos e copiar o pedido para a sua IA.
 - [Guia de atendimento](https://ppablobr.github.io/agentos/guia/) com cinco reclamações fictícias, as regras da loja e as decisões que precisam de aprovação.
+- [Guia de plugins](docs/plugins.md): quais valem a pena para e-mail, agenda e cada área, onde clicar em cada aplicativo e o que conferir antes.
+- A IA sugere um plugin quando o pedido depende de um sistema que não está conectado. Ela nunca instala sozinha e sempre oferece um caminho sem plugin.
 
 ### Modificado
 

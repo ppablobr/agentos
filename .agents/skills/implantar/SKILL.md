@@ -55,7 +55,7 @@ Com o sim, grave a ficha em `spaces/knowledge/[area]/processos/[processo].md` (n
 **De onde vêm os dados.** Comece pelo mais simples que resolve:
 
 1. A pessoa cola o caso na conversa ou salva uma planilha exportada em `output/`. Não depende de ninguém.
-2. Conexão com o sistema **só para leitura**, liberada pela TI (`docs/skills-e-mcps.md`, seção "MCPs").
+2. Conexão com o sistema **só para leitura**, liberada pela TI (`docs/skills-e-mcps.md`, seção "MCPs"). Pode já existir um plugin pronto: veja `docs/plugins.md`.
 3. Conexão que também altera: só depois de o processo estar em uso e estável, com a autorização da empresa.
 
 Sem conexão que altere, a IA diz exatamente o que mudar, a pessoa muda no sistema e confirma.
