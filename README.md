@@ -1,20 +1,26 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="AgentOS, um time de especialistas em IA para quem não programa. Exemplo: você pede um checklist de carga e o especialista Operacional responde com itens de conferência." width="100%">
+  <a href="https://ppablobr.github.io/agentos/"><img src="assets/banner.svg" alt="AgentOS, um time de especialistas em IA para quem não programa. Exemplo: você pede um checklist de carga e o especialista Operacional responde com itens de conferência." width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img alt="Licença MIT" src="https://img.shields.io/badge/licen%C3%A7a-MIT-f4b740?style=flat-square&labelColor=12231f"></a>
-  <img alt="Idioma: português do Brasil" src="https://img.shields.io/badge/idioma-pt--BR-2f6f5e?style=flat-square&labelColor=12231f">
+  <a href="LICENSE"><img alt="Licença MIT" src="https://img.shields.io/badge/licen%C3%A7a-MIT-6bcbf7?style=flat-square&labelColor=071129"></a>
+  <img alt="Idioma: português do Brasil" src="https://img.shields.io/badge/idioma-pt--BR-364868?style=flat-square&labelColor=071129">
 </p>
 
-<h3 align="center">Coloque a IA para trabalhar em um processo da sua área, sem programar.</h3>
+<h1 align="center">AgentOS — agentes de IA em português</h1>
+
+<p align="center">Coloque a IA para trabalhar em um processo da sua área, sem programar.</p>
 
 <p align="center">
-  <a href="#comece-em-3-passos"><b>Começar</b></a> ·
+  <a href="https://ppablobr.github.io/agentos/#casos"><b>Experimentar no site</b></a> ·
+  <a href="#comece-em-3-passos">Começar</a> ·
   <a href="#o-que-você-pode-pedir">O que pedir</a> ·
   <a href="#seus-dados">Seus dados</a> ·
-  <a href="#problemas-comuns">Ajuda</a>
+  <a href="#problemas-comuns">Ajuda</a> ·
+  <a href="CHANGELOG.md">Novidades</a>
 </p>
+
+O **AgentOS** reúne oito especialistas em IA em uma pasta que você abre no Claude, no ChatGPT com Codex, no Antigravity ou no GitHub Copilot. Você pode criar outros especialistas e adaptar os que já vêm com o projeto.
 
 Você conta como faz uma tarefa hoje. O AgentOS monta o passo a passo, testa com casos que você já resolveu e deixa pronto para usar com uma frase. **A IA prepara, e você aprova.**
 
@@ -39,6 +45,8 @@ Chegou uma reclamação na loja. Você cola a mensagem na conversa:
 > *"Olá, Marina! Você tem razão, a luminária foi cobrada duas vezes. Pedimos desculpas. Já registramos a devolução de R$ 189,90, que aparece no seu cartão em até 10 dias úteis."*
 
 Esse exemplo vem junto, com dados inventados, para você experimentar. A mesma ideia serve para atas, relatórios, conferências, cobranças e o que mais você repete no trabalho ou em um projeto pessoal.
+
+[Experimente os casos de estoque, reunião e atendimento no navegador](https://ppablobr.github.io/agentos/#casos) ou [consulte as cinco reclamações e as decisões esperadas](https://ppablobr.github.io/agentos/guia/#casos).
 
 ## Comece em 3 passos
 
