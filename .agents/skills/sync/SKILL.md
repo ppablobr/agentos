@@ -32,7 +32,7 @@ O usuário não precisa conhecer Git. Execute os comandos por ele e fale em "env
 2. Se o Git recusar porque há mudanças não gravadas nos mesmos arquivos, nada foi perdido. Ofereça gravá-las (passos 3 e 5 de "Enviar", sem enviar) e tente de novo.
 3. Resuma o que chegou, começando pela área do usuário: "Chegaram 2 processos novos em Operações: ...". Se vierem mudanças em `AGENTS.md`, `.agents/skills/` ou `agents/`, sugira abrir uma conversa nova.
 
-**Atualização do próprio AgentOS.** Se existir o remoto `agentos`, o usuário é quem mantém o repositório da organização. Pergunte se ele também quer trazer as novidades de fábrica: `git pull --no-rebase --no-edit agentos main`. Depois, pergunte se pode enviá-las ao time com `git push`. Nos outros casos, essa atualização chega pelo repositório da organização.
+**Atualização do próprio AgentOS.** Se existir o remoto `agentos`, o usuário é quem mantém o repositório da organização. Pergunte se ele também quer trazer as novidades de fábrica: `git pull --no-rebase --no-edit agentos main`. Para levá-las ao time, siga "Enviar" desde o passo 1: o envio leva também o que já estava gravado e ainda não foi enviado. Nos outros casos, essa atualização chega pelo repositório da organização.
 
 ## Conflitos
 
