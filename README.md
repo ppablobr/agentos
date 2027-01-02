@@ -218,7 +218,7 @@ O AgentOS já vem com skills para **Excel, Word, PowerPoint e PDF**. É só pedi
 3. Com o problema claro, o grupo cria um especialista próprio.
 
 > [!TIP]
-> Para compartilhar um especialista, envie a pasta dele, que fica em `agents/user/`. Quem receber coloca no mesmo lugar e diz "ativar [nome]". Times que usam Git podem versionar essa pasta.
+> Para compartilhar um especialista que você criou, envie a pasta dele, que fica em `agents/user/`. Quem receber coloca no mesmo lugar e diz "ativar [nome]". Times que usam Git podem versionar essa pasta.
 
 ## Microsoft 365 Copilot
 
@@ -270,10 +270,10 @@ Contas pessoais migraram para o Antigravity CLI. Instale-o e use a mesma pasta.
 
 Com Git, rode `git pull`. Se a sua organização tem um [repositório próprio](#compartilhar-na-organização), quem o criou roda `git pull --no-rebase --no-edit agentos main` e depois `git push`; as demais rodam só `git pull`. Sem Git, baixe o novo ZIP e copie da pasta antiga para a nova:
 
-- `agents/user`, com os especialistas que você criou
+- `agents/user`, com os especialistas que você criou e os ajustes do time
 - `spaces`, com o conhecimento das áreas
 - `output`, com os seus trabalhos
-- `.agentos`, com o seu perfil
+- `.agentos`, com o seu perfil e os seus ajustes pessoais
 - as skills que você adicionou em `.agents/skills`
 
 As pastas que começam com ponto são ocultas: [veja como mostrá-las](docs/skills-e-mcps.md#o-que-é-compartilhado-e-o-que-é-pessoal).
@@ -308,10 +308,10 @@ AGENTS.md            Instruções principais, lidas por todas as ferramentas
 .agents/skills/      Comandos e skills do time, no padrão aberto Agent Skills
 docs/                Guia de skills e MCPs
 agents/registry/     Especialistas de fábrica
-agents/user/         Especialistas criados ou personalizados por você
+agents/user/         Especialistas criados e ajustes do time
 spaces/knowledge/    Conhecimento por área e squad, criado no setup
 output/              Trabalhos pontuais (fora do Git)
-.agentos/            Seu perfil (pessoal, fora do Git)
+.agentos/            Seu perfil e seus ajustes (pessoal, fora do Git)
 
 CLAUDE.md, .claude/  Adaptadores para o Claude Code
 .gemini/             Adaptador para o Gemini CLI

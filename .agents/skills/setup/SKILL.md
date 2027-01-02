@@ -24,7 +24,7 @@ Diga em uma linha o que foi criado ou o que já existe ali.
 
 ## 3. Escolha dos especialistas
 
-Leia `agents/registry/*/agent.json`, ignorando os que têm `"always_installed": true`. Mostre todos com emoji, nome e descrição, marcando com ✅ os que você sugere para o perfil e dizendo por quê em uma linha. Se houver especialistas em `agents/user/`, inclua-os com ⭐.
+Leia `agents/registry/*/agent.json`, ignorando os que têm `"always_installed": true`. Mostre todos com emoji, nome e descrição, marcando com ✅ os que você sugere para o perfil e dizendo por quê em uma linha. Se houver em `agents/user/` especialistas que não estão no catálogo, inclua-os com ⭐.
 
 > "Quais você quer ativar? Pode dizer os nomes, 'sugeridos' ou 'todos'."
 

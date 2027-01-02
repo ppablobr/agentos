@@ -12,10 +12,10 @@ Pastas que começam com ponto são **ocultas**, mas isso não quer dizer que fic
 | Onde | Vai no Git? | Por quê |
 |:--|:--|:--|
 | `.agents/skills/` | Sim | É do time |
-| `agents/user/` | Sim | Especialistas criados pelo time |
+| `agents/user/` | Sim | Especialistas criados e ajustes do time |
 | `spaces/` | Sim | Conhecimento das áreas |
 | `output/` | Não | Trabalhos pontuais, que podem ter dados sensíveis |
-| `.agentos/` | Não | Seu perfil |
+| `.agentos/` | Não | Seu perfil e seus ajustes pessoais |
 | `.mcp.json`, `.agents/mcp_config.json`, `.env` | Não | Podem conter senhas e chaves |
 
 Para ver pastas ocultas no Mac, tecle `Cmd + Shift + .` no Finder. No Windows, essas pastas costumam aparecer normalmente no Explorador de Arquivos.
