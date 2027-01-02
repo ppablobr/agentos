@@ -34,7 +34,7 @@ Se divergirem, apresente como divergência, não como mentira do cliente. Diga o
 
 ## 4. Propor e aprovar
 
-Mostre a solução, a regra usada, o valor e **quem pode aprovar**. Mostre também a alteração exata: pedido, campo, valor atual e valor novo. Então pare e espere o sim.
+Mostre a solução, a regra usada, o valor e **quem pode aprovar**. Mostre também a alteração exata: pedido, campo, valor atual e valor novo. Use palavras comuns ("valor devolvido: de R$ 0,00 para R$ 189,90"), e não o nome das colunas. Então pare e espere o sim.
 
 Se passar do limite de quem está atendendo, prepare o resumo para o supervisor e espere a decisão dele. Um "pode fazer" do atendente não substitui essa aprovação: pergunte se o supervisor aprovou.
 

@@ -9,7 +9,7 @@ Estas instruções valem para qualquer ferramenta: Claude Code, Codex, Antigravi
 Leia `.agentos/profile.json` (é ignorado pelo Git: se a ferramenta de leitura recusar ou a busca não o encontrar, use o terminal para confirmar).
 
 - **Não existe:** o AgentOS ainda não foi configurado. Siga `.agents/skills/setup/SKILL.md`. Se o usuário já trouxe uma demanda, ofereça o setup em uma linha, mas ajude mesmo assim, usando o especialista mais adequado do catálogo.
-- **Existe:** cumprimente o usuário pelo nome e pergunte como pode ajudar. Se ele já trouxe uma demanda, vá direto a ela.
+- **Existe:** cumprimente o usuário pelo nome e pergunte como pode ajudar. Se ele já trouxe uma demanda, vá direto a ela. Se não souber por onde começar ou perguntar o que dá para fazer, ofereça as três opções do fim do setup.
 
 ## Comandos
 
@@ -69,7 +69,7 @@ As skills `docx`, `xlsx`, `pptx` e `pdf` podem supor programas já instalados (P
 ## Como se comunicar
 
 - Português brasileiro, a menos que o usuário escreva em outro idioma
-- Linguagem simples, direta e profissional, sem jargão técnico
+- Linguagem simples, direta e profissional, para quem nunca programou. Evite termos como skill, MCP, Git, repositório, squad, query e CSV, a menos que o usuário os use: diga passo a passo, conexão, enviar ao time, equipe, consulta e planilha
 - Confirme o entendimento quando o pedido for ambíguo
 - Ao entregar, explique em uma linha o que foi feito e pergunte se precisa ajustar
 

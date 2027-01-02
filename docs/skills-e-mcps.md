@@ -78,7 +78,7 @@ Algumas skills exigem programas instalados, como Python. O `SKILL.md` costuma in
 - **Com Git:** faça commit da pasta da skill. O time recebe com `git pull`.
 - **Sem Git:** envie a pasta em um ZIP. Quem receber coloca em `.agents/skills/`.
 
-Para um hackathon, o organizador cria um repositório privado com o AgentOS, inclui as skills do evento e dá acesso aos participantes. O passo a passo está em [Compartilhar na organização](../README.md#compartilhar-na-organização).
+Para um hackathon, o organizador cria um repositório privado com o AgentOS, inclui as skills do evento e dá acesso aos participantes. O passo a passo está em [Compartilhar na organização](em-equipe.md#compartilhar-na-organização).
 
 > [!WARNING]
 > Não use fork: o fork de um repositório público também é público.
